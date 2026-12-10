@@ -1,0 +1,50 @@
+Una mesa para dos, por favor.
+¿Tienen reserva?
+Tenemos una reserva para cuatro personas a las ocho.
+¿Cuánto hay que esperar para una mesa?
+¿Podemos sentarnos afuera?
+¿Nos da una mesa más tranquila, lejos de la puerta?
+¿Me trae la carta, por favor?
+¿Ya saben qué van a pedir?
+Necesitamos unos minutos más.
+¿Qué me recomienda?
+Voy a pedir este, por favor.
+¿Con qué viene el bife?|O que acompanha o bife?
+¿Cómo quiere la carne?|Qual o ponto da carne?
+Jugoso, por favor.|Malpassado, por favor.
+Bien cocido, por favor.
+¿Me trae la salsa aparte?
+¿Este plato es picante?
+¿Cuál es la sopa del día?
+¿Me cambia las papas fritas por una ensalada?
+¿Algo más?
+Soy vegetariano.|Sou vegetariano.
+¿Tienen opciones vegetarianas?
+Soy alérgico al maní.|Sou alérgico a amendoim.
+¿Esto tiene frutos secos?
+¿Me lo hace sin queso y sin cebolla, por favor?
+¿Esto es sin gluten?|Isto é sem glúten? (sem TACC, na Argentina)
+Por favor, asegúrese de que mi comida no tenga maní.
+Solo agua, por favor.
+¿Qué van a tomar?|O que vocês vão beber?
+Agua de la canilla está bien.|Pode ser água da torneira.
+¿Me trae una copa del vino tinto de la casa?
+¿La recarga es gratis?
+Sin hielo, por favor.
+Un café con leche grande, por favor.
+¿Me lo da para llevar?
+¿Para comer acá o para llevar?
+¿Qué tipos de leche tienen?
+Me llevo dos medialunas de esas.|Vou levar dois desses croissants.
+¿Me da un combo con una bebida chica?
+¿Me da más servilletas?
+¿Nos trae la cuenta, por favor?
+¿Aceptan tarjeta de crédito?
+¿Podemos dividir la cuenta?
+¿La propina está incluida o la agrego yo?
+Creo que hay un error en la cuenta.
+¿Me lo envuelve para llevar lo que sobró?|Pode embalar o que sobrou para levar?
+Quisiéramos pagar por separado, por favor.
+Disculpe, esto no es lo que pedí.
+Disculpe, mi comida está fría.
+Pedimos hace treinta minutos y la comida todavía no llegó.

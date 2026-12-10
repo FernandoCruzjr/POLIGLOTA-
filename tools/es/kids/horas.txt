@@ -1,0 +1,41 @@
+la una en punto|Es la una en punto.
+la una y media|Es la una y media.
+las dos en punto|Son las dos en punto.
+las dos y media|Son las dos y media.
+las tres en punto|Son las tres en punto.
+las tres y media|Son las tres y media.
+las cuatro en punto|Son las cuatro en punto.
+las cuatro y media|Son las cuatro y media.
+las cinco en punto|Son las cinco en punto.
+las cinco y media|Son las cinco y media.
+las seis en punto|Son las seis en punto.
+las seis y media|Son las seis y media.
+las siete en punto|Son las siete en punto.
+las siete y media|Son las siete y media.
+las ocho en punto|Son las ocho en punto.
+las ocho y media|Son las ocho y media.
+las nueve en punto|Son las nueve en punto.
+las nueve y media|Son las nueve y media.
+las diez en punto|Son las diez en punto.
+las diez y media|Son las diez y media.
+las once en punto|Son las once en punto.
+las once y media|Son las once y media.
+las doce en punto|Son las doce en punto.
+las doce y media|Son las doce y media.
+la hora|Una hora tiene sesenta minutos.
+el minuto|¡Esperá un minuto!
+el segundo|¡Un segundito!
+la hora / el tiempo|Es hora de dormir.
+el reloj de pared|El reloj está en la pared.
+el reloj pulsera|Tengo un reloj nuevo.
+el despertador|Mi despertador suena fuerte.
+temprano|Me despierto temprano.
+tarde|¡Llego tarde!
+a tiempo|El colectivo llegó a tiempo.
+el mediodía|Almorzamos al mediodía.
+la medianoche|Es medianoche, a la cama.
+¿Qué hora es?|¿Qué hora es, mamá?
+y cuarto|Son las tres y cuarto.
+y media|Son las seis y media.
+menos cuarto|Son las nueve menos cuarto.
+en punto|Son las diez en punto.

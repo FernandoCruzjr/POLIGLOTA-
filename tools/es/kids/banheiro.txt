@@ -1,0 +1,88 @@
+el baño|¿Dónde está el baño?
+el inodoro|Tirá la cadena, por favor.
+la ducha|La ducha está calentita.
+la bañera|La bañera está llena.
+el baño de inmersión|Me baño todas las noches.
+el jabón|El jabón me deja las manos limpias.
+la esponja|La esponja es amarilla.
+el champú|El champú tiene rico olor.
+el cepillo de dientes|Mi cepillo de dientes es azul.
+la afeitadora|Papá usa afeitadora.
+el papel higiénico|Necesitamos más papel higiénico.
+el balde|El balde tiene agua.
+el destapador|Mamá usa el destapador.
+el espejo|Le sonrío al espejo.
+la canilla|Cerrá la canilla.
+el agua|El agua me hace bien.
+¡splash!|¡Splash! Estoy todo mojado.
+la ola|Hago una ola en la bañera.
+el vapor|El agua caliente hace vapor.
+el sauna|El sauna es muy caliente.
+el hielo|¡El hielo está tan frío!
+el termómetro|El termómetro dice que está tibio.
+la canasta|Poné la ropa en la canasta.
+la escoba|Barro con la escoba.
+el tacho de basura|Tiralo al tacho de basura.
+la puerta|Cerrá la puerta, por favor.
+la ventana|Abrí la ventana.
+la cerradura|La puerta tiene cerradura.
+el gancho|Mi toalla está en el gancho.
+la luz|Prendé la luz.
+la vela|La vela tiene rico olor.
+la curita|Tengo una curita en la rodilla.
+el remedio|El remedio me ayuda a sentirme mejor.
+la tijera|La tijera no es un juguete.
+el alfiler de gancho|El alfiler de gancho está cerrado.
+el patito de goma|Mi patito de goma flota.
+el barquito|Mi barquito navega en la bañera.
+el vaso|Me enjuago con un vaso de agua.
+el guante|Mamá usa un guante para limpiar.
+las antiparras|Uso antiparras para nadar.
+la malla|Mi malla es roja.
+la ropa interior|Me pongo ropa interior limpia.
+la media|Perdí una media.
+la camisa|Mi camisa ya está limpia.
+el short|En casa uso short.
+el pantalón|Este pantalón está sucio.
+el vestido|Su vestido es rosa.
+las ojotas|Uso ojotas en la ducha.
+la pantufla|Mi pantufla es suave.
+la cinta|Tengo una cinta en el pelo.
+el lápiz labial|El lápiz labial de mamá es rojo.
+el microbio|El jabón se lleva los microbios.
+la caca|Hago caca en el inodoro.
+el estornudo|Tapate la nariz cuando estornudás.
+el sudor|Me lavo el sudor.
+el bostezo|Un bostezo grande quiere decir hora de dormir.
+la sonrisa|Tengo una sonrisa limpia.
+el beso|Un beso de buenas noches.
+el nene|El nene salpica en la bañera.
+los anteojos|Me saco los anteojos.
+el osito de peluche|Mi osito de peluche necesita un baño.
+la blusa|Mi blusa está en el gancho.
+la bikini|Su bikini es amarilla.
+el bebé|Al bebé le encanta la hora del baño.
+la cara|Me lavo la cara.
+el pelo|Me lavo el pelo.
+la barba|El abuelo tiene barba.
+el ojo|¡Me arde el jabón en el ojo!
+la nariz|Me sueno la nariz.
+la oreja|Me limpio la oreja.
+la boca|Abrí bien la boca.
+el diente|Me lavo los dientes todos los días.
+la lengua|También me cepillo la lengua.
+el cerebro|Mi cerebro me ayuda a pensar.
+el corazón|Mi corazón hace pum pum.
+los pulmones|Mis pulmones me ayudan a respirar.
+el hueso|Mis huesos me hacen fuerte.
+el cráneo|El cráneo protege mi cerebro.
+la sangre|La sangre es roja.
+el brazo|Me lavo el brazo.
+la mano|Lavate las manos con jabón.
+el dedo|Cuento con el dedo.
+el pulgar|¡Pulgar arriba! ¡Estoy limpio!
+el puño|Cierro el puño.
+la uña|Me corto la uña.
+la pierna|Me lavo la pierna.
+el pie|Tengo el pie en el agua.
+la huella|Una huella mojada en el piso.

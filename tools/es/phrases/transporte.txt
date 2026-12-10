@@ -1,0 +1,50 @@
+¿Me lleva a esta dirección?
+¿Dónde puedo tomar un taxi?
+¿Cuánto sale hasta el aeropuerto?
+A la estación de tren, por favor.
+¿Adónde vamos?|Para onde?
+¿Puede poner el taxímetro, por favor?|Pode ligar o taxímetro, por favor?
+¿Puede parar acá, por favor?
+¿Me abre el baúl, por favor?|Pode abrir o porta-malas, por favor? ("baúl" na Arg/Uru, "maleta" no Chile)
+Quédese con el vuelto.
+Pedí un viaje por la aplicación.
+Estoy esperando en la entrada principal, al lado de la parada de colectivo.
+¿Cuánto tardamos en llegar con este tránsito?
+¿Hay mucho tránsito ahora?
+¿Puede manejar un poco más despacio, por favor?
+¿Dónde está la estación de subte más cercana?|Onde fica a estação de metrô mais próxima?
+Un boleto, por favor.|Uma passagem, por favor.
+¿Cuánto sale un pasaje de ida?
+Un pasaje de ida y vuelta, por favor.
+¿Hay un pase por día?
+¿Qué línea va al centro?
+¿Tengo que hacer combinación para llegar al aeropuerto?|Preciso trocar de trem para chegar ao aeroporto?
+¿De qué andén sale el tren?
+¿Este es el tren que va al aeropuerto?
+¿Cuál es la próxima parada?
+La próxima parada es Estación Central.
+¿Cómo se usa esta máquina de boletos?
+La máquina se quedó con la plata pero no me dio el boleto.
+Boletos, por favor.
+¿Dónde tomo el colectivo a la playa?|Onde eu pego o ônibus para a praia?
+¿Este colectivo va al centro?|Este ônibus vai para o centro?
+¿Puedo pagar con tarjeta en el colectivo?|Posso pagar com cartão no ônibus? (Buenos Aires: cartão SUBE)
+¿Cada cuánto pasa este colectivo los fines de semana?
+¿Me avisa cuando lleguemos a mi parada?
+Me pasé de parada.|Perdi meu ponto.
+¿Está ocupado este asiento?
+Quisiera alquilar un auto.
+Tengo una reserva de un auto chico por cinco días.
+¿El seguro está incluido?
+¿Me muestra su registro de conducir?|Posso ver sua carteira de motorista?
+¿El auto tiene GPS?
+¿Tengo que devolverlo con el tanque lleno?
+¿Qué hago si se rompe el auto?
+¿Dónde está la estación de servicio más cercana?
+Lleno, por favor.|Pode encher o tanque, por favor.
+Surtidor número cuatro, por favor.
+¿Puedo estacionar acá?
+¿Cuánto sale el estacionamiento por hora?
+¿Dónde pago el estacionamiento?
+¿Hay estacionamiento gratis cerca de acá?
+¿Es más rápido ir en tren o en taxi?

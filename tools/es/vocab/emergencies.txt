@@ -1,0 +1,35 @@
+¡Socorro! / ¡Ayuda!|¡Socorro! ¡Que alguien me ayude!
+la emergencia|¡Es una emergencia!
+¡Llamen a una ambulancia!|¡Llamen a una ambulancia, ya!|Argentina: SAME 107; Uruguai: 911; Chile: SAMU 131.
+la ambulancia|La ambulancia ya viene.
+la policía|¡Llamen a la policía!|Argentina: 911 (cidades grandes); Uruguai: 911; Chile: Carabineros 133.
+los bomberos|¡Llamen a los bomberos!|Argentina: 100; Uruguai: 911 ou 104; Chile: 132.
+la guardia / urgencias|Llevalo a la guardia.|Pronto-socorro: "guardia" (Arg/Uru), "urgencia" (Chile).
+lastimado / herido|¿Hay alguien lastimado?
+herido|Dos personas resultaron heridas.
+sangrando|Está sangrando mucho.
+inconsciente / desmayado|¡Está desmayada!
+respirar|No puedo respirar.
+el infarto / el ataque al corazón|Creo que le está dando un infarto.
+¡fuego!|¡Fuego! ¡Salgan del edificio!|Também: "¡Incendio!".
+el humo|Hay humo en la cocina.
+el ladrón / la ladrona|¡Alto! ¡Ladrón!|"Chorro" (gíria Arg/Uru) = ladrão.
+robar|Alguien me robó la billetera.
+asaltado / robado|Me robaron.|"Me afanaron" (gíria, Arg).
+desaparecido|¡Mi hijo desapareció!
+el niño perdido|Encontramos un nene perdido.
+el peligro|¡Peligro! No pasar.
+a salvo|No te preocupes, ya estás a salvo.
+la salida|¿Dónde está la salida?
+el número de emergencias|¿Cuál es el número de emergencias acá?
+¡Pare! / ¡Alto!|¡Alto! ¡No se mueva!
+¡Busquen ayuda!|¡Andá a buscar ayuda!
+la denuncia|Necesitamos hacer la denuncia.|Boletim de ocorrência = "denuncia" (na comisaría/carabineros).
+el terremoto / el temblor|Hubo un terremoto en Chile.|No Chile, tremor pequeno = "temblor"; grande = "terremoto". Fique calmo: os prédios são preparados.
+evacuar|Por favor, evacuen el edificio.
+los primeros auxilios|¿Sabés primeros auxilios?
+el veneno|Mantené el veneno lejos de los chicos.
+atragantarse|¡El bebé se está atragantando!
+Necesito un médico.|Por favor, necesito un médico.
+Es urgente.|Por favor, apúrense, es urgente.
+¿Estás bien?|¡Te caíste! ¿Estás bien?

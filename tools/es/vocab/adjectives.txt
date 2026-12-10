@@ -1,0 +1,98 @@
+bueno|Este es un buen libro.|"Bueno" vira "buen" antes de substantivo masculino.
+malo|Es una mala idea.
+grande|Tienen una casa grande.
+chico / pequeño|Mi hermana chiquita tiene cinco años.|Cone Sul: "chico" é mais usado que "pequeño".
+nuevo|Tengo un trabajo nuevo.
+viejo / antiguo|Esta es una foto vieja.
+joven|Mis padres son jóvenes.
+largo|Fue un día largo.|Falso amigo: "largo" = comprido; largo (pt) = "ancho".
+alto|La montaña es muy alta.
+bajo|El precio es bajo.
+fácil|Este ejercicio es fácil.
+difícil|El español no es difícil.
+difícil / duro|La prueba estuvo difícil.
+rápido|Este auto es muy rápido.
+lento|Internet anda lenta.
+hermoso / lindo|¡Qué día tan lindo!|"Lindo" é muito usado no Cone Sul.
+linda / bonita|Ella es muy linda.
+lindo / guapo|Su marido es lindo.
+feo|Esta camisa es fea.
+tierno|¡El bebé es tan tierno!|"Tierno" = fofo.
+copado / agradable|Tu amigo es muy copado.|"Copado" = legal (Arg). "Bacán" (Chile). "Divino" (Uru).
+amable / bueno|Ella es amable con todos.
+simpático|La gente acá es muy simpática.
+gracioso / divertido|Mi tío es muy gracioso.
+inteligente / vivo|Ella es una chica muy viva.|"Vivo/viva" = esperto.
+inteligente|Los delfines son inteligentes.
+tonto / boludo|Fue un error tonto.|"Boludo" (Arg) é ofensa ou trato entre amigos, dependendo do tom!
+importante|Esto es muy importante.
+genial / bárbaro|¡Qué buena idea!|"¡Bárbaro!" = ótimo! (Arg/Uru).
+maravilloso|La pasamos de maravilla.
+increíble|La vista es increíble.
+genial / buenísimo|¡Está buenísimo!|"¡Está buenísimo!" / "¡Re piola!" (Arg) / "¡Filete!" (Uru) / "¡Bacán!" (Chile).
+terrible|El tránsito está terrible.
+horrible|La comida estaba horrible.
+perfecto|Todo está perfecto.
+correcto / tener razón|Tenés razón.
+verdadero|¿Es verdad?
+falso|¿Verdadero o falso?
+mismo / igual|Tenemos los mismos zapatos.
+diferente|Somos muy diferentes.
+posible|¿Es posible?
+imposible|Nada es imposible.
+listo|¿Estás listo?
+libre|¿Estás libre esta noche?
+lleno de|La caja está llena de juguetes.
+vacío|La heladera está vacía.
+pesado|Esta caja es pesada.
+liviano|Este bolso es muy liviano.|Leve: "liviano" (Cone Sul); "ligero" (Espanha).
+suave / blando|La cama es muy blanda.
+ancho|El río es muy ancho.
+angosto / estrecho|La calle es angosta.
+profundo / hondo|Acá la pileta es honda.
+poco profundo / bajo|El agua es baja.
+grueso|Este libro es grueso.
+fuerte / ruidoso|La música está demasiado fuerte.
+famoso|Él es un cantante famoso.
+popular|Este restaurante es muy popular.
+normal|Es un día normal.
+raro / extraño|Qué raro.|"Raro" = estranho (não "incomum").
+simple / sencillo|La receta es sencilla.
+especial|Hoy es un día especial.
+favorito|¿Cuál es tu comida favorita?
+útil|Esta aplicación es muy útil.
+inútil|Este celular viejo es inútil.
+cuidadoso|¡Tené cuidado!
+vago / perezoso|¡No seas vago!|"Vago" = preguiçoso (Cone Sul). Chile: "flojo".
+educado|Los chicos son muy educados.
+maleducado / grosero|No seas maleducado.
+honesto|Él es un hombre honesto.
+generoso|Mi abuela es muy generosa.
+egoísta|No seas egoísta, compartí tus juguetes.
+rápido|¿Te puedo hacer una pregunta rápida?
+claro / transparente|El agua es muy transparente.
+próximo / que viene|Nos vemos la próxima.
+propio|Tengo mi propia pieza.
+entero|Me comí la pizza entera.
+público|Este es un parque público.
+privado|Esta es una playa privada.
+moderno|El edificio es muy moderno.
+antiguo|Roma es una ciudad antigua.
+enorme|¡La casa es enorme!
+chiquito / diminuto|El bebé tiene las manos chiquitas.|Diminutivos com "-ito/-ita" são marca do carinho no Cone Sul.
+afilado|El cuchillo está afilado.
+con suerte / suertudo|¡Qué suerte tenés!
+bien|Todo bien.|"¿Todo bien?" — "Todo bien." Cumprimento típico na Argentina e no Uruguai.
+vivo|El pez sigue vivo.
+muerto|La planta está muerta.
+justo|¡No es justo!
+necesario|¿Es necesario?
+parecido|Nuestras casas son parecidas.
+excelente|¡Excelente trabajo!
+completo|La lista está completa.
+complicado|Es una historia complicada.
+loco|¿Estás loco?
+bobo / tonto|¡No seas bobo!
+serio|¿En serio?
+seguro|¿Estás seguro?
+principal|Esta es la calle principal.

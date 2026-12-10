@@ -1,0 +1,143 @@
+el sillón|Nos sentamos en el sillón.
+la silla|Sentate en la silla.
+la puerta|Cerrá la puerta, por favor.
+el cuadro|El cuadro está en la pared.
+la planta|Regá la planta.
+el reloj|El reloj marca las tres.
+la vela|Prendé la vela.
+el florero|El florero es viejo.
+la estatua|La estatua es de piedra.
+la llave|¿Dónde está la llave?
+el candado|El candado está cerrado.
+la campana|Tocá la campana.
+la escalera|Papá sube la escalera.
+la escoba|Barré con la escoba.
+el balde|El balde está lleno de agua.
+el matafuego|El matafuego es rojo.
+la leña|Poné leña en el fuego.
+el ladrillo|La pared tiene ladrillos rojos.
+la tele|Miramos tele a la noche.
+el celular|¡Está sonando mi celular!
+el teléfono|El abuelo tiene un teléfono viejo.
+la notebook|Estudio en mi notebook.
+la computadora|La computadora está prendida.
+el teclado|Escribí en el teclado.
+el mouse|Hacé clic con el mouse.
+la impresora|La impresora es lenta.
+la cámara|¡Sonreí para la cámara!
+la filmadora|Papá tiene una filmadora.
+la película|Miremos una película.
+la radio|Prendé la radio.
+los auriculares|Escucho con auriculares.
+el micrófono|Cantá en el micrófono.
+el parlante|El parlante está muy fuerte.
+la pila|La pila está baja.
+el enchufe|Enchufalo.
+la lamparita|La lamparita está apagada.
+la antena|La antena está en el techo.
+el CD|Poné el CD.
+el DVD|Este DVD es de dibujitos.
+el casete de video|El casete de video es muy viejo.
+el cronómetro|Empezá el cronómetro.
+el temporizador|Poné el temporizador.
+el reloj de arena|La arena cae en el reloj de arena.
+el termómetro|El termómetro dice calor.
+la brújula|La brújula apunta al norte.
+la guitarra|Toco la guitarra.
+el piano|Ella toca el piano.
+el tambor|Golpeá el tambor.
+la trompeta|La trompeta suena fuerte.
+el saxofón|Él toca el saxofón.
+el violín|El violín suena hermoso.
+el banjo|El abuelo toca el banjo.
+el acordeón|El acordeón es pesado.
+la música|Me encanta la música.
+la partitura|Leé la partitura.
+la pelota de fútbol|Pateá la pelota de fútbol.
+la pelota de básquet|Hacé picar la pelota de básquet.
+la pelota de fútbol americano|Tirá la pelota de fútbol americano.
+la pelota de béisbol|Agarrá la pelota de béisbol.
+la pelota de tenis|La pelota de tenis es amarilla.
+la pelota de vóley|Jugamos con una pelota de vóley.
+la pelota de rugby|La pelota de rugby es ovalada.
+la bola de billar|La bola de billar es negra.
+el ping-pong|Juguemos al ping-pong.
+el bádminton|El bádminton es divertido.
+el palo de hockey|Él tiene un palo de hockey.
+el golf|El abuelo juega al golf.
+el guante de boxeo|El guante de boxeo es rojo.
+los esquís|Los esquís son largos.
+el trineo|Andamos en trineo.
+el arco y la flecha|Él tira con arco y flecha.
+la caña de pescar|Papá tiene una caña de pescar.
+el arco|¡La pelota entró al arco!
+el disco volador|Tirame el disco volador.
+el trofeo|¡Ganamos el trofeo!
+la medalla|Tengo una medalla de oro.
+el ajedrez|Juguemos al ajedrez.
+los dados|Tirá los dados.
+las cartas|Jugamos a las cartas.
+el blanco|Pegale al blanco.
+el bowling|El bowling es divertido.
+el mahjong|La abuela juega al mahjong.
+el clip|Usá un clip.
+la chinche|Poné una chinche en el pizarrón.
+la carpeta|El papel está en la carpeta.
+el calendario|Mirá el calendario.
+la carta|Escribo una carta.
+la caja|La caja está vacía.
+el buzón|Poné la carta en el buzón.
+el tacho de basura|Tiralo al tacho de basura.
+la pluma|El abuelo usa pluma.
+el papel|Necesito una hoja de papel.
+el diario|Papá lee el diario.
+el maletín|Mamá lleva su maletín.
+el gráfico|Mirá este gráfico.
+la lupa|Mirá con la lupa.
+el archivador|El archivador es gris.
+el portapapeles|La lista está en el portapapeles.
+la etiqueta|Leé la etiqueta.
+el anotador|Anotalo en el anotador.
+la moneda|Encontré una moneda.
+el martillo|Papá usa un martillo.
+el destornillador|Pasame el destornillador.
+la llave inglesa|La llave inglesa es pesada.
+el serrucho|Cortá la madera con el serrucho.
+el tornillo|El tornillo está flojo.
+el engranaje|El engranaje gira.
+la caja de herramientas|Abrí la caja de herramientas.
+el hacha|El hacha está afilada.
+el pico|El pico es pesado.
+el imán|El imán está en la heladera.
+el gancho|Colgá el abrigo en el gancho.
+la cadena|La cadena es larga.
+la prensa|Sostené la madera con una prensa.
+el globo|El globo es rojo.
+el regalo|Este regalo es para vos.
+la torta de cumpleaños|Soplá las velitas de la torta.
+el cupcake|Quiero un cupcake.
+la fiesta|¡Bienvenidos a la fiesta!
+el papel picado|¡Tirá el papel picado!
+la piñata|¡Pegale a la piñata!
+los fuegos artificiales|Los fuegos artificiales son hermosos.
+la bengala|Agarrá la bengala.
+la entrada|Tengo una entrada.
+el árbol de Navidad|Decoramos el árbol de Navidad.
+el pochoclo|Comemos pochoclo y miramos tele.
+la rosa|La rosa es roja.
+el girasol|El girasol es alto.
+el tulipán|El tulipán es rosa.
+la margarita|Junto una margarita.
+la flor del árbol|La flor del árbol es rosa.
+el ramo de flores|Este ramo es para mamá.
+el hibisco|El hibisco es rojo.
+la flor marchita|La flor marchita necesita agua.
+el cactus|¡No toques el cactus!
+el trébol|Encontré un trébol.
+el hueso|El perro tiene un hueso.
+las huellas de patas|Veo huellas de patas.
+el pez|El pez nada en la pecera.
+el gato|El gato duerme en el sillón.
+el perro|El perro quiere jugar.
+el loro|El loro sabe hablar.
+el hámster|Mi hámster es chiquito.

@@ -1,0 +1,20 @@
+enero|En enero hace mucho calor acá.
+febrero|El carnaval es en febrero.
+marzo|Las clases empiezan en marzo.
+abril|La Pascua es en abril.
+mayo|Mi cumpleaños es en mayo.
+junio|En junio bailamos.
+julio|Julio es muy frío.
+agosto|Agosto tiene días de viento.
+septiembre|La primavera empieza en septiembre.
+octubre|El Día del Niño es en octubre.
+noviembre|Noviembre ya es casi verano.
+diciembre|La Navidad es en diciembre.
+el mes|Un año tiene doce meses.
+el año|¡Este año es genial!
+el cumpleaños|¡Hoy es mi cumpleaños!
+el feriado|Mañana es feriado.
+el calendario|Mirá el calendario.
+la fecha|¿Qué fecha es hoy?
+la Navidad|Me encanta la Navidad.
+el Año Nuevo|¡Feliz Año Nuevo!

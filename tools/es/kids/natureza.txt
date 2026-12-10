@@ -1,0 +1,61 @@
+el árbol|El árbol es alto.
+la flor|Te regalo una flor.
+la hoja|La hoja es verde.
+el pasto|El pasto es suave.
+la montaña|La montaña es alta.
+la montaña nevada|La montaña nevada es blanca.
+el volcán|El volcán está caliente.
+el río|El río es largo.
+el lago|Nadamos en el lago.
+el mar|El mar es azul.
+el océano|Las ballenas viven en el océano.
+la ola|¡La ola es grande!
+la playa|Jugamos en la playa.
+la arena|La arena está caliente.
+la isla|La isla es chiquita.
+el desierto|El desierto es seco.
+el bosque|Muchos animales viven en el bosque.
+la selva|Los monos viven en la selva.
+el cielo|El cielo está lleno de estrellas.
+la estrella|Veo una estrella.
+la luna|La luna brilla.
+el sol|El sol está brillando.
+el planeta|Saturno es un planeta.
+la Tierra|Vivimos en la Tierra.
+el mundo|El mundo es grande.
+la piedra|Esta piedra es pesada.
+la tierra|El gusano está en la tierra.
+la cascada|La cascada es hermosa.
+la cueva|Los murciélagos viven en la cueva.
+el campo|El caballo corre en el campo.
+el jardín|La abuela tiene un jardín.
+la semilla|Plantá la semilla.
+la planta|La planta necesita agua.
+el hongo|El hongo es rojo.
+el cactus|¡No toques el cactus!
+la palmera|La palmera es alta.
+el fuego|El fuego quema.
+el agua|Las plantas necesitan agua.
+el aire|Necesitamos aire limpio.
+el hielo|El hielo se está derritiendo.
+la nieve|La nieve es blanca.
+el arcoíris|El arcoíris tiene siete colores.
+la nube|La nube es blanca.
+el girasol|El girasol es amarillo.
+la rosa|Esta rosa es roja.
+el tulipán|Me gustan los tulipanes.
+la madera|La mesa es de madera.
+el amanecer|El amanecer es naranja.
+el atardecer|Miremos el atardecer.
+el cometa|¡Mirá, un cometa!
+la estrella fugaz|Pedí un deseo a la estrella fugaz.
+el caracol de mar|Encuentro un caracol en la playa.
+el trébol|El trébol da suerte.
+la hoja seca|La hoja seca es marrón.
+el pájaro|El pájaro canta.
+el pez|El pez nada en el río.
+la vaquita de San Antonio|La vaquita de San Antonio es roja.
+la mariposa|La mariposa es linda.
+la abeja|La abeja hace miel.
+reciclar|¡Reciclemos las botellas!
+la naturaleza|Me encanta la naturaleza.

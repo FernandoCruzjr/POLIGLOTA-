@@ -1,0 +1,25 @@
+el color|¿Cuál es tu color favorito?
+rojo|Tengo un auto rojo.
+azul|El cielo es azul.
+verde|La bandera de Brasil es verde y amarilla.
+amarillo|Las bananas son amarillas.
+negro|Me encanta mi vestido negro.
+blanco|Las paredes son blancas.
+naranja|Su pieza está pintada de naranja.
+rosa / rosado|La pieza del bebé es rosada.
+violeta / morado|Las uvas son violetas.
+marrón|El perro tiene ojos marrones.|Chile também: "café" para marrom.
+gris|Hoy el cielo está gris.
+beige|El sillón es beige.
+dorado / oro|Ella usó un vestido dorado.
+plateado / plata|Tengo un auto plateado.
+oscuro|Prefiero los colores oscuros.
+celeste|La camisa del bebé es celeste.|"Celeste" = azul-claro: a cor da bandeira argentina e da seleção uruguaia!
+verde oscuro|Él usó una campera verde oscuro.
+vivo / brillante|Me gustan los colores vivos.
+colorido|La feria es muy colorida.
+azul marino|El uniforme es azul marino.
+turquesa|Acá el mar es turquesa.
+el arcoíris|¡Mirá, un arcoíris!
+la pintura / pintar|Necesitamos más pintura azul.
+el tono|Quiero un tono de verde más claro.

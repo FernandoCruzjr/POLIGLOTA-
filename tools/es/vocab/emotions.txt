@@ -1,0 +1,45 @@
+feliz / contento|¡Hoy estoy tan feliz!
+triste|¿Por qué estás triste?
+enojado|Mamá está enojada conmigo.|"Enojado" (Arg/Uru/Chile). Espanha: "enfadado".
+con miedo|No tengas miedo.
+asustado|El bebé se asustó con el perro.
+preocupado|Estoy preocupado por la prueba.
+nervioso|Estoy nervioso por la entrevista.
+tranquilo / calmo|Quedate tranquilo.|"Tranqui" (informal) = relaxa.
+entusiasmado / emocionado|Los chicos están entusiasmados con el viaje.
+sorprendido|Me sorprendió verte.
+orgulloso|Estoy orgulloso de vos.
+celoso|Él tiene celos de su hermano.
+solo|El abuelo a veces se siente solo.
+avergonzado / con vergüenza|¡Me dio tanta vergüenza!|Lembrete: "embarazada" = grávida. Envergonhado = "con vergüenza".
+avergonzado|Él estaba avergonzado de lo que hizo.
+tímido|Mi hijo es muy tímido.
+confundido|Estoy confundido. ¿Me explicás de nuevo?
+molesto / mal|Ella está mal con su amiga.
+decepcionado|Estoy decepcionado con el resultado.
+agradecido|Estoy agradecido por tu ayuda.
+relajado|En vacaciones me siento relajado.
+estresado|Estoy estresado por el trabajo.
+contento|Me alegra que hayas venido.
+alegre|Ella siempre está alegre.
+malhumorado|Él está malhumorado a la mañana.
+con nostalgia / extrañando|En Londres extrañaba mi casa.|Saudade: "nostalgia" ou "extrañar".
+sentir / sentirse|¿Cómo te sentís?
+el sentimiento|Tengo un buen presentimiento con esto.
+la sonrisa / sonreír|El bebé tiene una sonrisa hermosa.
+reír / reírse|Ese chiste me hizo reír.
+llorar|El bebé está llorando.
+las lágrimas|Tenía lágrimas en los ojos.
+el miedo|Él le tiene miedo a las alturas.
+la esperanza / esperar|Espero que te guste.
+el humor / el ánimo|Hoy estoy de buen humor.
+de mal humor|Papá está de mal humor hoy.
+odiar|Odio levantarme temprano.
+fastidiado / harto|Me tiene harto el ruido.|"Estoy podrido" = estou de saco cheio (Arg).
+satisfecho|¿Está satisfecho con el servicio?
+curioso|Los chicos son muy curiosos.
+valiente|Fuiste muy valiente.
+en paz / tranquilo|La playa es tan tranquila.
+agradecido|Estoy agradecido por mi familia.
+querido|Sos muy querido.
+frustrado|Me siento frustrado cuando no entiendo.

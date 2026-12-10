@@ -1,0 +1,50 @@
+Dos entradas, por favor.
+¿Cuánto sale la entrada?
+¿Hay descuento para chicos?
+¿Hay descuento para jubilados?|Tem desconto para aposentados/idosos?
+¿Hay descuento para estudiantes?
+¿Puedo comprar las entradas por internet?
+¿La entrada es gratis?
+¿Tienen entrada familiar?
+Un adulto y dos chicos, por favor.
+¿Esta entrada incluye la exposición?
+¿Puedo usar esta entrada mañana?
+¿Quedan entradas para hoy?
+¿Me muestra su entrada, por favor?
+Está agotado.
+¿A qué hora abre?
+¿A qué hora cierra?
+¿Abre los domingos?
+¿Cuánto dura la visita?
+¿Cuándo es la próxima función?
+¿A qué hora es el último ingreso?
+Cerramos en quince minutos.
+¿Hay visita guiada?
+¿Tienen alguna excursión en portugués?
+¿A qué hora empieza la excursión?
+¿De dónde sale la excursión?
+¿El almuerzo está incluido en la excursión?
+¿Hay audioguía?
+¿Qué nos recomienda ver acá?
+¿Podemos reservar una excursión para mañana a la mañana?
+Por favor, no se separen del grupo.
+¿Es apto para chicos chiquitos?
+¿Nos sacás una foto?|Você pode tirar uma foto nossa?
+¿Puedo sacar fotos acá?
+Solo tenés que apretar este botón.
+¡Una más, por favor!
+¿Podés sacar el edificio en la foto?
+No se permiten fotos con flash.
+¿Querés que te saque una a vos también?
+¿Esta es la fila para las entradas?
+¿Cuánto hay que esperar?
+¿Dónde está la entrada?
+¿Hay pase rápido?|Tem passe para furar fila?
+¿Dónde podemos alquilar reposeras?|Onde podemos alugar cadeiras de praia?
+¿Es seguro nadar acá?
+¿Dónde está la tienda de recuerdos?
+¿Cuál es la altura mínima para este juego?
+¿Cómo va a estar el tiempo mañana?
+¿Va a llover hoy?
+¿Se suspende la excursión si llueve?
+¿Conviene llevar abrigo?|Devemos levar um casaco?

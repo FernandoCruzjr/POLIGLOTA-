@@ -1,0 +1,35 @@
+el banco|Tengo que ir al banco.
+la cuenta bancaria|Abrí una cuenta bancaria.
+el cajero automático|¿Hay un cajero cerca?|Na Argentina, "Banelco" e "Link" são as redes de caixas.
+sacar / extraer|Quiero sacar 100 reales.
+la extracción / el retiro|Hay un límite para las extracciones.
+depositar|Deposité mi sueldo.
+la transferencia / transferir|Te hago una transferencia.
+el saldo|Consultá tu saldo.
+el resumen de cuenta|Necesito el resumen de la cuenta.|Extrato: "resumen" (Arg), "estado de cuenta" (Uru), "cartola" (Chile).
+la tarjeta de débito|Pago con tarjeta de débito.
+el PIN / la clave|Ingresá tu clave.
+el préstamo|Sacamos un préstamo para comprar el auto.
+los intereses|La tasa de interés es alta.
+el cajero / la cajera|Preguntale al cajero.
+la sucursal|¿A qué sucursal vas?
+el home banking|Hago todo por home banking.
+la app del banco|Pagá con la app del banco.|Na Argentina, "Mercado Pago" é muito usado; no Uruguai, "Prex".
+el cheque|Ya nadie usa cheques.
+firmar un formulario|Por favor, firme este formulario.
+el formulario|Complete este formulario.
+completar / llenar|Complete el formulario, por favor.
+abrir una cuenta|Quiero abrir una cuenta.
+cerrar una cuenta|Quiero cerrar mi cuenta.
+el tipo de cambio / la cotización|¿Cuál es la cotización hoy?
+el pago|El pago fue aprobado.
+aprobado|Tu préstamo fue aprobado.
+rechazado|Me rechazaron la tarjeta.
+la fecha de vencimiento|¿Cuándo vence?
+el fraude / la estafa|Llamá al banco si sospechás una estafa.
+bloquear la tarjeta|Perdí la tarjeta. Por favor, bloquéenla.
+la caja de seguridad|Las joyas están en una caja de seguridad.
+el código de seguridad|Ingresá el código de seguridad.
+la firma|Su firma, por favor.
+el documento de identidad|Traé tu documento de identidad.|Argentina: "DNI"; Uruguai: "cédula"; Chile: "carnet" ou "cédula".
+la transferencia bancaria|Mandé la plata por transferencia.

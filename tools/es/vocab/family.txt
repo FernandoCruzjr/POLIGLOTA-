@@ -1,0 +1,45 @@
+la familia|Quiero mucho a mi familia.
+la madre|Mi madre es maestra.
+el padre|Mi padre trabaja mucho.
+la mamá / la vieja|¡Mamá, tengo hambre!|"Mi vieja" e "mi viejo" = minha mãe/meu pai, carinhoso (Arg/Uru).
+el papá|Papá cocina hoy.
+los padres|Mis padres viven en Recife.|"Padres" = pais; parentes = "parientes"!
+el hijo|Su hijo tiene cinco años.
+la hija|Nuestra hija acaba de cumplir un año.
+los hijos / los chicos|Tienen tres hijos.
+el chico / el nene|Los chicos están jugando afuera.|Criança: "chico/nene" (Arg/Uru), "niño/cabro chico" (Chile).
+el bebé|El bebé está durmiendo.|Chile: "la guagua" (bebê)!
+el hermano|Mi hermano es más grande que yo.|"Más grande" = mais velho.
+la hermana|Mi hermana vive en Canadá.
+los hermanos|¿Tenés hermanos?
+la abuela|Mi abuela hace tortas buenísimas.
+el abuelo|Mi abuelo cuenta historias divertidas.
+la abu / la abuelita|Visitemos a la abuela el domingo.
+el abuelito|El abuelo tiene noventa años.
+los abuelos|Mis abuelos viven en el campo.
+el nieto|Su nieto es médico.
+la nieta|Ella tiene una nieta.
+los nietos|Tienen seis nietos.
+el tío|Mi tío vive en Portugal.
+la tía|Mi tía es muy divertida.
+el primo / la prima|Mi prima es mi mejor amiga.
+el sobrino|Mi sobrino empieza el colegio.
+la sobrina|A mi sobrina le encanta dibujar.
+el marido / el esposo|Su marido es piloto.
+la esposa / la mujer|Esta es mi esposa, Ana.
+los mellizos / los gemelos|Mis hermanas son mellizas.
+hijo único / hija única|Soy hijo único.
+el suegro|Mi suegro es muy amable.
+la suegra|Mi suegra vive con nosotros.
+el cuñado|Mi cuñado es mecánico.
+la cuñada|Mi cuñada nos está visitando.
+el padrastro|Mi padrastro es un buen hombre.
+la madrastra|Ella se lleva bien con su madrastra.
+los parientes|Todos nuestros parientes vinieron para Navidad.
+la madrina|Mi hermana es la madrina del bebé.
+el padrino|¿Quién es tu padrino?
+criar|Criaron cuatro hijos.
+cuidar a|Cuido a mi hermanito.
+parecerse a|Te parecés a tu papá.
+crecer|Los chicos crecen tan rápido.
+el cumpleaños|Hoy es el cumpleaños de mi hija.|"Cumple" (informal). "¡Feliz cumple!"

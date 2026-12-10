@@ -1,0 +1,41 @@
+feliz|Hoy estoy feliz.
+triste|El nene está triste.
+enojado|Papá está enojado.
+asustado|Tengo miedo de la oscuridad.
+sorprendido|¡Ella está sorprendida!
+cansado|Estoy muy cansado.
+con sueño|El bebé tiene sueño.
+entusiasmado|¡Estoy re entusiasmado con el viaje!
+aburrido|Estoy aburrido.
+nervioso|Estoy nervioso por la prueba.
+tímido|Mi hermana es tímida.
+con vergüenza|¡Me da tanta vergüenza!
+orgulloso|Mamá está orgullosa de mí.
+tranquilo|Quedate tranquilo y respirá.
+preocupado|La abuela está preocupada.
+confundido|Estoy confundido.
+enfermo|Hoy estoy enfermo.
+con hambre|¡Tengo hambre!
+con sed|Tengo sed.
+el amor|Quiero mucho a mi familia.
+reír|Nos reímos juntos.
+llorar|No llores, bebé.
+sonreír|¡Qué linda sonrisa!
+estoy feliz|Estoy feliz de verte.
+estoy triste|Hoy estoy triste.
+te quiero|Te quiero, mamá.
+celoso|Mi hermano está celoso.
+solo|Me siento solo.
+agradecido|Estoy agradecido.
+valiente|¡Sos muy valiente!
+bobo|¡No seas bobo!
+relajado|Me siento relajado.
+con asco|¡Qué asco!
+molesto|Ella está molesta.
+curioso|El gato es curioso.
+enamorado|Él está enamorado.
+lastimado|Tengo la pierna lastimada.
+el abrazo|¡Dame un abrazo!
+con miedo|No tengas miedo.
+alegre|La fiesta es alegre.
+el sentimiento|¿Cómo te sentís?

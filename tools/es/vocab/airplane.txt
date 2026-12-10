@@ -1,0 +1,40 @@
+el avión|El avión es muy grande.
+el avión|El avión aterriza al mediodía.
+el piloto / la piloto|El piloto nos saludó.
+el auxiliar de a bordo / la azafata|Pedile agua a la azafata.
+la tripulación|La tripulación fue muy amable.
+el asiento|Este es mi asiento.
+el asiento de ventanilla|Prefiero un asiento de ventanilla.
+el asiento de pasillo|¿Me da un asiento de pasillo?
+el pasillo|Por favor, mantengan el pasillo libre.
+la fila|Mi asiento está en la fila 15.
+el cinturón de seguridad|Abróchese el cinturón de seguridad.
+abrochar|Por favor, abróchense los cinturones.
+despegar|El avión va a despegar pronto.
+el despegue|El despegue fue muy suave.
+aterrizar|Vamos a aterrizar en veinte minutos.
+el aterrizaje|El aterrizaje fue un poco movido.
+la turbulencia|Por favor, siéntese, hay turbulencia.
+el ala|Veo el ala desde mi ventanilla.
+el motor|Los motores hacen mucho ruido.
+la cabina|La cabina está fría.
+el compartimiento superior|Ponga su bolso en el compartimiento superior.
+la mesita|Por favor, cierre su mesita.
+la manta|¿Me da una manta, por favor?|Também: "frazada" (Arg/Uru).
+la almohada|Esta almohada es muy chiquita.
+los auriculares|¿Tiene auriculares?
+el chaleco salvavidas|Su chaleco salvavidas está debajo del asiento.
+la salida de emergencia|Por favor, observen las salidas de emergencia.
+la máscara de oxígeno|Una máscara de oxígeno va a caer desde arriba.
+el baño|El baño está al fondo.
+la comida|Sirven una comida en este vuelo.
+el snack / la merienda|¿Quiere un snack?
+la clase económica|Siempre vuelo en clase económica.
+la clase ejecutiva|La clase ejecutiva es cara.
+la primera clase|Ella voló en primera clase.
+el comandante|Les habla el comandante.
+la altitud|Estamos volando a una gran altitud.
+la posición vertical|Ponga su asiento en posición vertical.
+mareado|Me siento un poco mareado.
+el vuelo directo|¿Hay un vuelo directo a Londres?
+volar|Me gusta volar de noche.

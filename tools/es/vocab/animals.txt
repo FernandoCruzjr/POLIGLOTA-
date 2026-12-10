@@ -1,0 +1,60 @@
+el animal|¿Cuál es tu animal favorito?
+el perro|Nuestro perro es muy amigable.|Chile: "quiltro" = vira-lata.
+el gato|El gato está durmiendo.
+el cachorro|¡Mirá qué lindo el cachorro!|"Cachorro" em espanhol = filhote! Cachorro adulto = "perro".
+el gatito|El gatito está jugando.
+la mascota|¿Tenés mascota?
+el pájaro|Un pájaro está cantando.
+el pez|Los chicos miraron los peces en el acuario.
+el caballo|¿Sabés andar a caballo?
+la vaca|La vaca da leche.
+el cerdo / el chancho|El chancho está en el barro.
+la gallina|La gallina puso un huevo.
+el gallo|El gallo nos despierta.
+el pato|Los patos están en el lago.
+la oveja|Las ovejas están en el campo.|A Patagônia tem milhões de ovelhas.
+la cabra|La cabra come de todo.
+el conejo|El conejo está comiendo una zanahoria.
+el ratón|¡Vi un ratón en la cocina!
+la rata|Hay ratas en la casa vieja.
+el león|El león es el rey de la selva.
+el tigre|Los tigres tienen rayas.
+el elefante|Los elefantes son muy grandes.
+el mono|El mono está comiendo una banana.
+la jirafa|Las jirafas tienen el cuello largo.
+la cebra|La cebra es blanca y negra.
+el oso|Los osos duermen en invierno.
+el lobo|El lobo aúlla de noche.|"Lobo marino" = leão-marinho, comum na costa do Uruguai e da Patagônia.
+el zorro|El zorro es muy astuto.
+la serpiente / la víbora|¡Cuidado, hay una víbora!
+la rana / el sapo|La rana saltó al agua.
+la tortuga|Las tortugas marinas están protegidas.
+el cocodrilo / el yacaré|Los yacarés viven en los ríos.|"Yacaré" = jacaré, no norte da Argentina.
+el tiburón|Los tiburones viven en el océano.
+la ballena|¡Vimos una ballena desde el barco!|Península Valdés (Argentina): baleias-francas de junho a dezembro.
+el delfín|Los delfines son muy inteligentes.
+el loro|El loro sabe hablar.
+la lechuza / el búho|Las lechuzas cazan de noche.
+el águila|El águila vuela muy alto.|O condor andino é o símbolo do Chile.
+el insecto / el bicho|En verano hay muchos bichos.
+la abeja|Las abejas hacen miel.
+la mariposa|¡Mirá la mariposa!
+la hormiga|Hay hormigas en el azúcar.
+la araña|Les tengo miedo a las arañas.
+el mosquito|Me están picando los mosquitos.|Arg também: "zancudo" (Chile).
+la mosca|¡Hay una mosca en mi sopa!
+la cucaracha|Vi una cucaracha en la cocina.
+el gusano / la lombriz|Los pájaros comen gusanos.
+el murciélago|Los murciélagos salen de noche.
+la ardilla|Una ardilla subió al árbol.
+el ciervo / el venado|Vimos un ciervo en el bosque.|O "huemul" é o cervo símbolo do Chile.
+el pingüino|Los pingüinos no pueden volar.|Pinguins de Magalhães: Punta Tombo (Argentina) e Chiloé (Chile).
+la cola|El perro está moviendo la cola.
+el pelaje / el pelo|El gato tiene el pelo suave.
+la pluma|Encontré una pluma azul.
+la pata|El perro se lastimó la pata.
+ladrar|El perro les ladra a los extraños.
+dar de comer|No te olvides de darle de comer al gato.
+pasear al perro|Paseo al perro todas las mañanas.|Buenos Aires tem os famosos "paseadores de perros".
+la jaula|El pájaro está en la jaula.
+el veterinario|Llevá el perro al veterinario.|"Veterinaria" = clínica veterinária.

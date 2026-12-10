@@ -1,0 +1,154 @@
+rojo|Mi color favorito es el rojo.
+azul|Mi color favorito es el azul.
+amarillo|Mi color favorito es el amarillo.
+verde|Mi color favorito es el verde.
+naranja|Mi color favorito es el naranja.
+violeta|Mi color favorito es el violeta.
+rosa|Mi color favorito es el rosa.
+marrón|Mi color favorito es el marrón.
+negro|Mi color favorito es el negro.
+blanco|Mi color favorito es el blanco.
+gris|Mi color favorito es el gris.
+dorado|Mi color favorito es el dorado.
+plateado|Mi color favorito es el plateado.
+celeste|Me gusta el celeste.
+azul oscuro|Me gusta el azul oscuro.
+azul marino|Me gusta el azul marino.
+celeste cielo|Me gusta el celeste cielo.
+verde claro|Me gusta el verde claro.
+verde oscuro|Me gusta el verde oscuro.
+verde lima|Me gusta el verde lima.
+verde oliva|Me gusta el verde oliva.
+turquesa|Me gusta el turquesa.
+beige|Me gusta el beige.
+crema|Me gusta el color crema.
+violeta claro|Me gusta el violeta claro.
+lila|Me gusta el lila.
+bordó|Me gusta el bordó.
+coral|Me gusta el coral.
+salmón|Me gusta el salmón.
+fucsia|Me gusta el fucsia.
+caqui|Me gusta el caqui.
+gris claro|Me gusta el gris claro.
+gris oscuro|Me gusta el gris oscuro.
+banana amarilla|La banana es amarilla.
+manzana roja|La manzana es roja.
+limón amarillo|El limón es amarillo.
+frutilla roja|La frutilla es roja.
+cereza roja|La cereza es roja.
+uvas violetas|Las uvas son violetas.
+sandía verde|La sandía es verde.
+ananá amarillo|El ananá es amarillo.
+zanahoria naranja|La zanahoria es naranja.
+brócoli verde|El brócoli es verde.
+choclo amarillo|El choclo es amarillo.
+berenjena violeta|La berenjena es violeta.
+lechuga verde|La lechuga es verde.
+pepino verde|El pepino es verde.
+zapallo naranja|El zapallo es naranja.
+palta verde|La palta es verde.
+aceituna verde|La aceituna es verde.
+hongo rojo|El hongo es rojo.
+morrón verde|El morrón es verde.
+papa marrón|La papa es marrón.
+huevo blanco|El huevo es blanco.
+leche blanca|La leche es blanca.
+queso amarillo|El queso es amarillo.
+manteca amarilla|La manteca es amarilla.
+miel dorada|La miel es dorada.
+corona dorada|La corona es dorada.
+luna amarilla|La luna es amarilla.
+estrella amarilla|La estrella es amarilla.
+sol amarillo|El sol es amarillo.
+lápiz amarillo|El lápiz es amarillo.
+planta verde|La planta es verde.
+cactus verde|El cactus es verde.
+rosa roja|La rosa es roja.
+girasol amarillo|El girasol es amarillo.
+tulipán rosa|El tulipán es rosa.
+trébol verde|El trébol es verde.
+bola de billar negra|La bola de billar es negra.
+matafuego rojo|El matafuego es rojo.
+globo rojo|El globo es rojo.
+moneda dorada|La moneda es dorada.
+llave dorada|La llave es dorada.
+campana dorada|La campana es dorada.
+trofeo dorado|El trofeo es dorado.
+flamenco rosa|El flamenco es rosa.
+chancho rosado|El chancho es rosado.
+elefante gris|El elefante es gris.
+cisne blanco|El cisne es blanco.
+delfín gris|El delfín es gris.
+ballena azul|La ballena es azul.
+tiburón gris|El tiburón es gris.
+cangrejo rojo|El cangrejo es rojo.
+langosta roja|La langosta es roja.
+oso marrón|El oso es marrón.
+zorro naranja|El zorro es naranja.
+tigre naranja|El tigre es naranja.
+cocodrilo verde|El cocodrilo es verde.
+lagartija verde|La lagartija es verde.
+víbora verde|La víbora es verde.
+tortuga verde|La tortuga es verde.
+pollito amarillo|El pollito es amarillo.
+murciélago negro|El murciélago es negro.
+araña negra|La araña es negra.
+jirafa amarilla|La jirafa es amarilla.
+dinosaurio verde|El dinosaurio es verde.
+unicornio blanco|El unicornio es blanco.
+oruga verde|La oruga es verde.
+inodoro blanco|El inodoro es blanco.
+patito de goma amarillo|El patito de goma es amarillo.
+lápiz labial rojo|El lápiz labial es rojo.
+diente blanco|El diente es blanco.
+lengua rosada|La lengua es rosada.
+hueso blanco|El hueso es blanco.
+botas marrones|Las botas son marrones.
+tijera roja|La tijera es roja.
+pincel marrón|El pincel es marrón.
+cohete rojo|El cohete es rojo.
+fantasma blanco|El fantasma es blanco.
+extraterrestre verde|El extraterrestre es verde.
+planeta naranja|El planeta es naranja.
+robot gris|El robot es gris.
+caracol marrón|El caracol es marrón.
+pingüino negro|El pingüino es negro.
+panda blanco|El panda es blanco.
+cebra blanca|La cebra es blanca.
+ardilla marrón|La ardilla es marrón.
+paloma blanca|La paloma es blanca.
+águila marrón|El águila es marrón.
+vaca blanca|La vaca es blanca.
+corazón rojo|¡Mirá! Un corazón rojo.
+corazón naranja|¡Mirá! Un corazón naranja.
+corazón amarillo|¡Mirá! Un corazón amarillo.
+corazón verde|¡Mirá! Un corazón verde.
+corazón azul|¡Mirá! Un corazón azul.
+corazón violeta|¡Mirá! Un corazón violeta.
+corazón negro|¡Mirá! Un corazón negro.
+corazón blanco|¡Mirá! Un corazón blanco.
+corazón marrón|¡Mirá! Un corazón marrón.
+cuadrado rojo|¡Mirá! Un cuadrado rojo.
+cuadrado naranja|¡Mirá! Un cuadrado naranja.
+cuadrado amarillo|¡Mirá! Un cuadrado amarillo.
+cuadrado verde|¡Mirá! Un cuadrado verde.
+cuadrado azul|¡Mirá! Un cuadrado azul.
+cuadrado violeta|¡Mirá! Un cuadrado violeta.
+cuadrado marrón|¡Mirá! Un cuadrado marrón.
+cuadrado negro|¡Mirá! Un cuadrado negro.
+cuadrado blanco|¡Mirá! Un cuadrado blanco.
+círculo rojo|¡Mirá! Un círculo rojo.
+círculo naranja|¡Mirá! Un círculo naranja.
+círculo amarillo|¡Mirá! Un círculo amarillo.
+círculo verde|¡Mirá! Un círculo verde.
+círculo azul|¡Mirá! Un círculo azul.
+círculo violeta|¡Mirá! Un círculo violeta.
+círculo marrón|¡Mirá! Un círculo marrón.
+triángulo rojo|¡Mirá! Un triángulo rojo.
+rombo azul|¡Mirá! Un rombo azul.
+rombo naranja|¡Mirá! Un rombo naranja.
+libro rojo|¡Mirá! Un libro rojo.
+libro verde|¡Mirá! Un libro verde.
+libro azul|¡Mirá! Un libro azul.
+libro naranja|¡Mirá! Un libro naranja.
+manzana verde|¡Mirá! Una manzana verde.

@@ -1,0 +1,55 @@
+el cuerpo|El ejercicio es bueno para el cuerpo.
+la cabeza|Me duele la cabeza.
+el pelo|Ella tiene el pelo largo.
+la cara|Lavate la cara.
+el ojo|Cerrá los ojos.
+la oreja / el oído|Me duele el oído.|"Oreja" = parte de fora; "oído" = o ouvido interno.
+la nariz|El bebé tiene una nariz chiquita.
+la boca|Abrí la boca.
+los labios|Tengo los labios secos.
+el diente|¡Al bebé le salió el primer diente!
+los dientes|Lavate los dientes.
+la lengua|¡No saques la lengua!
+el cachete / la mejilla|Me dio un beso en el cachete.|Arg/Uru cumprimentam com UM beijo no rosto.
+el mentón / la pera|Se golpeó el mentón.
+la frente|Tenés fiebre, la frente está caliente.
+la ceja|Ella tiene cejas gruesas.
+la barba|Mi papá tiene barba.
+el cuello|Tengo el cuello duro.
+la garganta|Me duele la garganta.
+el hombro|Me duele el hombro.
+el brazo|Se rompió el brazo.
+el codo|Me golpeé el codo con la mesa.
+la muñeca|Uso el reloj en la muñeca izquierda.|"Muñeca" também é boneca!
+la mano|Levantá la mano.
+el dedo|Me corté el dedo.
+el pulgar|¡Pulgar arriba!
+la uña|Se pintó las uñas de rojo.
+el pecho|Tengo un dolor en el pecho.
+la espalda|Me duele la espalda.
+el estómago / la panza|Me duele el estómago.|"Panza" = barriga (informal).
+la panza|El bebé tiene la panza redonda.
+la cintura|Este cinturón es para una cintura chica.
+la cadera|Mi abuela se lastimó la cadera.
+la pierna|Tengo las piernas cansadas.
+la rodilla|Me caí y me lastimé la rodilla.
+el pie|Me duele el pie.
+los pies|Limpiate los pies.
+el dedo del pie|Me lastimé el dedo del pie.
+el tobillo|Me torcí el tobillo.
+el talón|Con estos zapatos me duele el talón.
+la piel|Protegé la piel del sol.
+el hueso|El perro tiene un hueso.
+la sangre|Perdió mucha sangre.
+el corazón|Mi corazón late rápido.
+el cerebro|El cerebro es un órgano increíble.
+los pulmones|Fumar hace mal a los pulmones.
+el músculo|Él tiene músculos fuertes.
+alto|Mi hermano es muy alto.
+bajo|Soy bajo, como mi mamá.
+flaco / delgado|Ella es alta y flaca.|"Flaco/flaca" também é apelido carinhoso na Argentina.
+gordo|El gato está engordando.|"Gordo/gorda" também é apelido carinhoso no Cone Sul!
+fuerte|Papá es muy fuerte.
+débil|Hoy me siento débil.
+zurdo|Mi hijo es zurdo.
+diestro|La mayoría de la gente es diestra.

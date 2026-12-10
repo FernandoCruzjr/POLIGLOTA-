@@ -1,0 +1,50 @@
+Tengo una reserva.
+La reserva está a mi nombre.
+Quisiera hacer el check-in, por favor.
+¿A qué hora es el check-in?
+¿Es posible hacer el check-in un poco antes?
+¿Me dice su nombre, por favor?
+Reservé una habitación doble por tres noches.
+¿Tienen habitaciones disponibles para esta noche?
+¿Cuánto sale la noche?
+¿El desayuno está incluido?
+¿Me muestra su documento y una tarjeta de crédito?
+¿En qué piso está mi habitación?
+Acá tiene la tarjeta de la habitación.
+Mi tarjeta de la habitación no funciona.
+¿Cuál es la clave del wifi?
+¿Hay caja fuerte en la habitación?
+¿Cómo se usa la caja fuerte?
+¿Nos podría dar una habitación con dos camas?
+¿Me da una habitación más tranquila, por favor?
+El aire acondicionado no anda.
+No hay agua caliente y la ducha sale muy floja.
+El wifi no anda en mi habitación.
+¿Puedo cambiar de habitación? Acá hay demasiado ruido.
+El inodoro no descarga.|A descarga não está funcionando.
+La tele no prende.
+¿Puede venir alguien a arreglarlo, por favor?
+Hoy no limpiaron la habitación.
+Me quedé afuera de la habitación.
+¿Me da más toallas, por favor?
+¿Me da una almohada más?
+¿A qué hora es el desayuno?
+¿Dónde se sirve el desayuno?
+¿Hay gimnasio o pileta?
+¿Me puede llamar un taxi?
+¿Me podrían despertar a las siete mañana?
+¿Tienen un adaptador para este enchufe?
+¿Hay una farmacia cerca del hotel?
+¿Me recomienda un buen restaurante por acá?
+¿Cómo llego al centro desde acá?
+Quisiera hacer el check-out, por favor.
+¿A qué hora es el check-out?
+¿Puedo hacer el check-out más tarde?
+¿Puedo dejar las valijas acá hasta las tres?
+Quisiera retirar mis valijas, por favor.
+¿Consumió algo del frigobar?
+Creo que hay un error en la cuenta. No usé el frigobar.
+¿Me imprime la factura, por favor?
+¿Qué tal su estadía?
+Todo estuvo excelente, gracias.|Foi tudo ótimo, obrigado.
+¿Me pueden guardar las valijas hasta mi vuelo de esta noche?

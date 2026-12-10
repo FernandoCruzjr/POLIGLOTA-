@@ -1,0 +1,45 @@
+el aeropuerto|Estoy en el aeropuerto.
+el vuelo|Mi vuelo es a las nueve.
+el pasaporte|Acá está mi pasaporte.
+la tarjeta de embarque|Por favor, muestre su tarjeta de embarque.
+la puerta de embarque|Nuestro vuelo sale por la puerta 12.
+el check-in|El check-in abre a las seis.
+el equipaje|¿Dónde retiro mi equipaje?
+la cinta de equipaje|Vamos a la cinta de equipaje.
+el equipaje de mano|Este bolso es mi equipaje de mano.
+la terminal|¿Qué terminal necesitás?
+la salida|Mirá el tablero de salidas.
+la llegada|Te espero en llegadas.|Também se diz "arribos" na Argentina.
+la demora|Hay una demora de dos horas.|"Demora" é o mais comum para atraso no Cone Sul.
+demorado|Nuestro vuelo está demorado.
+cancelado|El vuelo fue cancelado.
+en horario|¿El vuelo está en horario?
+la aduana|Pasamos rápido por la aduana.
+migraciones|La fila de migraciones es larga.|No Cone Sul se diz "Migraciones" (no plural).
+el control de seguridad|Sacate los zapatos en el control de seguridad.
+la conexión|Tengo una conexión en Santiago.
+la escala|Tenemos una escala de tres horas.
+la aerolínea|¿Con qué aerolínea volás?
+el mostrador|Andá al mostrador de la aerolínea.
+embarcar|Embarcamos a las diez y media.
+el embarque|El embarque empieza en diez minutos.
+la última llamada|Esta es la última llamada para el vuelo 205.
+objetos perdidos|Preguntá en objetos perdidos.
+el carrito|Agarrá un carrito para las valijas.
+el free shop|Miremos los free shops.
+nacional / de cabotaje|Este es un vuelo de cabotaje.|"Cabotaje" = voo doméstico (Argentina/Uruguai).
+internacional|Los vuelos internacionales salen de acá.
+el pasajero / la pasajera|Todos los pasajeros deben mostrar su documento.
+el peso|¿Cuál es el límite de peso?
+con sobrepeso|Mi valija tiene sobrepeso.
+el exceso de equipaje|Pagué exceso de equipaje.
+el pasaje electrónico|Tengo el pasaje electrónico en el celular.
+la pantalla|Mirá la pantalla para ver tu puerta.
+el anuncio|Escuchá el anuncio.
+el traslado|Tomá el traslado a la terminal 2.
+buscar a alguien|Mi hermano me va a buscar.
+dejar a alguien|¿Me dejás en el aeropuerto?
+el documento|¿Me muestra su documento?|Na Argentina, "DNI"; no Uruguai, "cédula"; no Chile, "carnet".
+declarar|¿Tiene algo para declarar?
+la etiqueta|Ponele una etiqueta a tu valija.
+el mostrador de informes|Preguntá en el mostrador de informes.

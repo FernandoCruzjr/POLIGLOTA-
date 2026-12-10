@@ -1,0 +1,143 @@
+la cama|Duermo en mi cama.
+la siesta|El bebé duerme la siesta.
+la ventana|Abrí la ventana, por favor.
+el despertador|Mi despertador hace mucho ruido.
+el espejo|Me miro en el espejo.
+el osito de peluche|Abrazo a mi osito de peluche.
+la muñeca|Ella tiene una muñeca linda.
+la canasta|La ropa está en la canasta.
+la linterna|Uso una linterna de noche.
+las medias|Mis medias son azules.
+la remera|Me gusta esta remera roja.
+la camisa|Papá usa camisa.
+la blusa|Mamá tiene una blusa nueva.
+el jean|Voy al colegio de jean.
+el short|Hace calor, ponete el short.
+el vestido|Ella tiene un vestido amarillo.
+el abrigo|Ponete el abrigo.
+la musculosa|Él corre de musculosa.
+la ropa interior|La ropa interior limpia está en el cajón.
+la malla|Necesito mi malla.
+la bikini|Su bikini es rosada.
+el kimono|El kimono es muy largo.
+el guardapolvo|El médico usa guardapolvo.
+el chaleco|Ponete el chaleco naranja.
+los guantes|Con guantes tengo las manos calentitas.
+la bufanda|La abuela tejió esta bufanda.
+las zapatillas|Corro con mis zapatillas.
+los zapatos|Sacate los zapatos.
+los tacos|Sus tacos son negros.
+las botas|Uso botas cuando llueve.
+las botas de trekking|Las botas de trekking son buenas para caminar.
+las sandalias|Mis sandalias son nuevas.
+las ojotas|Uso ojotas en la playa.
+las chatitas|Estas chatitas son cómodas.
+las zapatillas de ballet|Ella baila con zapatillas de ballet.
+el sombrero|Uso sombrero al sol.
+la galera|El mago tiene una galera.
+la gorra|Mi gorra es verde.
+el casco|Ponete el casco.
+los anteojos|Necesito los anteojos para leer.
+los anteojos de sol|Ponete los anteojos de sol.
+las antiparras|Nado con antiparras.
+la cartera|La cartera de mamá pesa mucho.
+el monedero|Mis monedas están en el monedero.
+la bolsita|La bolsita es chiquita.
+la bolsa de compras|La bolsa de compras está llena.
+la mochila|Mi mochila está lista.
+la valija|Armá la valija.
+el reloj|Mi reloj es nuevo.
+el anillo|Ella tiene un anillo de oro.
+el diamante|El diamante brilla.
+la corona|La reina tiene una corona.
+el moño|Ella tiene un moño rosa.
+el paraguas|Llevá el paraguas.
+el lápiz labial|Mamá tiene lápiz labial rojo.
+el esmalte de uñas|Me gusta el esmalte azul.
+la crema|Ponete crema en las manos.
+el ovillo de lana|El gato juega con el ovillo de lana.
+el hilo|Necesito hilo blanco.
+la aguja|Cuidado con la aguja.
+el alfiler de gancho|Tengo un alfiler de gancho.
+el nudo|Hacé un nudo.
+el yoyó|Juego con mi yoyó.
+el barrilete|Mi barrilete vuela alto.
+el rompecabezas|Armamos un rompecabezas juntos.
+el videojuego|Juego a un videojuego.
+el joystick|Agarrá el joystick.
+el robot|Mi robot sabe caminar.
+el trencito|El trencito de juguete va rápido.
+el auto de carrera|Tengo un auto de carrera rojo.
+el bumerán|El bumerán vuelve.
+la patineta|Él anda en patineta.
+los patines|Me encantan mis patines.
+el monopatín|Mi monopatín es violeta.
+el dinosaurio|Mi dinosaurio de juguete es grande.
+el unicornio|El unicornio es blanco.
+el payaso|El payaso es gracioso.
+el circo|Vamos al circo.
+la calesita|Me subo a la calesita.
+la máscara|Uso una máscara graciosa.
+la varita mágica|Agitá la varita mágica.
+la pintura|Pinto con pintura verde.
+el pincel|Lavá el pincel.
+el crayón|Dame un crayón azul.
+el lápiz|Escribo con lápiz.
+la lapicera|¿Puedo usar tu lapicera?
+la regla|Hacé una línea con la regla.
+la escuadra|La escuadra está en mi escritorio.
+la tijera|Cortá el papel con la tijera.
+el libro|Leo un libro.
+el cuaderno|Abrí tu cuaderno.
+el diario íntimo|Escribo en mi diario íntimo.
+el señalador|Dejá el señalador en el libro.
+la tarea|Termino la tarea.
+el ábaco|Contá con el ábaco.
+el globo terráqueo|Buscá Brasil en el globo terráqueo.
+el mapa|Mirá el mapa.
+el microscopio|Miro por el microscopio.
+el telescopio|Veo las estrellas con el telescopio.
+la luna|La luna brilla.
+la estrella|Veo una estrella.
+la estrella fugaz|Pedí un deseo a la estrella fugaz.
+los brillitos|Los brillitos son lindos.
+la galaxia|La galaxia es enorme.
+la noche|Le digo buenas noches a mamá.
+el sueño|Tengo sueño.
+el bostezo|¡Qué bostezo tan grande!
+la oveja|Cuento ovejas para dormir.
+el hada|El hada puede volar.
+el mago|El mago tiene un sombrero.
+el dragón|El dragón es verde.
+el fantasma|El fantasma dice ¡buu!
+la princesa|La princesa es buena.
+el príncipe|El príncipe tiene un caballo.
+la sirena|La sirena nada rápido.
+el superhéroe|Mi papá es un superhéroe.
+el castillo|El castillo es grande.
+el cohete|El cohete va a la luna.
+la nave espacial|Sueño con una nave espacial.
+el planeta|Saturno es un planeta.
+el arcoíris|¡Mirá el arcoíris!
+la nube|La nube es blanca.
+el farolito|El farolito de papel es rojo.
+las cuentas|Hago un collar de cuentas.
+el birrete|Él usa un birrete.
+la lechuza|La lechuza está despierta de noche.
+la media luna|Veo una media luna.
+el sol|El sol me despierta.
+el amanecer|El amanecer es naranja.
+el genio|El genio concede tres deseos.
+el vampiro|El vampiro no es real.
+el zombi|El zombi camina despacio.
+el duende|El duende tiene orejas grandes.
+el extraterrestre|El extraterrestre es verde.
+el móvil de viento|El móvil de viento canta.
+el uniforme de karate|Me pongo el uniforme de karate.
+la estrella dorada|La maestra me dio una estrella dorada.
+el pergamino|El mapa del pirata es un pergamino.
+la cinta|Atá la cinta en el regalo.
+la mamadera|El bebé toma la mamadera.
+la bola de cristal|La bola de cristal es violeta.
+el escudo|El caballero tiene un escudo.
+la carta de amor|Encontré una carta de amor.

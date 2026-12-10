@@ -1,0 +1,19 @@
+el lunes|Voy al colegio el lunes.
+el martes|El martes es un buen día.
+el miércoles|Nos vemos el miércoles.
+el jueves|Nado los jueves.
+el viernes|¡Me encanta el viernes!
+el sábado|Jugamos el sábado.
+el domingo|El domingo es el día de la familia.
+hoy|Hoy es lunes.
+mañana|Nos vemos mañana.
+ayer|Ayer fue domingo.
+el fin de semana|Me encanta el fin de semana.
+la semana|Una semana tiene siete días.
+el día|¡Que tengas un lindo día!
+la mañana|Corro a la mañana.
+la tarde|Estudio a la tarde.
+la noche (cena)|Cenamos a la noche.
+la noche|Duermo de noche.
+el día de semana|Trabajo los días de semana.
+todos los días|Leo todos los días.

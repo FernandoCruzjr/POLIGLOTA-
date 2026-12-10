@@ -1,0 +1,34 @@
+hola|¡Hola, amigo!
+¡buenas!|¡Buenas, mamá! Ya llegué.
+buen día|¡Buen día, chicos!
+buenas tardes|¡Buenas tardes, maestra!
+buenas noches|¡Buenas noches a todos!
+buenas noches (al dormir)|¡Buenas noches, mi amor!
+adiós|¡Adiós, hasta pronto!
+chau|¡Chau, papá! ¡Nos vemos!
+hasta luego|¡Hasta luego, amigos!
+hasta mañana|Hasta mañana en el colegio.
+¿Cómo estás?|Hola, ¿cómo estás?
+estoy bien|Estoy bien, gracias.
+mucho gusto|¡Mucho gusto, Ana!
+por favor|¿Me das agua, por favor?
+gracias|¡Gracias por el regalo!
+¡gracias!|¡Muchas gracias!
+de nada|De nada, amigo.
+bienvenido|¡Bienvenidos a mi casa!
+disculpe / permiso|Disculpe, ¿dónde está el baño?
+perdón|Perdón, llegué tarde.
+¿cómo?|¿Cómo? Decilo otra vez.
+¡salud!|¡Salud por nuestra familia!
+feliz cumpleaños|¡Que los cumplas feliz!
+felicitaciones|¡Felicitaciones por la prueba!
+que tenga un buen día|¡Que tenga un buen día, señor!
+cuidate|Cuidate, mi amor.
+suerte|¡Suerte en la prueba!
+¿Cómo te llamás?|¡Hola! ¿Cómo te llamás?
+Me llamo…|Me llamo Pedro.
+¿De dónde sos?|¿De dónde sos, Tomás?
+feliz año nuevo|¡Feliz año nuevo, abuela!
+feliz Navidad|¡Feliz Navidad!
+divertite|¡Divertite en la fiesta!
+muy bien|¡Muy bien, chicos!

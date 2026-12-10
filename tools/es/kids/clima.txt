@@ -1,0 +1,35 @@
+soleado|Hoy está soleado.
+nublado|El cielo está nublado.
+lluvioso|Es un día lluvioso.
+ventoso|Hoy hay viento.
+nevado|Es un día de nieve.
+con niebla|La mañana tiene niebla.
+calor|¡Tengo mucho calor!
+frío|Tengo frío.
+tibio|El agua está tibia.
+fresco|La noche está fresca.
+la lluvia|Me gusta la lluvia.
+la nieve|La nieve es fría.
+el viento|El viento es fuerte.
+la nube|¡Mirá esa nube!
+el sol|El sol quema.
+el arcoíris|¡Mirá, un arcoíris!
+el relámpago|¡Veo un relámpago!
+el trueno|El trueno suena fuerte.
+la tormenta|Se viene una tormenta grande.
+el tornado|El tornado es peligroso.
+el huracán|El huracán es muy fuerte.
+el paraguas|Llevá el paraguas.
+la temperatura|La temperatura está alta.
+el tiempo|¿Cómo está el tiempo?
+está lloviendo|Afuera está lloviendo.
+hay sol|¡Hay sol! ¡Vamos a jugar!
+está nevando|¡Mirá, está nevando!
+hay viento|En la playa hay viento.
+está nublado|Esta mañana está nublado.
+el piloto|Ponete el piloto.
+el hielo|El hielo está muy frío.
+seco|El aire está seco.
+mojado|Tengo los zapatos mojados.
+la inundación|La lluvia hizo una inundación.
+el pronóstico|Mirá el pronóstico.

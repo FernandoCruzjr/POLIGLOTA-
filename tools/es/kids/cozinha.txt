@@ -1,0 +1,151 @@
+las uvas|Me gustan las uvas verdes.
+el melón|El melón es dulce.
+la sandía|En verano comemos sandía.
+la naranja|Esta naranja es jugosa.
+el limón|El limón es ácido.
+la banana|El mono come una banana.
+el ananá|El ananá es amarillo por dentro.
+el mango|Quiero un mango.
+la manzana|Como una manzana todos los días.
+la pera|La pera es blandita.
+el durazno|El durazno es muy dulce.
+la cereza|Hay una cereza arriba de la torta.
+la frutilla|Me encantan las frutillas rojas.
+el arándano|Los arándanos son chiquitos y azules.
+el kiwi|El kiwi es verde por dentro.
+el tomate|Cortá el tomate, por favor.
+la aceituna|A papá le gustan las aceitunas negras.
+el coco|Tomo agua de coco.
+la palta|La palta está madura.
+la berenjena|La berenjena es violeta.
+la papa|Mamá pela la papa.
+la zanahoria|A los conejos les encantan las zanahorias.
+el choclo|En la fiesta comemos choclo.
+el ají|El ají es muy picante.
+el morrón|El morrón verde es crocante.
+el pepino|Le pongo pepino a la ensalada.
+la lechuga|La lechuga está fresca.
+el brócoli|¡Comete el brócoli!
+el ajo|El ajo tiene un olor fuerte.
+la cebolla|La cebolla me hace llorar.
+el hongo|Hay hongos en la pizza.
+la batata|Me gusta la batata al horno.
+el maní|El elefante come maní.
+la castaña|En Navidad asamos castañas.
+el trigo|El pan se hace con trigo.
+la hierba|Ponele una hierba fresca a la sopa.
+el zapallo|El zapallo es grande y naranja.
+el pan|Quiero pan con manteca.
+la medialuna|La medialuna está calentita.
+la baguette|Papá compra una baguette.
+el pan árabe|El pan árabe es finito.
+el pretzel|El pretzel es salado.
+la rosquita|Desayuno una rosquita.
+el panqueque|La abuela hace panqueques.
+el waffle|El waffle tiene miel arriba.
+el queso|Al ratón le encanta el queso.
+el huevo|El huevo está en la heladera.
+la carne|El perro quiere la carne.
+el pollo|Comemos pollo en el almuerzo.
+el bife|El bife está en la parrilla.
+la panceta|¡Huele a panceta!
+el pescado|Cocinamos pescado el viernes.
+el camarón|El camarón es rosado.
+los camarones fritos|Me encantan los camarones fritos.
+el cangrejo|El cangrejo tiene pinzas grandes.
+la langosta|La langosta es roja.
+el calamar|Las rabas son ricas.
+el pulpo|El pulpo tiene ocho brazos.
+la ostra|La ostra vive en el mar.
+el pavo|Comemos pavo en Navidad.
+la hamburguesa|Quiero una hamburguesa grande.
+las papas fritas|Las papas fritas están calientes.
+la pizza|¡Esta noche comemos pizza!
+el pancho|Él come un pancho.
+el sándwich|Mi sándwich tiene queso.
+el taco|El taco es crocante.
+el burrito|El burrito es muy grande.
+la humita|La abuela hace humitas.
+el kebab|El kebab tiene rico olor.
+el falafel|El falafel se hace con garbanzos.
+la ensalada|La ensalada es verde.
+la sopa|La sopa está caliente.
+el guiso|Mamá hace guiso de pollo.
+la fondue|Mojamos el pan en la fondue.
+el arroz|Como arroz con porotos.
+la bola de arroz|La bola de arroz está en mi vianda.
+la galleta de arroz|La galleta de arroz es crocante.
+el curry|El curry es amarillo.
+los fideos|Como fideos con palitos.
+los espaguetis|Los espaguetis son mi comida favorita.
+el sushi|Comemos sushi el domingo.
+la empanada|La empanada está caliente.
+la brochette|La brochette está en la parrilla.
+la vianda|Mi vianda está llena.
+la comida para llevar|Esta noche pedimos comida.
+el pochoclo|Comemos pochoclo en el cine.
+la sal|Pasame la sal, por favor.
+la manteca|Ponele manteca al pan.
+la miel|Las abejas hacen miel.
+la lata|Abrí la lata, por favor.
+el cucurucho|Quiero un cucurucho de vainilla.
+el raspado|El raspado está frío.
+el helado|Me encanta el helado de chocolate.
+la dona|La dona tiene grana de colores.
+la galletita|¿Me das una galletita?
+la galleta de la fortuna|¡Abrí tu galleta de la fortuna!
+la torta de cumpleaños|La torta de cumpleaños tiene velitas.
+la torta|Esta torta está riquísima.
+el cupcake|El cupcake es rosado.
+la tarta|La abuela hace tarta de manzana.
+el chocolate|Comparto mi chocolate.
+el caramelo|Un solo caramelo, por favor.
+el chupetín|El chupetín es redondo.
+el flan|Mamá hace flan el domingo.
+la leche|Tomo leche a la noche.
+la mamadera|La mamadera está tibia.
+el café|Papá toma café todas las mañanas.
+la tetera|La tetera está caliente.
+el té|La abuela toma té verde.
+el jugo|Quiero jugo de naranja.
+la gaseosa|Demasiada gaseosa hace mal.
+el té de burbujas|A mi hermana le encanta el té de burbujas.
+el mate|El abuelo toma mate a la mañana.
+el hielo|Ponele hielo a mi jugo.
+el agua|Tomá agua, por favor.
+el vaso|El vaso está vacío.
+el plato|Poné el plato en la mesa.
+el tenedor|Como con tenedor.
+la cuchara|Tomo la sopa con cuchara.
+el cuchillo|El cuchillo está afilado.
+los palitos|Uso palitos para el sushi.
+la sartén|Mamá fríe huevos en la sartén.
+el bol|Mis cereales están en el bol.
+el frasco|El frasco es muy viejo.
+la canasta|La fruta está en la canasta.
+la esponja|Lavá los platos con la esponja.
+el jabón|Lavate las manos con jabón.
+el rollo de cocina|Usá el rollo de cocina, por favor.
+el balde|El balde está lleno de agua.
+la escoba|Barré el piso con la escoba.
+el tacho de basura|Tiralo al tacho de basura.
+la canilla|Cerrá la canilla.
+el fuego|¡No toques el fuego!
+el temporizador|¡Está sonando el temporizador!
+la balanza|Poné la harina en la balanza.
+el termómetro|El termómetro está en el horno.
+el enchufe|¡No toques el enchufe!
+la lamparita|La lamparita está prendida.
+la silla|Sentate en la silla, por favor.
+la ventana|Abrí la ventana de la cocina.
+la puerta|Cerrá la puerta, por favor.
+el carrito|El carrito está lleno de comida.
+la bolsa|La bolsa tiene fruta adentro.
+el ticket|Guardá el ticket.
+la caja|La caja está sobre la mesa.
+los guantes|Usá guantes para lavar los platos.
+la vela|¡Soplá la vela!
+el cocinero|El cocinero hace sopa.
+el imán|El imán está en la heladera.
+el reloj|El reloj está en la pared.
+la receta|Primero leé la receta.

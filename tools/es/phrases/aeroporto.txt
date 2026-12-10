@@ -1,0 +1,50 @@
+¿Dónde está el mostrador de check-in?
+Quisiera un asiento de ventanilla, por favor.
+¿Me da un asiento de pasillo?
+Acá está mi pasaporte.
+¿Me muestra su pasaporte, por favor?
+¿Podemos sentarnos juntos?
+Ya hice el check-in por internet, pero tengo que despachar la valija.
+¿Puedo imprimir la tarjeta de embarque acá?
+Tengo una valija para despachar.
+Este es mi equipaje de mano.
+¿Cuántas valijas puedo despachar?
+¿Mi valija pesa demasiado?
+¿Cuánto tengo que pagar por el exceso de peso?
+Su valija supera el límite de peso.
+¿Puedo llevar esto en el avión?
+Ponga la valija en la balanza, por favor.
+¿Tengo que sacarme los zapatos?
+¿Tengo que sacar la notebook del bolso?
+Sáquese el cinturón y la campera, por favor.
+Perdón, me olvidé que tenía agua en el bolso.
+¿Dónde está la puerta doce?
+¿A qué hora empieza el embarque?
+¿Esta es la fila del grupo de embarque tres?
+¿Cambió la puerta?
+Estamos embarcando a todos los pasajeros.
+¿Mi vuelo está demorado?
+Me cancelaron el vuelo.|Meu voo foi cancelado.
+¿Cuándo sale el próximo vuelo?
+Voy a perder la conexión.
+¿Me puede poner en el próximo vuelo disponible?
+¿Tengo que retirar las valijas para la conexión?
+¿Cuánto es la demora?
+¿La aerolínea nos va a dar un hotel para esta noche?
+¿Dónde está el mostrador de conexiones?
+Mi valija no llegó.
+¿Dónde está la cinta de equipaje?
+Creo que se me perdió la valija.|Acho que minha mala foi extraviada.
+Es una valija negra grande con una etiqueta roja.
+¿Me la pueden mandar al hotel?
+Mi valija se dañó durante el vuelo.
+Disculpe, ese es mi asiento.
+¿Me da una manta, por favor?
+¿Me da un poco de agua, por favor?
+¿El baño está libre?
+¿Pollo o pasta?
+Pollo, por favor.|Vou querer o frango, por favor.
+¿Me ayuda a subir el bolso ahí arriba?
+Por favor, abróchese el cinturón de seguridad.
+¿Es normal esta turbulencia?
+Permiso, ¿puedo pasar?|Com licença, posso passar?

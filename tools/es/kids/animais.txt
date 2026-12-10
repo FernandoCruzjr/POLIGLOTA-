@@ -1,0 +1,106 @@
+el perro|El perro es mi amigo.|¡Guau guau!
+el cachorro|El cachorro quiere jugar.|¡Guau!
+el gato|Mi gato está durmiendo.|¡Miau!
+el gatito|El gatito toma leche.|¡Miau miau!
+el ratón|Al ratón le gusta el queso.|¡Iii iii!
+la rata|La rata corre rápido.|¡Iii iii!
+el hámster|Mi hámster es muy chiquito.|¡Iii!
+el conejo|El conejo come una zanahoria.|
+el conejito|El conejito sabe saltar.|
+la ardilla|La ardilla trepa al árbol.|
+el erizo|El erizo tiene púas.|
+el castor|El castor construye un dique.|
+el zorro|El zorro es naranja.|
+el lobo|El lobo aúlla de noche.|¡Auuuu!
+el oso|Al oso le encanta la miel.|¡Grrr!
+el panda|El panda come bambú.|
+el koala|El koala abraza el árbol.|
+el perezoso|El perezoso se mueve muy despacio.|
+la nutria|La nutria nada y juega.|
+el zorrino|El zorrino tiene una raya blanca.|
+el mapache|El mapache tiene un antifaz.|
+el tejón|El tejón cava un pozo.|
+el murciélago|El murciélago vuela de noche.|¡Iii!
+el tigre|El tigre tiene rayas.|¡Grrraaa!
+el león|El león es el rey.|¡Grrraaa!
+el leopardo|El leopardo tiene manchas.|¡Grrr!
+la cebra|La cebra es blanca y negra.|
+la jirafa|La jirafa tiene el cuello largo.|
+el elefante|El elefante es muy grande.|¡Tuuu tuuu!
+el mamut|El mamut era muy peludo.|
+el rinoceronte|El rinoceronte tiene un cuerno.|
+el hipopótamo|Al hipopótamo le encanta el agua.|
+el camello|El camello vive en el desierto.|
+la llama|La llama es suave y peludita.|
+el canguro|El canguro salta alto.|
+el ciervo|El ciervo corre en el bosque.|
+el bisonte|El bisonte es fuerte.|
+el búfalo|El búfalo está en el barro.|
+el buey|El buey tira de la carreta.|¡Muuu!
+la vaca|La vaca nos da leche.|¡Muuu!
+el chancho|El chancho es rosado.|¡Oinc oinc!
+el jabalí|El jabalí vive en el bosque.|¡Oinc!
+la oveja|La oveja tiene lana suave.|¡Beee!
+el carnero|El carnero tiene cuernos grandes.|¡Beee!
+la cabra|La cabra come pasto.|¡Meee!
+el caballo|Sé andar a caballo.|¡Iiiiii!
+el pony|El pony es chiquito y lindo.|¡Iiiiii!
+el unicornio|El unicornio es mágico.|
+el dragón|El dragón puede volar.|¡Grrraaa!
+el mono|El mono come una banana.|¡Uh uh ah ah!
+el gorila|El gorila es muy fuerte.|¡Uh uh!
+el orangután|El orangután tiene el pelo naranja.|
+el caniche|El caniche es peludito.|¡Guau!
+el perro guía|El perro guía ayuda a las personas.|¡Guau!
+la gallina|La gallina pone huevos.|¡Coc coc!
+el gallo|El gallo me despierta.|¡Quiquiriquí!
+el pollito|El pollito es amarillo.|¡Pío pío!
+el pollito bebé|El pollito bebé es muy suavecito.|¡Pío pío!
+la sirena|La sirena nada en el mar.|
+el pájaro|El pájaro canta a la mañana.|¡Pío pío!
+el pingüino|Al pingüino le gusta el frío.|
+la paloma|La paloma blanca vuela alto.|¡Cucurrú!
+el águila|El águila tiene alas grandes.|¡Iiiiaaa!
+el pato|El pato nada en el lago.|¡Cuac cuac!
+el cisne|El cisne es blanco y lindo.|
+la lechuza|La lechuza está despierta de noche.|¡Uh uh!
+el flamenco|El flamenco se para en una pata.|
+el pavo real|El pavo real tiene plumas lindas.|
+el loro|El loro sabe hablar.|¡Cuac!
+el pavo|El pavo vive en la granja.|¡Glu glu!
+el dodo|El dodo no podía volar.|
+la rana|La rana salta al estanque.|¡Croac!
+el cocodrilo|El cocodrilo tiene dientes grandes.|
+la tortuga|La tortuga camina despacio.|
+la lagartija|La lagartija toma sol.|
+la víbora|La víbora es larga.|¡Sssss!
+el dinosaurio|Me encanta mi dinosaurio de juguete.|¡Grrraaa!
+el tiranosaurio|El tiranosaurio tiene brazos chiquitos.|¡GRRRAAA!
+la ballena|La ballena es enorme.|
+la ballena azul|La ballena azul nada en lo profundo.|
+el delfín|El delfín salta y juega.|¡Iii iii!
+la foca|La foca aplaude con las aletas.|¡Arf arf!
+el tiburón|El tiburón nada rápido.|
+el pez|El pez vive en el agua.|
+el pez tropical|El pez tropical es colorido.|
+el pez globo|El pez globo se pone redondo.|
+el pulpo|El pulpo tiene ocho brazos.|
+el calamar|El calamar vive en el mar.|
+el camarón|El camarón es chiquito y rosado.|
+la langosta|La langosta es roja.|
+el cangrejo|El cangrejo camina de costado.|
+la ostra|La ostra tiene una perla.|
+el caracol|El caracol lleva su casa.|
+la mariposa|La mariposa es hermosa.|
+la oruga|La oruga come una hoja.|
+la hormiga|La hormiga trabaja mucho.|
+la abeja|La abeja hace miel.|¡Bzzz!
+el escarabajo|El escarabajo es brillante.|
+la vaquita de San Antonio|La vaquita de San Antonio tiene puntos negros.|
+el grillo|El grillo canta de noche.|¡Cri cri!
+la cucaracha|La cucaracha sale corriendo.|
+la araña|La araña teje una telaraña.|
+el escorpión|El escorpión tiene cola.|
+el mosquito|El mosquito es chiquitito.|¡Zzzz!
+la mosca|La mosca está en la ventana.|¡Bzzz!
+el gusano|El gusano vive en la tierra.|

@@ -1,0 +1,39 @@
+tomar / la bebida|¿Qué querés tomar?|No Cone Sul se usa "tomar" para beber: "tomar un café".
+el agua|¿Me da un poco de agua?
+el agua con gas|Un agua con gas, por favor.
+el agua sin gas|Agua sin gas, sin hielo.
+el hielo|Con hielo, por favor.
+el café|Tomo café todas las mañanas.|Na Argentina: "cortado" = café com um pouco de leite.
+el té|¿Querés un té?
+la leche|El bebé toma leche.
+el jugo|Un jugo de naranja, por favor.|América do Sul: "jugo". Espanha: "zumo".
+la gaseosa|No tomo gaseosa.|Refrigerante: "gaseosa" (Arg/Uru), "bebida" (Chile).
+la cerveza|Una cerveza bien fría, por favor.|Na Argentina, "birra" é a gíria para cerveja.
+el vino|¿Vino tinto o blanco?|Prove o Malbec (Argentina), o Tannat (Uruguai) e o Carmenère (Chile).
+el vino tinto|Una copa de vino tinto.
+el vino blanco|El vino blanco va bien con el pescado.
+el trago|Este trago es muy fuerte.|"Trago" = drinque (coquetel).
+el licuado|Un licuado de banana, por favor.|Vitamina de fruta = "licuado" (Arg/Uru), "batido" (Chile).
+el chocolate caliente / la chocolatada|El chocolate caliente es perfecto en los días fríos.
+el agua de coco|Tomemos agua de coco en la playa.
+la limonada|La limonada casera es la mejor.
+la botella|Una botella de agua, por favor.
+la lata|Compré una lata de gaseosa.
+el jarro / la taza|Este es mi jarro favorito.
+el sorbete / la pajita|¿Me da un sorbete?|Canudo: "sorbete" (Arg/Uru), "bombilla" (Chile). A "bombilla" também é o canudo de metal do mate!
+con sed|Tengo sed.
+frío|Quiero tomar algo frío.
+tibio|Tomá agua tibia con limón.
+el café solo|Tomo el café solo.|Também "café negro".
+descafeinado|Un café descafeinado, por favor.
+sin azúcar|¿Este jugo es sin azúcar?
+¡salud!|¡Salud! ¡Por nuestra familia!
+el sorbo|¿Me das un sorbito?
+servir|¿Me servís un poco de agua?
+volver a llenar|¿Me llenás el vaso otra vez?
+el alcohol|No tomo alcohol.
+sin alcohol|¿Tienen cerveza sin alcohol?
+el agua de la canilla|¿Se puede tomar el agua de la canilla acá?|Torneira = "canilla" (Arg/Uru); "llave" (Chile).
+la bebida energizante|Las bebidas energizantes tienen mucha cafeína.
+el batido / el milkshake|Un batido de chocolate, por favor.
+la copa de vino|Para mí, solo una copa de vino.

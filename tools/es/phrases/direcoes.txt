@@ -1,0 +1,50 @@
+Disculpe, ¿dónde está la estación de tren?
+¿Dónde está el baño?
+¿Dónde está la farmacia más cercana?
+¿Hay un supermercado cerca de acá?
+¿Dónde está la parada de colectivo?|Onde fica o ponto de ônibus?
+¿Dónde hay un cajero automático?
+Estoy buscando esta dirección.
+¿Dónde está la plaza principal?
+¿Hay alguna estación de subte por acá?|Tem alguma estação de metrô por aqui?
+¿Para qué lado queda el centro?
+¿Queda lejos de acá?
+¿Queda cerca?
+¿Cuánto se tarda caminando?
+¿Se puede ir caminando?
+¿Me conviene tomar un taxi o ir caminando?
+¿A cuántas cuadras queda?
+¿Se puede ir caminando desde el hotel?
+Queda a unos diez minutos caminando.
+Queda acá a la vuelta.
+¿Cómo llego al museo?
+¿Qué colectivo va a la playa?|Qual ônibus vai para a praia?
+¿Es por acá para ir a la estación?
+¿Cuál es la mejor forma de llegar al centro?
+¿Tengo que cruzar la calle?
+¿Hay algún atajo?
+¿Qué salida tengo que tomar?
+¿Tengo que hacer combinación para llegar?|Preciso trocar de linha para chegar lá?
+Siga derecho.|Siga em frente.
+Doble a la izquierda en el semáforo.
+Tome la segunda a la derecha.
+Queda a su izquierda.
+Queda enfrente del banco.
+¿Izquierda o derecha?
+¿Entonces doblo a la derecha después del puente?
+Perdón, ¿me lo repite más despacio?
+¿Es antes o después de la iglesia?
+Estoy perdido.
+¿Me puede ayudar, por favor?
+¿Me lo muestra en el mapa?
+¿Dónde estamos en este mapa?
+¿Qué calle es esta?
+Mi celular no tiene señal.
+¿Tienen un mapa gratis de la ciudad?
+Creo que voy para el lado equivocado.
+¿Me anota la dirección?
+No encuentro mi hotel.
+¿Hay algún punto de referencia que pueda buscar?
+¿Este barrio es seguro para caminar de noche?
+¿Me podría indicar para qué lado ir?
+¡Gracias, me ayudó muchísimo!

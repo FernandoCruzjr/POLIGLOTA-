@@ -1,0 +1,50 @@
+Solo estoy mirando, gracias.
+¿Lo puedo ayudar?|Posso ajudar?
+¿Tiene este en talle M?
+¿Tiene un talle más grande?
+¿Tiene un talle más chico?
+¿Me lo puedo probar?
+¿Dónde está el probador?
+¿Lo tiene en negro?
+Me queda muy ajustado.
+Me queda un poco grande.
+Me queda perfecto.
+Me lo llevo.
+¿Qué talle tenés?
+¿Lo tiene en otro color?
+¿Cuánto sale esto?
+Es demasiado caro.
+¿Esto está en oferta?
+¿Me hace un descuento?
+¿Cuál es su mejor precio?
+Si llevo dos, ¿me sale más barato?
+¿El precio incluye impuestos?
+Te doy veinte por los dos.
+¿Puedo pagar con tarjeta?
+Pago en efectivo.
+¿Efectivo o tarjeta?
+¿Me da el ticket, por favor?|Pode me dar o comprovante, por favor?
+¿Necesita bolsa?
+Por favor, inserte su tarjeta.
+¿Puedo pagar con el celular?
+¿Aceptan tarjetas extranjeras?
+Creo que me dio mal el vuelto.
+¿Me lo envuelve para regalo?
+Quisiera devolver esto.
+¿Puedo cambiar esto por otro talle?
+No funciona.
+¿Tiene el ticket?|Você tem o comprovante?
+¿Me pueden devolver los impuestos?|Posso pedir o reembolso do imposto? (tax free)
+¿Cuál es su política de cambios?
+¿Dónde puedo cambiar plata?
+¿Cuál es la cotización hoy?
+Quisiera cambiar reales por pesos.|Eu gostaria de trocar reais por pesos.
+¿Cobran comisión?
+¿Me da billetes chicos?
+¿Dónde está el cajero automático más cercano?
+Me rechazaron la tarjeta.
+¿Puede probar de nuevo, por favor?
+El cajero se tragó la tarjeta.
+Me cobraron dos veces.
+El cajero no me da la plata.
+¿Puedo usar otra tarjeta?

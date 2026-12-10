@@ -1,0 +1,50 @@
+la ropa|Necesito ropa nueva.
+la camisa|Me gusta tu camisa.
+la remera|Él siempre usa remera.|Camiseta: "remera" (Arg/Uru), "polera" (Chile). "Camiseta" = a do time de futebol.
+el pantalón|Este pantalón es demasiado largo.
+el jean / los vaqueros|Uso jean todos los días.
+la bermuda / el short|Hace calor, ponete un short.
+la pollera|Ella tiene una pollera azul.|Saia: "pollera" (Arg/Uru), "falda" (Chile).
+el vestido|¡Qué vestido tan lindo!
+la campera|Llevá una campera, hace frío.|Jaqueta: "campera" (Arg/Uru), "chaqueta/parka" (Chile).
+el abrigo / el tapado|Necesito un abrigo para el invierno.
+el buzo / el pulóver|La abuela tejió este pulóver.|"Buzo" = moletom/blusa de frio (Arg/Uru); Chile: "chaleco/polerón".
+el buzo con capucha|A mi hijo le encanta su buzo negro con capucha.|Chile: "polerón con capucha".
+el traje|Fue al casamiento de traje.
+la corbata|No necesitás corbata.
+los zapatos|Sacate los zapatos.
+las zapatillas|Me compré zapatillas nuevas.|Tênis = "zapatillas" (Cone Sul). Atenção: não é chinelo!
+las sandalias|Uso sandalias en la playa.
+las ojotas / las chancletas|A los brasileños les encantan las ojotas.|Chinelo: "ojotas" (Arg), "chancletas" (Uru), "chalas" (Chile).
+las botas|Estas botas son muy cómodas.
+las medias|Ponete las medias.|Meias: "medias" (Arg/Uru), "calcetines" (Chile).
+la ropa interior|Llevá suficiente ropa interior.
+el pijama|Ponete el pijama.
+la malla / el traje de baño|No te olvides la malla.|Roupa de banho: "malla" (Arg/Uru), "traje de baño" (Chile).
+la bikini|Ella se compró una bikini nueva.
+el sombrero|Usá sombrero al sol.
+la gorra|Él usa la gorra para atrás.
+la bufanda|Llevá una bufanda, hay viento.
+los guantes|En la nieve necesito guantes.
+el cinturón|Este pantalón necesita cinturón.
+la cartera / el bolso|Mi cartera pesa mucho.|"Cartera" na Argentina = bolsa de mulher!
+la billetera|Perdí la billetera.|Carteira de dinheiro: "billetera".
+el reloj|¡Qué lindo reloj!
+el anillo|Ella tiene un anillo de oro.
+el collar|Este collar era de mi mamá.
+los aros|Me encantan tus aros.|Brincos: "aros" (Arg/Uru), "aros" ou "aretes" (Chile).
+el botón|Falta un botón.
+el bolsillo|Mis llaves están en el bolsillo.
+la manga|Prefiero manga corta.
+el cierre|El cierre está roto.|Zíper: "cierre" (Arg/Uru/Chile).
+usar / llevar puesto|¿Qué te vas a poner?
+ponerse|Ponete la campera.
+sacarse|Sacate la ropa mojada.
+vestirse / cambiarse|¡Cambiate, que llegamos tarde!
+ajustado|Este jean es demasiado ajustado.
+holgado / suelto|Me gusta la ropa holgada.
+cómodo|Estos zapatos son cómodos.
+la moda|A ella le encanta la moda.
+el algodón|Esta camisa es 100 % algodón.
+el chaleco|Usó un chaleco sobre la camisa.
+el piloto / el impermeable|Llevá el piloto.|Capa de chuva: "piloto" (Arg/Uru), "impermeable" (Chile).

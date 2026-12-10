@@ -1,0 +1,55 @@
+la salud|La salud es lo más importante.
+sano / saludable|Ella come comida sana.
+enfermo|Hoy me siento enfermo.
+el médico / la médica|Deberías ir al médico.
+el enfermero / la enfermera|La enfermera me tomó la temperatura.
+el dentista / el odontólogo|Voy al dentista dos veces por año.
+la clínica / la salita|La clínica abre a las siete.|"Salita" ou "centro de salud" = posto de saúde (Arg).
+el turno / la cita|Tengo turno con el médico.|Consulta marcada: "turno" (Arg/Uru), "hora" (Chile: "pedir hora").
+el dolor|Tengo un dolor en la espalda.
+doler / lastimar|Me duele la muela.
+el dolor de cabeza|Me duele la cabeza.
+el dolor de panza|Al bebé le duele la panza.
+el dolor de muelas|Tengo un dolor de muelas terrible.
+el dolor de garganta|Tomá un té para el dolor de garganta.
+la fiebre|Ella tiene fiebre alta.
+el resfrío|Me agarré un resfrío.|Resfriado: "resfrío" (Cone Sul).
+la gripe|La mitad de la oficina tiene gripe.
+la tos / toser|Él tiene una tos fuerte.
+estornudar|No puedo parar de estornudar.
+los mocos / la nariz que gotea|Los chicos tienen mocos.
+mareado|Estoy mareado.
+cansado|Hoy estoy re cansado.|"Re" = muito (gíria rioplatense): "re lindo", "re cansado".
+el remedio / el medicamento|Tomá este remedio dos veces por día.
+la pastilla|Tomá una pastilla después del almuerzo.
+la receta|Para esto necesitás receta.
+la inyección|Al bebé le pusieron una inyección hoy.
+la vacuna|¿El bebé tiene las vacunas al día?
+la venda / la curita|Ponele una curita al corte.|Band-aid: "curita" (Arg/Uru), "parche curita" (Chile).
+el corte / cortar|Es solo un cortecito.
+el moretón|Tengo un moretón en la pierna.
+la quemadura / quemar|Cuidado, te podés quemar.
+roto / fracturado|Creo que tengo el dedo roto.
+la alergia|Tengo alergia al polvo.
+la presión arterial|La enfermera me tomó la presión.
+la temperatura|Dejame tomarte la temperatura.
+el termómetro|¿Dónde está el termómetro?
+el chequeo|Necesito hacerme un chequeo.
+el síntoma|¿Cuáles son sus síntomas?
+descansar / el descanso|Necesitás descansar.
+dormir / el sueño|No dormí bien.
+el ejercicio / hacer ejercicio|Hago ejercicio tres veces por semana.
+la dieta / la alimentación|Una buena alimentación es importante.
+sentirse mejor|Espero que te mejores pronto.
+¡que te mejores!|¡Que te mejores, abuela!
+embarazada|Mi hermana está embarazada.|Falso amigo: "embarazada" = grávida, não "envergonhada"!
+la silla de ruedas|Él usa silla de ruedas.
+los anteojos|Necesito anteojos para leer.|Chile: "lentes".
+el estrés|Demasiado estrés hace mal.
+la prepaga / la obra social|¿Tu trabajo te da obra social?|Plano de saúde: "prepaga/obra social" (Arg), "mutualista" (Uru), "isapre" (Chile).
+la farmacia|Lo compro en la farmacia.
+la cirugía / la operación|Ella se operó el mes pasado.
+el paciente / la paciente|El médico tiene muchos pacientes.
+recuperarse|Se está recuperando bien.
+la radiografía|El médico pidió una radiografía.
+el botiquín de primeros auxilios|Tené un botiquín en casa.

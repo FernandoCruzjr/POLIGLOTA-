@@ -1,0 +1,314 @@
+## postos|Grados de la Armada|Oficiais e praças nas Armadas de Chile, Argentina e Uruguai. A equivalência com a Marinha do Brasil é aproximada; os nomes mudam um pouco de país para país.
+Almirante|El Almirante va a pasar revista a la escuadra mañana.
+Vicealmirante|El Vicealmirante comanda la escuadra.
+Contraalmirante|El Contraalmirante viene a bordo.|pt=Contra-Almirante (Chile e Argentina também têm "Comodoro")
+Capitán de Navío|El Capitán de Navío está en el puente.
+Capitán de Fragata|El Capitán de Fragata Silva es el segundo comandante.
+Capitán de Corbeta|Ella fue ascendida a Capitán de Corbeta.
+Teniente de Navío / Teniente Primero|El Teniente de Navío es el oficial de guardia.|pt=Capitão-Tenente ("Teniente de Navío" na Argentina; "Teniente Primero" no Chile)
+Teniente de Fragata / Teniente Segundo|Él es Teniente de Fragata en el departamento de máquinas.|pt=Primeiro-Tenente
+Teniente de Corbeta / Subteniente|El nuevo subteniente se presentó a bordo hoy.|pt=Segundo-Tenente
+Guardiamarina / Cadete|Los guardiamarinas están en su viaje de instrucción.
+Suboficial Mayor|El Suboficial Mayor conoce todos los sistemas de a bordo.
+Suboficial / Sargento Primero|Preséntese al Sargento Primero.
+Sargento Segundo|El Sargento Segundo dirige el equipo de guardia.
+Cabo Principal / Cabo Primero|Dos cabos están en el radar.|pt=Terceiro-Sargento / Cabo graduado|ex=Dois cabos estão no radar.
+Cabo|El cabo revisó las amarras.
+Marinero|El marinero está de vigía.
+Grumete|Todo grumete aprende a hacer nudos.|pt=Grumete / recruta
+Comandante (del buque)|El Comandante quiere un informe cada hora.
+Segundo Comandante|Pídale permiso al Segundo Comandante.|pt=Imediato
+Oficial de Guardia|El Oficial de Guardia tiene la maniobra.|pt=Oficial de Serviço (no passadiço)
+Jefe de Estado Mayor|El Jefe de Estado Mayor aprobó el plan.
+Agregado Naval|El Agregado Naval trabaja en la embajada.
+## navio|Partes del buque|Onde fica cada coisa a bordo: proa, popa, puente, sala de máquinas…
+la proa|El ancla está en la proa.
+la popa|La cubierta de vuelo está en la popa.
+babor|¡Contacto por babor!
+estribor|Caiga a estribor.|pt=boreste
+el puente|El Comandante está en el puente.|pt=passadiço
+la cubierta|¡Toda la dotación a cubierta!
+la cubierta de vuelo|El helicóptero está en la cubierta de vuelo.|pt=convoo
+el hangar|El helicóptero está en el hangar.
+el casco|El casco se pintó el mes pasado.
+la quilla|La quilla recorre el fondo del buque.
+el palo / el mástil|El radar está en el palo.
+la sala de máquinas|Hay una vía de agua en la sala de máquinas.
+la cocina|El almuerzo está listo en la cocina.
+el comedor de la dotación|La dotación come en el comedor.|pt=rancho (refeitório das praças)
+la cámara de oficiales|Los oficiales se reúnen en la cámara.|pt=praça-d'armas
+el sollado / las literas|Mi sollado está dos cubiertas más abajo.
+el baño / los servicios|¿Dónde están los baños?
+la escala|Use la escala para bajar.
+la escotilla|¡Cierre la escotilla!
+el mamparo|El mamparo es estanco.
+el compartimiento|Selle el compartimiento.
+la planchada|Espere en la planchada.|pt=prancha de embarque
+el alcázar|Salude al pabellón en el alcázar.|pt=tombadilho (área de honra)
+la central de información de combate (CIC)|Preséntese en la CIC.
+la enfermería|Llévelo a la enfermería.
+la hélice|Manténgase lejos de las hélices.
+el timón|¡El timón no responde!|pt=leme
+## meios|Buques y medios|Tipos de buque, aeronaves e embarcações.
+el buque de guerra|Se aproxima un buque de guerra.
+la fragata|La fragata escoltó el convoy.
+la corbeta|La corbeta patrulla la costa.
+el destructor|Dos destructores se sumaron al ejercicio.
+el portaaviones|El portaaviones lanzó sus aviones.
+el portahelicópteros|El portahelicópteros es el buque insignia.
+el buque insignia|El almirante está en el buque insignia.
+el submarino|El submarino se sumergió al amanecer.
+el patrullero|El patrullero detuvo un pesquero.
+el buque tanque / el petrolero|Vamos a reabastecernos del petrolero.
+el buque de desembarco|Los infantes de marina están en el buque de desembarco.
+el dragaminas|El dragaminas limpió el canal.
+el buque hidrográfico|El buque hidrográfico hace mapas del fondo del mar.
+el remolcador|Dos remolcadores nos ayudaron a atracar.
+el bote semirrígido|¡Arríen el semirrígido!
+el helicóptero|El helicóptero está listo para despegar.
+el avión de patrulla marítima|Un avión de patrulla marítima avistó el buque.
+el grupo de tarea|Nuestro grupo de tarea zarpa a las 0600.
+la escuadra / la flota|La escuadra está en puerto.
+el buque mercante|Un buque mercante cruza por la proa.
+## ordens|Órdenes y voces de mando|As vozes de mando que se ouvem a bordo.
+¡Toda la dotación!|¡Toda la dotación a sus puestos de combate!
+¡Cubrir puestos!|Cubran puestos de maniobra para salir a la mar.
+¡Zafarrancho de combate!|¡Zafarrancho de combate, zafarrancho de combate!|pt=Postos de combate!
+¡Sin efecto!|¡Sin efecto la orden!|pt=Cancela! / Desconsidere
+¡A la orden, mi Comandante!|A la orden. Cayendo a estribor.|pt=Sim, senhor! (entendido e cumprido)
+¡Continúen!|Continúen con su trabajo.
+¡Listos para…! / En espera|Listos para recibir el cabo.
+¡Asegurar! / Retirarse de…|Retirarse de zafarrancho de combate.
+¡Ejecute!|Rumbo dos-siete-cero. ¡Ejecute!
+¡Atención! / ¡Firmes!|¡Firmes! Llegó el Comandante.
+¡Descanso!|Descanso, señores.
+¡A formar!|A formar en la cubierta de vuelo.
+¡Rompan filas!|Gracias, equipo. ¡Rompan filas!
+Presentarse a|Preséntese al Segundo Comandante de inmediato.
+¿Permiso para subir a bordo?|¿Permiso para subir a bordo, mi Comandante?
+Permiso concedido|Permiso concedido. Bienvenido a bordo.
+¡Atención a bordo!|Atención a bordo: el buque zarpa a las 0800.|pt=Atenção a bordo (anúncio)
+Despejar la cubierta|Despejen la cubierta para operaciones aéreas.
+¡A la carrera!|¡Traigan la manguera, a la carrera!
+Muy bien|Muy bien. Continúe.
+## radio|Comunicaciones radiales|Palavras de procedimento usadas no VHF em espanhol. Muitas marinhas usam também as do inglês.
+Cambio|Solicito sus intenciones, cambio.
+Fuera / Corto|Gracias por su cooperación, fuera.|pt=Fim de transmissão ("cambio y fuera" é comum, mas o correto é um OU outro)
+Recibido / Copiado|Recibido, me mantendré alejado.|pt=Recebido / entendido ("copiado" é muito usado no Cone Sul)
+Recibido, cumpliré|Recibido, cumpliré. Cayendo a estribor.|pt=Entendido e cumprirei (wilco)
+Repita|Repita su último mensaje, cambio.
+Repito|Repito: manténgase alejado de mi proa.
+Espere|Espere, fuera.
+Afirmativo|Afirmativo, estamos listos.
+Negativo|Negativo, no podemos cumplir.
+Corrección|Velocidad quince nudos, corrección, doce nudos.
+Prueba de radio|Prueba de radio, ¿cómo me copia?
+Fuerte y claro|Lo copio fuerte y claro.|pt=Alto e claro (recebo bem)
+Separación|Mensaje uno, separación, mensaje dos.
+Aquí / Le habla|Buque de guerra brasileño, aquí buque de guerra chileno.|pt=Aqui é (identificação)
+Mayday|¡Mayday, mayday, mayday!
+Pan-pan|Pan-pan, tenemos una emergencia médica.
+Seguridad (Sécurité)|Sécurité: contenedor a la deriva en posición…
+Canal uno-seis|Llámelos por el canal uno-seis.
+Pase al canal…|Pase al canal siete-dos.
+Solicito sus intenciones|Buque desconocido, solicito sus intenciones, cambio.
+¿Cómo me copia?|Prueba de radio, ¿cómo me copia?
+## alfabeto|Alfabeto fonético y números|Soletrar no rádio como a OTAN/OACI. Os nomes das letras são os mesmos em todas as marinhas; os números se falam algarismo por algarismo.
+Alfa|Alfa, Bravo, Charlie.
+Bravo|Bravo Zulu: ¡bien hecho!
+Charlie|Charlie Charlie significa correcto.
+Delta|Deletree: Delta, Echo…
+Echo|Echo, Foxtrot, Golf.
+Foxtrot|Foxtrot es la letra F.
+Golf|Golf, Hotel, India.
+Hotel|Hotel es la letra H.
+India|India, Juliett, Kilo.
+Juliett|Juliett es la letra J.
+Kilo|Kilo, Lima, Mike.
+Lima|Lima es la letra L.
+Mike|Mike, November, Oscar.
+November|November es la letra N.
+Oscar|La bandera Oscar significa hombre al agua.
+Papa|Papa, Quebec, Romeo.
+Quebec|Quebec es la letra Q.
+Romeo|Romeo, Sierra, Tango.
+Sierra|Sierra es la letra S.
+Tango|Tango es la letra T.
+Uniform|Uniform, Victor, Whiskey.
+Victor|Victor es la letra V.
+Whiskey|Whiskey es la letra W.
+X-ray|X-ray, Yankee, Zulu.
+Yankee|Yankee es la letra Y.
+Zulu|La reunión es a las 1400 Zulu.
+nueve|Rumbo uno-nueve-cero.|pt=nove (no rádio)
+tres|Velocidad tres-cero nudos.|pt=três (no rádio)
+cinco|Canal cinco.|pt=cinco (no rádio)
+cero ocho cero cero|Formación a las cero ocho cero cero.|pt=08h00 (horário militar)
+## navegacao|Navegación y maniobra|Rumo, velocidade, posição e as ordens de timón e máquinas.
+el rumbo|Gobierne al rumbo cero-nueve-cero.
+la proa (dirección)|Nuestra proa es norte.
+la marcación|Contacto en marcación dos-dos-cinco.
+la distancia|Distancia cinco millas.
+el nudo|Navegamos a quince nudos.
+la milla náutica|El puerto está a veinte millas náuticas.
+la latitud|Latitud veintidós grados sur.
+la longitud|Longitud cuarenta y tres grados oeste.
+Timón a estribor|Timón a estribor, a rumbo uno-ocho-cero.|pt=Leme a boreste
+Todo el timón a babor|¡Todo el timón a babor!
+Timón a la vía|Timón a la vía.|pt=Leme a meio
+Así como va|Así como va.|pt=Assim como está (manter a proa)
+Avante toda|¡Avante toda!
+Parar máquinas|¡Parar máquinas!
+Atrás despacio|Atrás despacio.
+navegando / en navegación|El buque está navegando.
+fondear|Vamos a fondear en la bahía.
+levar anclas|Levamos anclas al amanecer.
+atracar / amarrar|Vamos a atracar en el muelle tres.
+el punto de máxima aproximación (CPA)|El CPA es de media milla. ¡Demasiado cerca!
+la carta náutica|Sitúe nuestra posición en la carta.
+la navegación por estima|Sin GPS, use navegación por estima.
+## marinharia|Marinería|Cabos, nós, amarração e faina de convés.
+el cabo|Pase el cabo al muelle.
+la amarra / la espía|Doblen las amarras.
+la guía|¡Tire la guía!|pt=retinida
+el nudo|Haga un as de guía.
+el as de guía|El as de guía nunca se corre.
+la bita|Encapille la gaza en la bita.|pt=cabeço
+la defensa|Pongan las defensas por la borda.
+la cadena del ancla|Seis grilletes de cadena.
+el molinete|Arranque el molinete.
+cobrar / virar|¡Cobren!
+lascar / arriar|Lasque el cabo.
+largar|¡Larguen todo!
+hacer firme|Haga firme el cabo.
+el chaleco salvavidas|Use el chaleco salvavidas en cubierta.
+la balsa salvavidas|Las balsas salvavidas están a ambas bandas.
+el salvavidas (aro)|¡Tiren el salvavidas!
+la grúa / el pescante|Arríe el bote con el pescante.
+arriar|¡Arríen el bote!
+izar|Icen la bandera.
+hacer un ayuste|Él sabe hacer un ayuste en cualquier cabo.
+## avarias|Control de averías y emergencias|Incêndio, alagamento, homem ao mar e primeiros socorros.
+el control de averías|¡Equipos de control de averías, informen!
+¡Incendio, incendio, incendio!|¡Incendio, incendio, incendio en la cocina!
+la inundación / la vía de agua|¡Vía de agua en el compartimiento dos!
+¡Hombre al agua!|¡Hombre al agua por babor!
+la pérdida / la fuga|Tenemos una pérdida de combustible.
+el extintor / el matafuego|¡Agarre el extintor!
+la manguera contra incendio|Tiendan la manguera.
+el humo|Mucho humo en el pasillo.
+el equipo de respiración autónoma|Póngase el equipo de respiración autónoma.
+establecer límites|Establezcan límites a proa y a popa.
+la puerta estanca|Cierren todas las puertas estancas.
+apuntalar|Apuntalen el mamparo.
+la bomba|¡Arranquen las bombas!
+el herido / la víctima|Tenemos un herido.
+los primeros auxilios|Necesita primeros auxilios.
+la camilla|Traigan una camilla al hangar.
+la evacuación aeromédica|Soliciten evacuación aeromédica en helicóptero.
+abandonar el buque|Prepárense para abandonar el buque.
+la formación / el recuento|Formen en sus puestos para el recuento.
+todos presentes|División uno, todos presentes.
+el ejercicio|Esto es un ejercicio, esto es un ejercicio.
+## operacoes|Operaciones y ejercicios|Exercícios combinados (UNITAS, ATLASUR, Fraterno…), abordagem, busca e salvamento.
+el ejercicio combinado|UNITAS es un ejercicio combinado multinacional.|pt=exercício combinado ("combinado" = várias marinhas; "conjunto" = várias forças)
+el briefing / la reunión previa|El briefing empieza a las 0700.
+el debriefing / la crítica|Las lecciones aprendidas, en la crítica.
+el abordaje / la visita e inspección|El trozo de visita está listo.|pt=abordagem / inspeção
+la búsqueda y rescate (SAR)|Inicien el patrón de búsqueda y rescate.
+el reabastecimiento en el mar|Prepárense para reabastecimiento en el mar.
+la formación|Tome posición en la formación.
+el puesto|Estamos en nuestro puesto.
+el contacto|Nuevo contacto de superficie en marcación cero-cuatro-cinco.
+superficie / submarino / aéreo|Contacto aéreo, bajo y rápido.
+hostil / amigo|Contacto clasificado como amigo.
+las reglas de empeñamiento|Cumplan las reglas de empeñamiento.
+la misión|Nuestra misión es proteger el tráfico marítimo.
+la piratería|La piratería es una amenaza en el golfo de Guinea.
+la seguridad marítima|Trabajamos juntos por la seguridad marítima.
+las operaciones de paz|Uruguay es uno de los países que más aporta a las operaciones de paz de la ONU.|ex=O Uruguai é um dos países que mais contribuem para as operações de paz da ONU.
+el oficial de enlace|Soy el oficial de enlace de la Marina de Brasil.
+el indicativo de llamada|¿Cuál es su indicativo de llamada?
+la hora estimada de arribo (ETA)|Nuestra ETA es a las 1500.
+el PASSEX (ejercicio de pasaje)|Hicimos un PASSEX con la fragata argentina.|ex=Fizemos um PASSEX com a fragata argentina.
+¡Bravo Zulu!|¡Bravo Zulu a toda la dotación!
+## bordo|Vida a bordo|Serviço, rotina, licença e o dia a dia da dotação.
+la dotación / la tripulación|La dotación está lista.
+la guardia|Tengo la guardia de medianoche.
+relevar la guardia|Lo relevo, mi Teniente.
+el vigía|El vigía informó una luz.
+la diana|La diana es a las 0600.
+el silencio|Silencio, silencio, apagar luces.
+el rancho / la comida|Está servido el rancho.
+la franquicia / la salida a tierra|La franquicia termina a medianoche.|pt=licença em terra
+la licencia|La semana que viene estoy de licencia.
+el servicio / la guardia|¿Quién está de servicio hoy?
+el uniforme del día|¿Cuál es el uniforme del día?
+el uniforme blanco / azul de gala|Usen uniforme blanco para la ceremonia.
+el mameluco / el overol|Use mameluco en la sala de máquinas.|pt=macacão ("mameluco" na Argentina, "overol" no Chile)
+la gorra / el quepí|Sáquese la gorra bajo techo.
+el despliegue / la comisión|Este despliegue dura seis meses.
+el apostadero / el puerto base|Nuestro puerto base es Río de Janeiro.
+el compañero de a bordo|Es un buen compañero de a bordo.
+el rumor / la bola|¿Es verdad o es solo una bola?|pt=boato / fofoca de bordo
+el zafarrancho de limpieza|Zafarrancho de limpieza el viernes.|pt=faxina geral
+hacer guardia|Hago guardia en el puente.
+mareado|Me maree el primer día.|pt=enjoado (mareado)
+## cerimonial|Ceremonial y protocolo|Honras, saudações, visitas e a etiqueta entre marinhas.
+el saludo|Salude al oficial.|pt=continência
+el pabellón nacional|El pabellón se iza a las 0800.
+la ceremonia de izamiento|Izamiento del pabellón a las 0800.|pt=cerimônia da bandeira
+el torrotito|Icen el torrotito en puerto.|pt=jeque (bandeira da proa)
+el gallardete|El gallardete de mando flamea en el tope.
+el pito marinero|Recibieron al almirante con pito marinero.
+los guardalados|Seis guardalados para el almirante.|pt=boys (marinheiros da prancha)
+la ceremonia de cambio de mando|El cambio de mando es el viernes.
+la visita protocolar|El Comandante hará una visita protocolar al intendente.|pt=visita de cortesia
+la recepción|Esta noche hay una recepción a bordo.
+el brindis|¡Un brindis por nuestra amistad!
+la placa / el escudo del buque|Intercambiamos placas de los buques.
+el libro de visitas|Por favor, firme el libro de visitas.
+la guardia de honor|La guardia de honor está lista.
+el himno nacional|De pie para el himno nacional.
+señor / señora · mi Comandante|Sí, mi Comandante.|pt=senhor / senhora (no Cone Sul, ao superior: "mi + posto")
+Es un honor conocerlo.|Comandante, es un honor conocerlo.|pt=É uma honra conhecê-lo(a).
+en nombre de|En nombre de la Marina de Brasil, bienvenidos.
+el anfitrión / el invitado|Gracias por ser tan buenos anfitriones.
+el recuerdo|Acepte este recuerdo de nuestro buque.
+## mar|Mar y meteorología|Estado do mar, vento, visibilidade e previsão.
+el estado del mar|Estado del mar cuatro, moderado.
+el mar de fondo|Mar de fondo largo del sudeste.|pt=ondulação
+la mar gruesa|Se espera mar gruesa esta noche.
+calmo|El mar está calmo.
+el temporal|Aviso de temporal para la zona.|pt=ventania (vento muito forte)
+la tormenta|Viene una tormenta del sur.|O "pampero" é o vento forte e frio do sudoeste no Rio da Prata.
+la niebla / la cerrazón|Niebla densa, toquen la señal de niebla.
+la visibilidad|La visibilidad es menor a una milla.
+el viento|Viento del norte, veinte nudos.
+la ráfaga|Ráfagas de hasta cuarenta nudos.
+la marea|La pleamar es a las 1430.
+la corriente|Fuerte corriente en el canal.
+el pronóstico|Revise el pronóstico meteorológico.
+rolar / cabecear|El buque está rolando mucho.|pt=balançar (jogar) / caturrar
+cubierto / nublado|Cielo cubierto todo el día.
+el amanecer / el anochecer|Zarpamos al amanecer.
+el horizonte|Un buque en el horizonte.
+las cabrillas / las ovejas|Cabrillas por todas partes: el viento está aumentando.|pt=carneirinhos (espuma das ondas)
+## fuzileiros|Infantería de Marina|Operações anfíbias e o vocabulário da Infantería de Marina (Argentina, Chile e Uruguai têm a sua).
+la Infantería de Marina|El Cuerpo de Fuzileiros Navales de Brasil se fundó en 1808.|ex=O Corpo de Fuzileiros Navais do Brasil foi fundado em 1808.
+el infante de marina|Ella es infante de marina.
+la operación anfibia|Entrenamos para operaciones anfibias.
+el desembarco en la playa|El desembarco empieza a la hora H.
+la lancha de desembarco|La lancha de desembarco lleva tanques.
+el vehículo anfibio|Los vehículos anfibios salieron del buque.
+la sección / el pelotón|Mi sección tiene treinta infantes.
+la compañía|La compañía avanzó tierra adentro.
+el batallón|El batallón está listo.
+el grupo de combate / la escuadra|¡Jefe de grupo, informe!
+el fusil|Limpie su fusil.
+el objetivo|El objetivo es la colina.
+la patrulla|Patrulla nocturna a las 2200.
+el perímetro|Aseguren el perímetro.
+el punto de reunión|Nos encontramos en el punto de reunión.
+¡Hurra!|Los infantes responden: ¡Hurra!|pt=Grito de guerra
+¡Adsumus!|Los fuzileros de Brasil dicen: ¡Adsumus, aquí estamos!|pt=Lema dos Fuzileiros do Brasil: 'Aqui estamos!'

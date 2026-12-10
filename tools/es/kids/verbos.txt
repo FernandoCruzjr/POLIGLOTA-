@@ -1,0 +1,100 @@
+comer|Como arroz.
+tomar|Tomo jugo.
+dormir|El bebé está durmiendo.
+correr|Corro rápido.
+caminar|Caminamos al colegio.
+nadar|Sé nadar.
+leer|Leo un libro.
+escribir|Escribí tu nombre.
+cantar|Cantemos una canción.
+bailar|Me encanta bailar.
+jugar|¡Juguemos afuera!
+cocinar|Mamá cocina la cena.
+lavar|Lavate las manos.
+abrir|Abrí la puerta.
+cerrar|Cerrá la ventana.
+comprar|Compro pan.
+pagar|Pago con tarjeta.
+ir|Vamos a casa.
+venir|Vení acá, por favor.
+mirar|¡Mirame!
+ver|Veo un pájaro.
+escuchar|Escuchá a la maestra.
+hablar|Hablo español.
+ayudar|¿Me ayudás?
+esperar|¡Esperame!
+sentarse|Sentate, por favor.
+pararse|Parate, por favor.
+saltar|Los chicos saltan alto.
+volar|Los pájaros pueden volar.
+manejar|Papá maneja el auto.
+sacar una foto|¡Saquemos una foto!
+andar en bici|Ando en bici.
+trepar|El gato trepa al árbol.
+pintar|Pinto un cuadro.
+dibujar|Dibujo una casa.
+estudiar|Estudio español.
+aprender|Aprendo todos los días.
+enseñar|Ella enseña matemática.
+pensar|Dejame pensar.
+reír|Nos reímos mucho.
+llorar|El bebé está llorando.
+sonreír|¡Sonreí para la foto!
+abrazar|Abrazo a mi mamá.
+besar|Dale un beso a la abuela.
+amar / querer|Te quiero.
+gustar|Me gusta la pizza.
+querer|Quiero agua.
+necesitar|Necesito ayuda.
+dar|Te doy un regalo.
+compartir|Compartamos la torta.
+patear|¡Pateá la pelota!
+tirar|Tirame la pelota.
+agarrar|¡Agarrá la pelota!
+llamar|Llamame más tarde.
+mandar|Mandame un mensaje.
+encontrar|No encuentro mi zapato.
+contar|Contemos hasta diez.
+ganar|¡Nuestro equipo gana!
+limpiar|Limpio mi pieza.
+cepillar|Lavate los dientes.
+ducharse|Me ducho.
+despertarse|Me despierto temprano.
+vestirse|Vestite para el colegio.
+cortar|Cortá el papel.
+arreglar|Papá arregla la bici.
+construir|Construimos una casa.
+crecer|Las plantas crecen rápido.
+plantar|Plantamos un árbol.
+saludar con la mano|¡Saludá al abuelo con la mano!
+aplaudir|¡Aplaudan!
+parar|¡Pará el auto!
+empezar|Empecemos el juego.
+terminar|Termino la tarea.
+prender|Prendé la luz.
+apagar|Apagá la tele.
+mirar (tele)|Miramos dibujitos.
+oler|Olé la flor.
+probar|Probá la sopa.
+tocar|¡No toques el fuego!
+saber|Sé la respuesta.
+sentir|Me siento bien.
+acordarse|Me acuerdo de tu nombre.
+olvidar|No te olvides la mochila.
+intentar|¡Intentá de nuevo, vos podés!
+preguntar|¿Puedo hacer una pregunta?
+responder|Respondé la pregunta.
+conocer|¡Mucho gusto en conocerte!
+visitar|Visitamos a la abuela.
+vivir|Vivo en Brasil.
+trabajar|Mi mamá trabaja mucho.
+descansar|Descanso en el sillón.
+vender|Venden fruta.
+viajar|Viajamos en avión.
+llegar|Llegamos al mediodía.
+salir|El avión sale a las seis.
+ponerse (ropa)|Me pongo un vestido.
+gritar|No grites, por favor.
+festejar|¡Festejemos tu cumpleaños!
+acostarse|Acostate en la cama.
+tomar el colectivo|Tomo el colectivo.

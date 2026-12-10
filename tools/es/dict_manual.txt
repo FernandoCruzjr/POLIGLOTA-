@@ -1,0 +1,1884 @@
+# Dicionário de toque (espanhol → português). Uma entrada por linha: palavra|tradução
+el|o (artigo)
+la|a (artigo) / a (ela)
+es|é
+un|um
+me|me
+está|está
+y|e
+las|as
+mi|meu, minha
+los|os
+favor|favor
+tiene|tem
+al|ao
+qué|o quê? / que
+que|que
+dónde|onde
+tengo|tenho
+se|se
+esta|esta
+este|este
+del|do, da
+te|te
+son|são
+estoy|estou
+ella|ela
+lo|o (pronome)
+su|seu, sua
+puedo|posso
+tu|teu, tua (seu, sua)
+mirá|olha (vos)
+le|lhe
+da|dá
+hace|faz / há (tempo)
+gusta|agrada (me gusta = eu gosto)
+quiero|quero
+necesito|preciso
+sale|sai / custa (Arg.)
+él|ele
+tarjeta|cartão
+punto|ponto
+encanta|encanta (me encanta = adoro)
+cuál|qual
+brasil|Brasil
+todo|tudo, todo
+todos|todos
+están|estão
+buen|bom
+fue|foi
+esto|isto
+mis|meus, minhas
+va|vai
+soy|sou
+o|ou
+nuestro|nosso
+nada|nada
+tienen|têm
+teniente|tenente
+puede|pode
+español|espanhol
+viene|vem
+cuadrado|quadrado
+vos|você (Arg./Uru.)
+estás|está (tu/vos)
+voy|vou
+tenemos|temos
+queda|fica
+check|check (inglês)
+estamos|estamos
+algo|algo
+vemos|vemos
+nuestra|nossa
+bordo|bordo (a bordo)
+marina|marinha
+caliente|quente
+canal|canal
+sé|sei
+abrí|abre (vos)
+ponete|coloca / veste (vos)
+podés|pode (vos)
+duele|dói
+quiere|quer
+círculo|círculo
+tomo|tomo / bebo
+poné|põe (vos)
+usa|usa
+mejor|melhor
+alguna|alguma
+pero|mas
+creo|acho, creio
+yo|eu
+lado|lado
+uso|uso
+gusto|gosto / prazer
+llamo|chamo (me llamo = meu nome é)
+pueden|podem
+empieza|começa
+después|depois
+les|lhes
+todas|todas
+sus|seus, suas
+cuando|quando
+necesitamos|precisamos
+nombre|nome
+fin|fim
+viven|vivem
+podemos|podemos
+come|come
+vive|vive
+veo|vejo
+tan|tão
+otra|outra
+siento|sinto (lo siento = sinto muito)
+in|in (inglês)
+eso|isso
+letra|letra
+si|se (condição)
+izquierda|esquerda
+comemos|comemos
+cerrá|fecha (vos)
+dice|diz
+hago|faço
+necesita|precisa
+sos|é (vos sos = você é)
+portugués|português
+cada|cada
+incendio|incêndio
+encontramos|encontramos
+derecha|direita
+risas|risos
+entiendo|entendo
+toma|toma / bebe
+ah|ah
+encantan|encantam (me encantan = adoro)
+lavate|lava-te / se lava (vos)
+compras|compras
+llevá|leva (vos)
+olvides|esqueças (no te olvides = não esqueça)
+hambre|fome
+solar|solar
+capitán|capitão
+pasado|passado
+antes|antes
+alguien|alguém
+algún|algum
+iii|(som)
+personas|pessoas
+pongo|ponho
+sentate|senta (vos)
+hacé|faz (vos)
+prendé|acende / liga (vos)
+protector|protetor
+brasileño|brasileiro
+posición|posição
+pase|passe / entre
+hecho|feito
+así|assim
+navegación|navegação
+pasa|passa / acontece
+tal|tal (¿qué tal? = tudo bem?)
+montevideo|Montevidéu
+ta|tá (Uruguai: ok)
+vengo|venho
+enfrente|em frente
+trae|traz
+muestra|mostra
+van|vão
+llevo|levo
+querés|quer (vos)
+lleva|leva
+gustan|agradam (me gustan = gosto de)
+cortá|corta (vos)
+tacho|lixeira / balde (Rio da Prata)
+agarrá|pega (vos)
+dame|me dá
+tirá|joga / puxa (vos)
+lavo|lavo
+toca|toca
+acuerdo|acordo (de acuerdo = de acordo)
+out|out (inglês)
+toda|toda
+combate|combate
+desembarco|desembarque
+bote|bote
+puerto|porto
+orden|ordem
+manguera|mangueira / mangote
+copia|cópia / recebe (rádio)
+significa|significa
+control|controle
+honor|honra
+usted|o senhor, a senhora (você formal)
+sarandí|Sarandí (nome do navio)
+liberal|Liberal (nome do navio)
+cuándo|quando?
+bombeo|bombeio
+abre|abre
+preocupes|preocupes (no te preocupes = não se preocupe)
+idea|ideia
+razón|razão
+gran|grande
+durmiendo|dormindo
+sabe|sabe
+uh|uh
+pío|piu
+labial|batom (lápiz labial)
+mí|mim
+ponele|coloca nele (vos)
+parrilla|churrascaria / grelha
+fritas|fritas
+hacen|fazem
+usá|usa (vos)
+toques|toques (no toques = não toque)
+anda|anda / funciona
+pedí|pedi / pede (vos)
+encontré|encontrei
+miramos|olhamos
+jugamos|brincamos / jogamos
+luego|depois, logo
+tenga|tenha
+llamás|chama (vos: ¿cómo te llamás? = como você se chama?)
+doy|dou
+tengas|tenhas
+esperá|espera (vos)
+ventanilla|janela (de veículo) / guichê
+copa|taça / copa
+máquinas|máquinas
+mayor|maior / mais velho
+guerra|guerra
+infantes|infantes (fuzileiros)
+grupo|grupo
+zafarrancho|postos (de combate/faina)
+bandera|bandeira
+sur|sul
+firme|firme
+hicimos|fizemos
+ese|esse
+tiro|tiro (al tiro = na hora, Chile)
+recomienda|recomenda
+chile|Chile
+estos|estes
+ida|ida
+llamen|chamem
+compré|comprei
+brasileños|brasileiros
+vimos|vimos
+somos|somos
+eh|hein
+guau|au-au
+corre|corre
+grrraaa|grrr (rugido)
+despierta|acorda
+canta|canta
+san|são (santo)
+das|dás
+corro|corro
+sacate|tira (vos)
+línea|linha
+leo|leio
+dio|deu
+cepillo|escova
+perdí|perdi
+estudio|estudo
+juguemos|vamos brincar
+ana|Ana
+vení|vem (vos)
+mandame|me manda
+encuentro|encontro
+sed|sede
+seas|sejas (no seas = não seja)
+hizo|fez
+vivimos|vivemos
+radar|radar
+estado|estado
+vía|via (vía de agua = alagamento)
+solicito|solicito
+intenciones|intenções
+hombre|homem
+atrás|atrás
+auxilios|socorros (primeros auxilios)
+argentina|Argentina
+quién|quem
+verdad|verdade
+zona|zona, área
+entonces|então
+problema|problema
+poquito|pouquinho
+altura|altura
+po|ué, pô (reforço chileno)
+bacán|legal (Chile)
+vi|vi
+ahí|aí
+quedar|ficar
+lugar|lugar
+funciona|funciona
+mirando|olhando
+paulo|Paulo
+hablás|fala (vos)
+tené|tem (vos: tené cuidado = tenha cuidado)
+mantené|mantém (vos)
+sabés|sabe (vos)
+necesitás|precisa (vos)
+tus|teus, tuas
+mejores|melhores
+vida|vida
+fijate|repara, vê (vos)
+hacés|faz (vos)
+hagamos|façamos / vamos fazer
+lucas|mil pesos (gíria)
+quieren|querem
+gas|gás
+era|era
+vaquita|vaquinha
+antonio|Antônio
+marino|marinho / marinheiro
+oliva|oliva, azeitona
+billar|bilhar
+rombo|losango
+dentro|dentro
+galleta|biscoito, bolacha
+guardá|guarda (vos)
+leé|lê (vos)
+peluche|bicho de pelúcia
+alfiler|alfinete
+fugaz|cadente (estrella fugaz)
+higiénico|higiênico
+sube|sobe
+escribí|escreve (vos) / escrevi
+clic|clique
+miremos|vamos olhar
+escucho|escuto
+norte|norte
+suena|soa / toca
+americano|americano
+llegué|cheguei
+caminamos|caminhamos
+hablo|falo
+dejame|deixa eu / me deixa
+apagá|apaga / desliga (vos)
+llegamos|chegamos
+vergüenza|vergonha
+llegó|chegou
+esa|essa
+micro|ônibus (Chile)
+navío|navio
+sargento|sargento
+sala|sala
+use|use
+pabellón|pavilhão (bandeira)
+información|informação
+marítima|marítima
+concedido|concedido
+operaciones|operações
+copio|recebo / entendo (rádio)
+h|h
+respiración|respiração
+mando|comando
+ja|rá (risada)
+chivito|chivito (sanduíche uruguaio)
+referencia|referência
+velero|veleiro
+metros|metros
+expansivo|expansivo
+provecho|proveito (buen provecho = bom apetite)
+rafael|Rafael
+registro|revista, registro
+traigo|trago
+derecho|direito / reto
+límite|limite
+olvidé|esqueci
+turismo|turismo
+ni|nem
+tinto|tinto
+aceptan|aceitam
+máquina|máquina
+fines|fins (fin de semana)
+conducir|dirigir
+estacionar|estacionar
+incluye|inclui
+cercano|próximo, perto
+são|São
+aprendiendo|aprendendo
+pena|pena (vale la pena = vale a pena)
+prefiero|prefiro
+estaba|estava
+espero|espero
+jugando|brincando / jogando
+hablá|fala (vos)
+prestás|empresta (vos)
+ganó|ganhou
+subí|sobe (vos) / subi
+bajá|desce (vos)
+seguí|segue (vos)
+doblá|vira, dobra (vos)
+sesión|sessão
+bajate|desce (vos)
+ellos|eles
+tomemos|tomemos / vamos tomar
+niños|crianças
+miau|miau
+salta|pula
+barro|barro, lama
+oinc|oinc
+lana|lã
+andar|andar
+pone|põe
+cuac|quá-quá
+tropical|tropical
+marrones|marrons
+crocante|crocante
+calentita|quentinha
+pasame|me passa (vos)
+lavá|lava (vos)
+tiralo|joga fora (vos)
+duerme|dorme
+llueve|chove
+estas|estas
+brilla|brilha
+escribo|escrevo
+cuento|conto, história
+dibujitos|desenhos animados (Arg.)
+pateá|chuta (vos)
+ganamos|ganhamos
+compro|compro
+esperame|me espera (vos)
+dibujo|desenho
+despierto|acordo / acordado
+crecen|crescem
+probá|prova (vos)
+re|muito (gíria arg.: re lindo)
+tanta|tanta
+quedate|fica (vos)
+llego|chego
+lloviendo|chovendo
+adaptador|adaptador
+preséntese|apresente-se
+central|central
+insignia|insígnia (buque insignia = capitânia)
+tanque|tanque
+habla|fala
+cpa|CPA (ponto de máxima aproximação)
+averías|avarias
+combinado|combinado
+e|e (antes de i-/hi-)
+rescate|resgate, salvamento
+tome|tome / pegue
+empeñamiento|engajamento
+paz|paz
+uruguay|Uruguai
+estimada|estimada
+arribo|chegada
+ceremonia|cerimônia
+señora|senhora
+partes|partes
+nocturna|noturna
+debe|deve
+directo|direto
+presento|apresento
+brasileña|brasileira
+muero|morro (me muero por = estou louco para)
+armada|marinha (Armada)
+hablamos|falamos
+pasamos|passamos
+iniciar|iniciar
+importa|importa
+mrcc|MRCC (centro de salvamento marítimo)
+punta|ponta
+sector|setor
+náufragos|náufragos
+salvo|salvo (a salvo)
+lomo|lombo (lomo saltado)
+hable|fale
+sabía|sabia
+valparaíso|Valparaíso
+nosotros|nós
+llevamos|levamos
+detrás|atrás
+ve|vê
+hice|fiz
+despachar|despachar
+exceso|excesso
+ponga|ponha
+tenía|tinha
+perdió|perdeu
+pasear|passear
+quedo|fico
+conmigo|comigo
+acondicionado|condicionado (aire acondicionado)
+saben|sabem
+cocido|bem passado / cozido
+opciones|opções
+frutos|frutos (frutos secos = castanhas)
+recarga|recarga
+dividir|dividir
+envuelve|embrulha
+cercana|próxima, perto
+automático|automático
+forma|forma
+ayudó|ajudou
+otro|outro
+hubo|houve
+comí|comi
+anoche|ontem à noite
+robó|roubou
+objetos|objetos
+onda|onda / estilo (buena onda = gente boa)
+repetís|repete (vos)
+muchísimas|muitíssimas
+sociales|sociais
+sigamos|sigamos / vamos seguir
+palabra|palavra
+ayudo|ajudo
+broma|brincadeira, piada
+parece|parece
+trato|trato (trato hecho = fechado)
+tanto|tanto
+comamos|vamos comer
+bancaria|bancária
+ingresá|entra / digita (vos)
+vence|vence
+juegan|brincam / jogam
+sacá|tira (vos)
+mudamos|mudamos
+debajo|embaixo
+falta|falta
+comen|comem
+paseo|passeio
+devolución|devolução
+dedicás|se dedica (vos)
+terminó|terminou
+obra|obra
+vayan|vão (vayan = vão / que vão)
+haciendo|fazendo
+tires|jogues (no tires = não jogue)
+cayó|caiu
+exterior|exterior
+compartí|compartilha (vos) / compartilhei
+pasás|passa (vos)
+salimos|saímos
+fuimos|fomos
+cenar|jantar
+turístico|turístico
+palermo|Palermo
+metro|metrô
+despedida|despedida
+baquedano|Baquedano (estação)
+trepa|sobe, escala
+aúlla|uiva
+grrr|grrr
+rey|rei
+tuuu|(som)
+muuu|muuu
+beee|béé
+iiiiii|(som)
+coc|có
+glu|glu
+arf|au
+redondo|redondo
+costado|lado
+bzzz|bzzz
+cri|cri
+corriendo|correndo
+teje|tece
+triángulo|triângulo
+árabe|árabe
+huele|cheira
+fritos|fritos
+pedimos|pedimos
+fortuna|fortuna (galleta de la fortuna)
+velitas|velinhas
+burbujas|bolhas
+rollo|rolo
+barré|varre (vos)
+sonando|tocando, soando
+prendida|acesa, ligada
+soplá|sopra (vos)
+duermo|durmo
+miro|olho
+tejió|teceu
+ballet|balé
+nado|nado
+esmalte|esmalte
+ovillo|novelo
+varita|varinha
+mágica|mágica
+pinto|pinto (verbo pintar)
+íntimo|íntimo
+termino|termino
+terráqueo|terrestre (globo terráqueo)
+buscá|procura (vos)
+deseo|desejo
+nave|nave
+espacial|espacial
+saturno|Saturno
+móvil|móbile / celular
+karate|caratê
+cristal|cristal
+pum|pum
+regá|rega (vos)
+sonreí|sorri (vos)
+casete|fita cassete
+video|vídeo
+béisbol|beisebol
+rugby|rúgbi
+ping|pingue
+pong|pongue
+hockey|hóquei
+boxeo|boxe
+andamos|andamos
+flecha|flecha
+caña|vara (caña de pescar)
+pescar|pescar
+disco|disco
+volador|voador
+tirame|joga para mim (vos)
+pegale|bate nela (vos)
+inglesa|inglesa
+gira|gira
+herramientas|ferramentas
+colgá|pendura (vos)
+picado|pelada (futebol) / picado
+artificiales|artificiais
+junto|junto
+ramo|buquê
+marchita|murcha
+decilo|diga (vos)
+escuchá|escuta (vos)
+ayudás|ajuda (vos)
+enseña|ensina
+reímos|rimos
+llorando|chorando
+compartamos|vamos compartilhar
+ducho|tomo banho (me ducho)
+intentá|tenta (vos)
+visitamos|visitamos
+venden|vendem
+viajamos|viajamos
+respirá|respira (vos)
+asco|nojo
+sentís|sente (vos)
+cenamos|jantamos
+empiezan|começam
+bailamos|dançamos
+niño|criança, menino
+caen|caem
+quema|queima
+nevando|nevando
+nadamos|nadamos
+necesitan|precisam
+boletería|bilheteria
+opción|opção
+librería|livraria / papelaria
+indicaciones|indicações, direções
+chip|chip
+maniobra|manobra
+agregado|adido
+naval|naval
+embajada|embaixada
+ancla|âncora
+pintó|pintou
+salude|saúde, cumprimente (continência)
+cic|CIC (centro de operações de combate)
+manténgase|mantenha-se
+pesquero|pesqueiro
+hidrográfico|hidrográfico
+semirrígido|semirrígido
+arríen|arriem
+zarpa|suspende, sai (do porto)
+mercante|mercante
+efecto|efeito (sin efecto = cancela)
+cayendo|guinando / caindo
+retirarse|retirar-se
+formar|formar (a formar = entrar em forma)
+rompan|rompam (rompan filas = dispensados)
+traigan|tragam
+cooperación|cooperação
+alejado|afastado
+cumpliré|cumprirei
+cumplir|cumprir
+chileno|chileno
+sécurité|sécurité (segurança, rádio)
+x|xis
+ray|ray (X-ray)
+náutica|náutica
+avante|avante
+bahía|baía
+anclas|âncoras (levar anclas = suspender)
+muelle|cais
+estima|estima (navegação estimada)
+gps|GPS
+balsa|balsa
+icen|icem
+ayuste|costura (emenda de cabo)
+combustible|combustível
+evacuación|evacuação
+aeromédica|aeromédica
+abandonar|abandonar
+prepárense|preparem-se
+presentes|presentes
+trozo|grupo (trozo de visita)
+patrón|padrão
+reabastecimiento|reabastecimento
+tráfico|tráfego
+indicativo|indicativo (de chamada)
+eta|ETA (hora estimada de chegada)
+termina|termina
+sáquese|tire (formal)
+base|base
+janeiro|Janeiro
+primer|primeiro
+izamiento|hasteamento
+protocolar|protocolar, de cortesia
+visitas|visitas
+himno|hino
+señal|sinal
+zarpamos|suspendemos, saímos do porto
+infante|infante (fuzileiro)
+entrenamos|treinamos
+dicen|dizem
+esperando|esperando
+embarazado|grávido (falso amigo!)
+preocupe|preocupe
+encantaría|adoraria
+ara|ARA (Armada da República Argentina)
+banda|bordo (lado do navio) / banda
+caigo|caio / guino (navio)
+che|ei, cara (Arg./Uru.)
+siéntese|sente-se
+tomamos|tomamos
+dejamos|deixamos
+placer|prazer
+mais|milho (Chile: maíz) / mais (pt)
+zarpar|suspender, zarpar
+usan|usam
+mantenimiento|manutenção
+avisar|avisar
+montt|Montt (nome do navio)
+faena|faina
+personal|pessoal
+apúrense|apressem-se
+confirme|confirme
+pasó|aconteceu / passou
+ok|ok
+arriamos|arriamos
+saltado|salteado (lomo saltado)
+sirvo|sirvo
+encantada|encantada (muito prazer)
+entiende|entende
+acento|sotaque
+vosotros|vocês (Espanha)
+tenéis|têm (vosotros)
+suben|sobem
+detenga|pare, detenha
+bodega|porão / adega
+alarma|alarme
+hacemos|fazemos
+achique|esgoto (bomba de achique)
+dunas|dunas
+sentarnos|nos sentar
+retirar|retirar
+dañó|danificou
+abróchese|aperte (o cinto)
+motivo|motivo
+alojar|hospedar
+reservé|reservei
+podría|poderia
+despertar|acordar
+estuvo|esteve
+quédese|fique
+combinación|combinação
+avisa|avisa
+lleguemos|cheguemos
+buscando|procurando
+conviene|convém
+siga|siga
+muchísimo|muitíssimo
+quedan|ficam / restam
+cierra|fecha
+sacás|tira (vos)
+permiten|permitem
+rechazaron|recusaram
+persona|pessoa
+desapareció|desapareceu
+siente|sente
+robaron|roubaram
+fuiste|foste, foi
+agregar|adicionar
+tampoco|também não
+decidís|decide (vos)
+lástima|pena (¡qué lástima! = que pena!)
+cierto|certo
+asunto|assunto
+tuyo|teu, seu
+resumen|resumo
+débito|débito
+home|home (inglês)
+banking|banking (inglês)
+complete|complete
+código|código
+identidad|identidade
+salgan|saiam
+urgente|urgente
+tercer|terceiro
+calentá|esquenta (vos)
+compramos|compramos
+pedile|pede a ele/ela (vos)
+superior|superior
+oxígeno|oxigênio
+económica|econômica
+ejecutiva|executiva
+voló|voou
+vertical|vertical
+londres|Londres
+capucha|capuz
+explicás|explica (vos)
+comiendo|comendo
+delfines|golfinhos
+salen|saem
+lastimó|machucou
+comercial|comercial
+pantalones|calças
+stock|estoque
+vidrieras|vitrines
+cuesta|custa
+ayudante|ajudante
+comprá|compra (vos)
+asistente|assistente
+dental|dental
+ama|ama / dona (ama de casa)
+vinieron|vieram
+dividido|dividido
+impar|ímpar
+muelas|dentes molares
+presión|pressão
+dormí|dormi
+social|social
+botiquín|caixa de primeiros socorros
+educación|educação
+física|física
+buscalo|procura ele (vos)
+convertirse|tornar-se
+volumen|volume
+ganas|vontade (tengo ganas = estou com vontade)
+volvé|volta (vos)
+elegí|escolhe (vos) / escolhi
+quedamos|ficamos / combinamos
+rompió|quebrou
+dormido|dormindo, adormecido
+levantá|levanta (vos)
+recibiste|recebeste, recebeu
+memoria|memória
+parecés|parece (vos)
+recibió|recebeu
+matar|matar
+extra|extra
+secador|secador
+artículos|artigos
+higiene|higiene
+molestar|incomodar
+general|geral
+levanto|levanto
+italia|Itália
+ningún|nenhum
+entrá|entra (vos)
+realidad|realidade
+recife|Recife
+repente|repente (de repente)
+modos|modos
+web|web
+usuario|usuário
+adjunto|anexo
+escribe|escreve
+captura|captura (de tela)
+crecí|cresci
+senda|faixa (de pedestres) / trilha
+cruzamos|atravessamos
+fernanda|Fernanda
+vivís|mora (vos)
+disculpá|desculpa (vos)
+herví|ferve (vos)
+agregá|adiciona (vos)
+chatarra|porcaria (comida chatarra = junk food)
+remoto|remoto
+inteligencia|inteligência
+artificial|artificial
+táctil|sensível ao toque
+extras|extras
+salió|saiu
+tremendo|tremendo
+parís|Paris
+lastimé|machuquei
+único|único
+free|free (inglês)
+cabotaje|cabotagem (voo doméstico)
+sobrepeso|excesso de peso
+electrónico|eletrônico
+acompañante|acompanhante
+transporte|transporte
+relajarme|relaxar
+salgamos|vamos sair
+diversiones|diversões
+marciales|marciais
+olímpicos|olímpicos
+volvemos|voltamos
+turística|turística
+paquete|pacote
+agencia|agência
+jet|jet (inglês)
+lag|lag (jet lag)
+encima|em cima
+alrededor|ao redor
+subimos|subimos
+ambiente|ambiente
+venimos|viemos / vimos
+provoleta|provoleta (queijo grelhado)
+vuelvo|volto
+bombilla|bomba (do mate)
+colonia|Colonia
+argentino|argentino
+queremos|queremos
+iva|IVA (imposto)
+mansa|mansa
+mililitros|mililitros
+mejora|melhora
+candombe|candombe (ritmo uruguaio)
+vengan|venham
+paisito|paisinho (Uruguai)
+encantó|adorei (me encantó)
+bellavista|Bellavista (bairro)
+arrendar|alugar (Chile)
+esquí|esqui
+viña|vinícola / vinha
+carménère|carménère (uva)
+púas|espinhos
+construye|constrói
+dique|dique, represa
+auuuu|auuu (uivo)
+bambú|bambu
+mueve|move
+antifaz|máscara (de olhos)
+cava|cava
+pozo|poço, buraco
+manchas|manchas
+peludo|peludo
+cuerno|chifre
+peludita|peludinha
+carreta|carroça
+cuernos|chifres
+meee|méé
+mágico|mágico
+peludito|peludinho
+quiquiriquí|cocoricó
+suavecito|bem suave
+cucurrú|(som de pombo)
+iiiiaaa|iiióó (zurro)
+granja|fazenda, granja
+podía|podia
+estanque|lago, tanque
+croac|croac
+sssss|sss
+aplaude|aplaude
+aletas|nadadeiras
+perla|pérola
+telaraña|teia de aranha
+zzzz|zzz
+blandita|molinha
+madura|madura
+asamos|assamos
+finito|fininho
+cocinamos|cozinhamos
+pinzas|pinças
+rabas|anéis de lula
+garbanzos|grão-de-bico
+mojamos|molhamos
+vainilla|baunilha
+grana|grená (cor)
+comparto|compartilho
+fríe|frita
+baila|dança
+armá|monta (vos)
+reina|rainha
+armamos|montamos
+vuelve|volta
+subo|subo
+agitá|agita (vos)
+contá|conta (vos)
+digo|digo
+buu|buu
+concede|concede
+deseos|desejos
+pirata|pirata
+atá|amarra (vos)
+caballero|cavaleiro
+inmersión|mergulho
+deja|deixa
+sonrío|sorrio
+navega|navega
+enjuago|enxáguo
+tapate|cobre-se (vos)
+estornudás|espirra (vos)
+salpica|respinga
+saco|tiro / casaco
+arde|arde
+sueno|soo
+ayudan|ajudam
+protege|protege
+cierro|fecho
+sentamos|sentamos
+enchufalo|liga na tomada (vos)
+apagada|apagada, desligada
+empezá|começa (vos)
+cae|cai
+apunta|aponta
+toco|toco
+golpeá|bate (vos)
+picar|picar / beliscar
+ovalada|oval
+entró|entrou
+lee|lê
+anotalo|anota (vos)
+flojo|frouxo / preguiçoso
+sostené|segura (vos)
+decoramos|decoramos
+pecera|aquário
+cumplas|completes (que cumplas = feliz aniversário)
+pedro|Pedro
+cantemos|vamos cantar
+mirame|olha para mim (vos)
+saltan|pulam
+maneja|dirige / maneja
+saquemos|vamos tirar
+ando|ando
+aprendo|aprendo
+zapato|sapato
+contemos|vamos contar
+gana|ganha
+vestite|se veste (vos)
+arregla|conserta
+construimos|construímos
+plantamos|plantamos
+saludar|cumprimentar
+saludá|cumprimenta (vos)
+aplaudan|aplaudam
+empecemos|vamos começar
+olé|olé
+respondé|responde (vos)
+grites|grites (no grites = não grite)
+festejemos|vamos comemorar
+acostate|deita (vos)
+oscuridad|escuridão
+llores|chores (no llores = não chore)
+pulsera|pulseira
+almorzamos|almoçamos
+pascua|Páscoa
+remonto|empino (pipa)
+brillando|brilhando
+derritiendo|derretendo
+tulipanes|tulipas
+reciclemos|vamos reciclar
+revista|revista / inspeção
+comanda|comanda
+silva|Silva
+ascendida|promovida
+instrucción|instrução
+conoce|conhece
+sistemas|sistemas
+dirige|dirige
+revisó|conferiu, revisou
+aprende|aprende
+pídale|peça a ele
+aprobó|aprovou
+recorre|percorre
+reúnen|reúnem
+estanco|estanque
+selle|vede, isole
+llévelo|leve-o
+responde|responde
+aproxima|aproxima
+escoltó|escoltou
+convoy|comboio
+sumaron|juntaram-se
+lanzó|lançou
+aviones|aviões
+sumergió|submergiu
+detuvo|deteve, parou
+reabastecernos|nos reabastecer
+ayudaron|ajudaram
+avistó|avistou
+cruza|cruza
+cubrir|cobrir / guarnecer
+cubran|guarneçam
+presentarse|apresentar-se
+inmediato|imediato
+despejar|liberar
+despejen|liberem
+continúe|continue
+mantendré|manterei
+contenedor|contêiner
+deriva|deriva
+llámelos|chame-os
+deletree|soletre
+f|efe
+j|jota
+l|ele
+n|ene
+q|cu
+s|esse
+t|tê
+v|vê
+w|dáblio
+gobierne|governe
+navegamos|navegamos
+oeste|oeste
+levar|levantar (levar anclas)
+levamos|suspendemos (levamos anclas)
+máxima|máxima
+aproximación|aproximação
+sitúe|plote, situe
+doblen|dobrem
+tire|jogue, puxe
+encapille|passe (a alça)
+gaza|alça
+pongan|ponham
+grilletes|quartéis (de amarra)
+arranque|ligue, acione
+cobren|alem
+lasque|folgue
+larguen|larguem
+ambas|ambas
+aro|aro
+tiren|joguem
+arríe|arrie
+cualquier|qualquer
+informen|informem
+agarre|pegue
+tiendan|estendam
+póngase|coloque, ponha
+establecer|estabelecer
+establezcan|estabeleçam
+estanca|estanque
+cierren|fechem
+estancas|estanques
+apuntalen|escorem
+arranquen|liguem
+soliciten|solicitem
+formen|formem
+división|divisão
+unitas|UNITAS
+multinacional|multinacional
+previa|prévia
+lecciones|lições
+aprendidas|aprendidas
+inspección|inspeção
+sar|SAR (busca e salvamento)
+inicien|iniciem
+clasificado|classificado
+cumplan|cumpram
+proteger|proteger
+marítimo|marítimo
+amenaza|ameaça
+golfo|golfo
+guinea|Guiné
+trabajamos|trabalhamos
+aporta|contribui
+onu|ONU
+relevar|render
+relevo|rendo
+informó|informou
+servido|servido
+gala|gala
+usen|usem
+maree|enjoei (me maree)
+iza|iça
+flamea|tremula
+tope|tope
+recibieron|receberam
+hará|fará
+intendente|intendente
+intercambiamos|trocamos
+anfitriones|anfitriões
+acepte|aceite
+moderado|moderado
+sudeste|sudeste
+aviso|aviso
+densa|densa
+toquen|toquem
+menor|menor
+pleamar|preamar
+revise|confira
+meteorológico|meteorológico
+rolando|balançando (jogando)
+aumentando|aumentando
+infantería|infantaria
+fuzileiros|fuzileiros (pt)
+fundó|fundou
+anfibia|anfíbia
+anfibias|anfíbias
+vehículo|veículo
+anfibio|anfíbio
+vehículos|veículos
+anfibios|anfíbios
+salieron|saíram
+avanzó|avançou
+limpie|limpe
+aseguren|garantam
+responden|respondem
+fuzileros|fuzileiros
+lynch|Lynch (nome do navio)
+je|he (risada)
+quiso|quis
+muestro|mostro
+marinha|Marinha (pt)
+navegante|navegador
+invitación|convite
+grávido|grávido (pt)
+identifíquese|identifique-se
+paso|passo
+okey|ok
+ocupar|ocupar
+mantengo|mantenho
+rumo|rumo (pt; espanhol: rumbo)
+ais|AIS
+aumentar|aumentar
+probó|provou
+sagrado|sagrado
+opinión|opinião
+termo|garrafa térmica
+decimos|dizemos
+chimarrão|chimarrão
+uy|ui
+escuche|escute
+uruguaya|uruguaia
+ojalá|tomara
+visiten|visitem
+roda|roda (pt)
+não|não (pt)
+quero|quero (pt)
+empezamos|começamos
+entendido|entendido
+seremos|seremos
+demás|demais (los demás = os outros)
+mantener|manter
+fase|fase
+limitación|limitação
+reprogramamos|reprogramamos
+sabemos|sabemos
+oiga|olha, ouça
+avisen|avisem
+manden|mandem
+diésel|diesel
+cree|acha, crê
+iniciando|iniciando
+acople|acoplamento
+paramos|paramos
+detenido|parado
+envío|envio
+acaso|acaso (por si acaso = por precaução)
+sigan|continuem
+bombeando|bombeando
+bombeamos|bombeamos
+controlada|controlada
+reiniciamos|reiniciamos
+faltan|faltam
+terminado|terminado
+desconecten|desconectem
+asigno|designo
+infórmeme|informe-me
+b|bê
+dato|dado (punto de dato = datum)
+espiral|espiral
+novedad|novidade
+ceviche|ceviche
+ay|ai
+peruana|peruana
+exquisito|delicioso
+causa|causa (prato peruano)
+limeña|limenha (de Lima)
+puré|purê
+atún|atum
+esperamos|esperamos
+españa|Espanha
+pues|pois
+hablaré|falarei
+duda|dúvida
+vaya|vá / que corra (bem)
+esmeralda|Esmeralda
+grandísimo|enorme
+mide|mede
+vergas|vergas
+subiría|subiria
+intentaría|tentaria
+principio|princípio, começo
+visite|visite
+interesa|interessa
+pino|recheio de carne (empanada de pino) / pinheiro
+pasará|passará
+verga|verga
+aborda|aborda
+suyo|seu
+ordene|ordene
+abordamos|abordamos
+detiene|para
+altavoz|alto-falante
+inglés|inglês
+paren|parem
+disparamos|atiramos
+detuvieron|pararam
+informa|informa
+profesionalismo|profissionalismo
+regresamos|voltamos
+acción|ação
+informo|informo
+busco|procuro
+salgo|saio
+denso|denso
+entro|entro
+controlado|controlado
+arrancar|ligar, dar partida
+secamos|secamos
+trapos|panos
+llegan|chegam
+reunimos|reunimos
+aseguramos|garantimos
+avanzamos|avançamos
+frecuencia|frequência
+presentaciones|apresentações
+direcciones|endereços / direções
+recto|reto
+menú|cardápio
+supera|ultrapassa
+embarcando|embarcando
+cancelaron|cancelaram
+conexiones|conexões
+presta|empresta
+congreso|congresso
+alojo|me hospedo
+donde|onde
+dedica|dedica
+jubilado|aposentado
+viaja|viaja
+viajo|viajo
+cosas|coisas
+abra|abra
+básico|básico
+habitaciones|quartos
+floja|fraca, frouxa
+descarga|descarrega
+prende|acende, liga
+limpiaron|limparam
+quedé|fiquei
+sirve|serve
+podrían|poderiam
+consumió|consumiu
+imprime|imprime
+factura|nota fiscal, fatura
+estadía|estadia
+salsa|molho
+aparte|à parte
+gluten|glúten
+asegúrese|certifique-se
+tipos|tipos
+combo|combo
+agrego|acrescento
+sobró|sobrou
+quisiéramos|gostaríamos
+separado|separado
+adónde|aonde
+taxímetro|taxímetro
+baúl|porta-malas
+tardamos|demoramos
+rompe|quebra
+surtidor|bomba (de gasolina)
+tarda|demora
+atajo|atalho
+doblo|viro
+repite|repete
+equivocado|errado, enganado
+anota|anota
+indicar|indicar
+jubilados|aposentados
+familiar|familiar
+adulto|adulto
+exposición|exposição
+función|sessão (cinema/teatro)
+cerramos|fechamos
+guiada|guiada
+audioguía|audioguia
+separen|separem
+apto|apto
+apretar|apertar
+flash|flash
+saque|tire
+reposeras|espreguiçadeiras
+mínima|mínima
+suspende|suspende
+m|eme
+inserte|insira
+política|política
+cobran|cobram
+cobraron|cobraram
+ayúdeme|ajude-me
+intoxiqué|me intoxiquei
+fracturé|fraturei
+vomitando|vomitando
+consulado|consulado
+comunicarme|me comunicar
+viajando|viajando
+quedás|fica (vos)
+entendí|entendi
+paciencia|paciência
+culpa|culpa
+divertirte|te divertir
+pensando|pensando
+cumple|aniversário (cumple) / cumpre
+ey|ei
+achís|atchim
+aprobaste|passaste (na prova)
+propósito|propósito
+pintada|pintada
+extracciones|saques
+deposité|depositei
+consultá|consulta (vos)
+sacamos|tiramos
+tasa|taxa
+interés|juros
+pagá|paga (vos)
+nadie|ninguém
+tipo|tipo / taxa (tipo de cambio)
+vencimiento|vencimento
+sospechás|suspeita (vos)
+bloquear|bloquear
+bloquéenla|bloqueiem-no
+joyas|joias
+mandé|mandei
+ayude|ajude
+resultaron|resultaram, ficaram
+ataque|ataque
+dando|dando
+mueva|mova
+busquen|procurem
+evacuen|evacuem
+atragantando|engasgando
+caíste|caiu (tu)
+mirate|olha para você (vos)
+calentalo|esquenta (vos)
+andando|andando
+acabó|acabou
+limpiamos|limpamos
+tocando|tocando
+funda|capa, fronha
+cambiá|troca (vos)
+fundas|capas, fronhas
+acogedora|aconchegante
+aterriza|aterrissa
+auxiliar|auxiliar / comissário de bordo
+mantengan|mantenham
+abróchense|apertem (os cintos)
+cinturones|cintos
+movido|agitado
+observen|observem
+sirven|servem
+volando|voando
+cambiate|troca de roupa (vos)
+asustó|assustou
+sorprendió|surpreendeu
+celos|ciúmes
+alegra|alegra
+hayas|tenhas (que hayas venido = que você tenha vindo)
+venido|vindo
+nostalgia|saudade
+extrañaba|sentia falta
+presentimiento|pressentimento
+chiste|piada
+guste|agrade
+odio|odeio / ódio
+amigable|amigável
+cantando|cantando
+miraron|olharam
+acuario|aquário
+puso|pôs
+duermen|dormem
+astuto|esperto
+saltó|pulou
+protegidas|protegidas
+tiburones|tubarões
+cazan|caçam
+picando|picando / beliscando
+subió|subiu
+moviendo|movendo
+ladra|late
+pague|pague
+valer|valer
+decisión|decisão
+cultiva|cultiva
+arregló|consertou
+carnicería|açougue
+diseñó|projetou
+atento|atencioso
+exitoso|bem-sucedido
+escribió|escreveu
+talentoso|talentoso
+contratamos|contratamos
+laboratorio|laboratório
+infantil|infantil
+cuida|cuida
+profesional|profissional
+você|você (pt)
+faz|faz (pt)
+profissão|profissão (pt)
+independiente|autônomo
+casó|casou
+vivió|viveu
+millones|milhões
+habitantes|habitantes
+sumá|soma (vos)
+estuve|estive
+deberías|deverias
+muela|dente molar
+agarré|peguei
+gotea|pinga, goteja
+pusieron|puseram
+cortecito|corte rápido
+polvo|pó
+arterial|arterial
+operó|operou
+recuperando|recuperando
+pidió|pediu
+hiciste|fizeste, fez
+aprobé|passei (na prova)
+desaprobás|reprova (vos)
+aprendemos|aprendemos
+abran|abram
+escribilo|escreve (vos)
+trazá|traça (vos)
+miren|olhem
+cometemos|cometemos
+resulta|resulta
+experimento|experimento
+estudiamos|estudamos
+pintamos|pintamos
+recibí|recebi
+escolares|escolares
+deletrea|soletra
+práctica|prática
+convirtió|transformou
+enterarse|ficar sabendo
+enteré|fiquei sabendo
+vencido|vencido
+rindas|desistas (no te rindas = não desista)
+devolveme|me devolve (vos)
+volvamos|voltemos
+salí|saí
+volviste|voltaste, voltou
+recuperó|recuperou
+relajate|relaxa (vos)
+levántense|levantem-se
+dejes|deixes (no dejes = não deixe)
+configurás|configura (vos)
+completá|completa (vos)
+espacios|espaços
+calmate|calma (vos)
+apurarnos|nos apressar
+apareció|apareceu
+entreno|treino
+disfrazaron|fantasiaram
+repasemos|vamos revisar
+tachá|risca (vos)
+ordenemos|vamos arrumar
+sueltes|soltes (no sueltes = não solte)
+entran|entram
+juntémonos|vamos nos juntar
+pertenecer|pertencer
+mío|meu
+dijiste|disseste, disse
+contame|me conta (vos)
+oís|ouve (vos)
+escuchame|me escuta (vos)
+acordás|lembra (vos)
+trabajan|trabalham
+levantate|levanta (vos)
+acuesto|deito
+comencemos|vamos começar
+terminaste|terminaste, terminou
+quedémonos|vamos ficar
+pierdas|percas
+jugá|brinca, joga (vos)
+mostrame|me mostra (vos)
+enseñás|ensina (vos)
+construyendo|construindo
+rompas|quebres
+limpiá|limpa (vos)
+agarrame|me segura (vos)
+empujá|empurra (vos)
+cuerda|corda
+creciendo|crescendo
+aprendí|aprendi
+dejé|deixei
+manejo|dirijo
+dormiste|dormiste, dormiu
+soñé|sonhei
+disfrutes|aproveites
+llegás|chega (vos)
+adiviná|adivinha (vos)
+invitá|convida (vos)
+planeemos|vamos planejar
+preparando|preparando
+llená|enche, preenche (vos)
+escondiendo|escondendo
+premio|prêmio
+salvar|salvar
+imaginá|imagina (vos)
+cambien|mudem
+despierten|acordem
+reservamos|reservamos
+mucamas|camareiras
+guardería|creche
+terminé|terminei
+menudo|frequente (a menudo = com frequência)
+estuviste|estiveste, esteve
+busqué|procurei
+llueva|chova
+supuesto|suposto (por supuesto = claro)
+empezó|começou
+mudé|me mudei
+sitio|site / lugar
+visitá|visita (vos)
+iniciá|inicia (vos)
+registrate|cadastre-se (vos)
+creá|cria (vos)
+seguinos|segue a gente (vos)
+instagram|Instagram
+llegues|chegues
+transmitir|transmitir
+conectate|conecta-te (vos)
+deseado|desejado
+suscribite|inscreva-se (vos)
+paulista|Paulista
+caminá|caminha (vos)
+brasilia|Brasília
+porciones|porções
+hornea|assa (no forno)
+freí|frita (vos) / fritei
+sueñes|sonhes (que sueñes con los angelitos = durma bem)
+angelitos|anjinhos
+salvador|Salvador
+saudade|saudade (pt)
+carla|Carla
+finde|fim de semana (gíria)
+comés|come (vos)
+pidamos|vamos pedir
+rodajas|fatias, rodelas
+caipiriña|caipirinha
+refrescante|refrescante
+desayuné|tomei café da manhã
+limones|limões
+pedacito|pedacinho
+tratamos|tentamos / tratamos
+gasté|gastei
+ahorrando|economizando
+prestado|emprestado
+debo|devo
+pagamos|pagamos
+alcanza|alcança, dá (no alcanza = não dá)
+eran|eram
+mensual|mensal
+tuvo|teve
+usamos|usamos
+devuelvo|devolvo
+reciben|recebem
+miran|olham
+guardalo|guarda (vos)
+inalámbrico|sem fio
+actualizá|atualiza (vos)
+borré|apaguei
+texto|texto
+pegalo|cola (vos)
+imprimís|imprime (vos)
+reuniones|reuniões
+conectá|conecta (vos)
+apaguen|desliguem
+colgó|travou / desligou
+trabó|travou
+programar|programar
+programemos|vamos programar
+empezando|começando
+mandanos|manda para nós (vos)
+contrataron|contrataram
+echaron|demitiram
+renunció|pediu demissão
+jubiló|aposentou-se
+reúno|reúno
+comunicación|comunicação
+consiguió|conseguiu
+recibo|recibo / recebo
+cobro|cobro / recebo (salário)
+postularse|candidatar-se
+postulé|me candidatei
+trabajadora|trabalhadora
+brotan|brotam
+causó|causou
+empiezo|começo
+atrasado|atrasado
+enamoraron|apaixonaram-se
+casar|casar
+casaron|casaram
+comprometimos|ficamos noivos
+cortaron|terminaram / cortaram
+discuten|discutem
+peleamos|brigamos
+perdoname|me perdoa (vos)
+confío|confio
+respetá|respeita (vos)
+conociste|conheceste, conheceu
+fueron|foram
+golpeó|bateu
+golpeé|bati
+caí|caí
+limpiate|se limpa (vos)
+torcí|torci
+órgano|órgão
+fumar|fumar
+engordando|engordando
+mayoría|maioria
+acaba|acaba
+canadá|Canadá
+visitemos|vamos visitar
+portugal|Portugal
+mellizas|gêmeas
+visitando|visitando
+criaron|criaram
+cuido|cuido
+muestre|mostre
+tablero|painel / tabuleiro
+santiago|Santiago
+volás|voa (vos)
+embarcamos|embarcamos
+shop|shop (inglês)
+shops|shops (inglês)
+deben|devem
+bloqueando|bloqueando
+saliendo|saindo
+atrapados|presos
+hacia|para, em direção a
+pinchó|furou
+alquilamos|alugamos
+caminemos|vamos caminhar
+expendedora|máquina de vendas
+tardo|demoro
+perdemos|perdemos
+evitá|evita (vos)
+peatones|pedestres
+jóvenes|jovens
+maravilla|maravilha
+roma|Roma
+sigue|segue
+diviertan|divirtam (que se diviertan = divirtam-se)
+bailemos|vamos dançar
+tocás|toca (vos)
+acampamos|acampamos
+enseñó|ensinou
+terminamos|terminamos
+show|show
+juntamos|juntamos
+invité|convidei
+casera|caseira
+servís|serve (vos)
+llenás|enche (vos)
+energizante|energético
+energizantes|energéticos
+cafeína|cafeína
+florianópolis|Florianópolis
+practica|pratica
+golazo|golaço
+empatado|empatado
+mostró|mostrou
+agarrala|pega ela (vos)
+alentamos|torcemos
+planeando|planejando
+idiomas|idiomas
+paseamos|passeamos
+conociendo|conhecendo
+desarmar|desmontar
+desarmemos|vamos desmontar
+descansemos|vamos descansar
+dormimos|dormimos
+probemos|vamos provar
+delante|à frente
+acerca|sobre (acerca de)
+almorzar|almoçar
+través|través (a través de = através de)
+ángel|anjo
+pises|pises (no pises = não pise)
+amazonas|Amazonas
+atlántico|Atlântico
+bañémonos|vamos nos banhar
+despejado|aberto, sem nuvens
+corren|correm
+activo|ativo
+exploramos|exploramos
+cima|cume, topo
+reciclamos|reciclamos
+juntar|juntar
+juntaron|juntaram
+ezeiza|Ezeiza (aeroporto)
+expresé|expressei
+remís|carro com motorista (Arg.)
+habíamos|havíamos
+dicho|dito
+trucho|falso, pirata (Arg.)
+obvio|óbvio, claro
+insertá|insere (vos)
+pasen|entrem
+traés|traz (vos)
+malbec|malbec (vinho)
+elección|escolha
+contrafilé|contrafilé
+vuelvan|voltem
+quieran|quiserem
+buscabas|procurava
+perdieron|perderam
+autobús|ônibus (Espanha)
+telmo|Telmo (San Telmo)
+calabaza|abóbora, cabaça
+dejo|deixo
+envolvés|embrulha (vos)
+tanguito|tanguinho
+enseño|ensino
+nooo|nãooo
+um|um (pt)
+buquebus|Buquebus (barco)
+cédulas|carteiras de identidade
+viajan|viajam
+spouse|esposa / esposo
+bo|cara, ei (Uruguai)
+uruguayo|uruguaio
+distinguimos|distinguimos
+perdono|perdoo
+precisan|precisam (Uruguai)
+preciso|preciso
+uruguayos|uruguaios
+faro|farol
+escalones|degraus
+mineral|mineral
+refrescos|refrigerantes
+maracanazo|Maracanazo (final de 1950)
+jaja|haha
+factor|fator
+quemados|queimados
+paracetamol|paracetamol
+jarabe|xarope
+preferimos|preferimos
+pareció|pareceu
+sag|SAG (serviço agrícola do Chile)
+declaramos|declaramos
+dijo|disse
+traía|trazia
+infracción|infração
+advertencia|advertência
+multa|multa
+chilenismos|chilenismos
+bip|bip! (cartão do metrô)
+cachai|entende? (Chile)
+vai|vai (Chile: vas)
+cacho|entendo (Chile: no cacho = não entendo)
+dije|disse
+hot|hot (inglês)
+dogs|dogs (inglês)
+marraqueta|pão francês chileno
+andes|Andes
+parkas|jaquetas de neve
+calzan|calçam
+principiantes|iniciantes
+flexionadas|flexionadas
+frenen|freiem
+cuña|cunha
+logré|consegui
+pinté|pintei
+atkinson|Atkinson
+precioso|lindo
+envolver|embrulhar
+dañe|estrague
+mientras|enquanto
+prueban|provam
+toman|tomam

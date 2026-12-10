@@ -1,0 +1,50 @@
+¡Socorro!
+¡Llamen a una ambulancia!
+¡Llamen a la policía!
+Es una emergencia.
+Por favor, ayúdeme.
+¿Cuál es el número de emergencias acá?
+Hubo un accidente.
+Hay una persona lastimada.
+¿Hay algún médico acá?
+Quédese tranquilo, la ayuda ya viene.
+¿Dónde se encuentra?|Qual é a sua localização?
+¿Hay algún herido?
+Mi hijo desapareció.|Meu filho sumiu.
+No encuentro a mi hija.
+Tiene seis años y tiene puesta una remera roja.
+No me siento bien.
+Me duele la cabeza.
+Tengo fiebre.
+Me duele la panza.
+Estoy mareado.
+Soy alérgico al maní.|Sou alérgico a amendoim.
+Creo que me intoxiqué con algo que comí.
+Me duele la garganta.
+Me corté la mano.
+Creo que me fracturé el tobillo.
+Estoy vomitando desde anoche.
+¿Dónde le duele?
+¿Hace cuánto que se siente así?
+¿Dónde está el hospital más cercano?
+Necesito un médico.
+Necesito algo para el resfrío.|Preciso de algo para resfriado.
+¿Necesito receta para esto?
+¿Cuántas veces por día lo tengo que tomar?
+¿Hay alguna farmacia de turno abierta ahora?|Tem alguma farmácia de plantão aberta agora?
+Tengo seguro de viaje.
+¿Me da un informe médico para el seguro?
+¿Tiene alguna alergia?
+¿Hay algún médico que hable portugués?
+Perdí el pasaporte.
+Me robaron la billetera.
+Perdí el celular.
+Alguien me robó el bolso.
+¿Dónde está la comisaría?|Onde fica a delegacia? (no Chile: "los Carabineros")
+Tengo que hacer una denuncia.|Preciso fazer um boletim de ocorrência.
+Tengo que dar de baja mi tarjeta de crédito.|Preciso cancelar meu cartão de crédito.
+¿Hay objetos perdidos acá?
+¿Dónde está el consulado de Brasil?
+Tengo que comunicarme con la embajada de Brasil.
+Necesito un documento de viaje de emergencia.
+¿Puedo llamar a mi familia en Brasil?

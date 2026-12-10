@@ -1,0 +1,55 @@
+la ciudad|São Paulo es una ciudad enorme.
+el pueblo|Crecí en un pueblo chico.
+la aldea / el pueblito|Mis abuelos viven en un pueblito.
+el centro|Vamos al centro.
+el barrio|Este es un barrio tranquilo.
+la calle|Vivo en esta calle.
+la avenida|El banco está en la Avenida Paulista.
+la esquina|El café está en la esquina.
+la cuadra|Queda a dos cuadras de acá.|"Cuadra" = quarteirão. Muito usado para dar direções.
+la vereda|Caminá por la vereda.|Calçada: "vereda" (Arg/Uru), "vereda" ou "acera" (Chile).
+la senda peatonal|Cruzá por la senda peatonal.|Chile: "paso de cebra".
+la plaza|Hay una feria en la plaza.
+el parque|Los chicos están jugando en el parque.
+el edificio|Trabajo en ese edificio alto.
+el puente|Cruzamos el puente.
+la iglesia|La iglesia vieja es hermosa.
+el museo|El museo cierra los lunes.
+la biblioteca|Estudio en la biblioteca.
+el correo|¿Dónde está el correo?
+la comisaría|La comisaría está cerca de la plaza.
+el hospital|El hospital está en esta avenida.
+la municipalidad / la intendencia|La municipalidad está en el centro.|Prefeitura: "municipalidad" (Arg/Chile), "intendencia" (Uru).
+el cine|Nos encontramos en el cine.
+el estadio|El estadio estaba lleno.
+el zoológico|Llevamos a los chicos al zoológico.
+la plaza de juegos|Al bebé le encanta la plaza de juegos.
+la fuente|Hay una fuente en el parque.
+la estatua|Sacate una foto con la estatua.
+el monumento|Este monumento es muy antiguo.
+la torre|Desde acá se ve la torre.
+la catedral|La catedral está en la plaza principal.
+las afueras|Ellos viven en las afueras.
+la dirección|¿Cuál es tu dirección?
+la dirección / el sentido|¿Para qué lado está la playa?
+doblar a la izquierda|Doblá a la izquierda en el banco.|Virar = "doblar".
+doblar a la derecha|Doblá a la derecha en la próxima calle.
+seguir derecho|Seguí derecho dos cuadras.
+cruzar|Tené cuidado al cruzar la calle.
+cerca|¿Queda cerca de acá?
+lejos|El aeropuerto queda lejos de la ciudad.
+perdido|Disculpe, estoy perdido.
+el cartel|Seguí los carteles al centro.
+la multitud / la gente|Hay mucha gente en la plaza.
+el ruido|La ciudad está llena de ruido.
+la contaminación|La contaminación es un gran problema acá.
+seguro|¿Esta zona es segura de noche?
+peligroso|Esta calle es peligrosa de noche.
+el túnel|El colectivo pasa por un túnel largo.
+la calle comercial / la peatonal|Esta es la peatonal principal.|"Peatonal" = calçadão (ex.: Florida, em Buenos Aires).
+la vida nocturna|La vida nocturna acá es buenísima.|Em Buenos Aires se janta às 22h e a balada começa depois da 1h!
+el vecino / el residente|Solo los vecinos pueden estacionar acá.
+la población|La ciudad tiene mucha población.
+la capital|Brasilia es la capital de Brasil.
+el punto de referencia|La torre es un punto de referencia famoso.
+a la vuelta|La farmacia está acá a la vuelta.|"A la vuelta" = virando a esquina.

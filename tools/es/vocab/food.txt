@@ -1,0 +1,79 @@
+la comida|La comida está lista.
+el pan|Como pan todas las mañanas.
+la manteca|Pan con manteca, por favor.|Arg/Uru: "manteca". Chile: "mantequilla".
+el queso|Me encanta el queso.
+el jamón|Un sándwich de jamón y queso.|Na Argentina, o famoso "tostado" de jamón y queso.
+el huevo|Quiero dos huevos.
+el arroz|El arroz con porotos es mi favorito.
+los porotos|Los brasileños comen muchos porotos.|Cone Sul: "porotos". México: "frijoles".
+la carne|No como carne.
+la carne de vaca|Esta carne de vaca está muy tierna.
+la carne de cerdo|¿Comés carne de cerdo?|Chile também diz "chancho".
+el pollo|Comemos pollo en el almuerzo.
+el pescado|El pescado es bueno para la salud.|"Pez" é o peixe vivo; "pescado" é o peixe como comida.
+los camarones / los langostinos|Soy alérgico a los camarones.
+el bife|Quisiera un bife con papas fritas.|"Bife de chorizo" é um corte famoso, não linguiça!
+el chorizo / la salchicha|El chorizo a la parrilla es buenísimo.|"Choripán" = pão com linguiça, clássico da Argentina.
+la sopa|Esta sopa está caliente.
+la ensalada|Voy a pedir una ensalada verde.
+el sándwich|Te hice un sándwich.
+los fideos / la pasta|A los chicos les encantan los fideos.
+la pizza|Pidamos una pizza.
+la hamburguesa|Una hamburguesa con queso, por favor.
+las papas fritas|¿Querés papas fritas?|Batata = "papa" na América do Sul.
+la papa|Herví las papas veinte minutos.
+el tomate|Cortá el tomate en rodajas.
+la cebolla|La cebolla me hace llorar.
+el ajo|Agregá un poco de ajo.
+la zanahoria|A los conejos les gustan las zanahorias.
+la lechuga|Lavá la lechuga.
+el pepino|Le pongo pepino a la ensalada.
+el choclo|El choclo es muy popular en el verano.|Milho = "choclo" no Cone Sul. "Humitas" e "pastel de choclo" (Chile)!
+las verduras|¡Comé las verduras!
+la fruta|Como fruta todos los días.
+la manzana|Una manzana por día.
+la banana|Al bebé le encantan las bananas.|Chile: "plátano".
+la naranja|Esta naranja es muy dulce.
+el limón|Agregá un poco de jugo de limón.
+la lima|La caipiriña se hace con lima.
+la frutilla|Me encanta el helado de frutilla.|Morango = "frutilla" no Cone Sul. Na Espanha: "fresa".
+la uva|Estas uvas son dulces.
+el ananá|El ananá es mi fruta favorita.|Arg/Uru: "ananá". Chile: "piña".
+la sandía|La sandía es perfecta en verano.
+el mango|Tenemos un árbol de mango.
+la papaya|Como papaya en el desayuno.
+la palta|La palta es buena en las ensaladas.|Abacate = "palta" no Cone Sul. México: "aguacate".
+el coco|El agua de coco es refrescante.
+el azúcar|Sin azúcar, por favor.
+la harina|Necesitamos harina para hacer una torta.
+el aceite|Calentá el aceite en una sartén.
+el aceite de oliva|Ponele aceite de oliva a la ensalada.
+la torta|Mamá hizo una torta de chocolate.|Bolo = "torta" (Arg/Uru/Chile). Chile também diz "queque".
+la galletita|¿Me das una galletita?|Arg/Uru: "galletitas". Chile: "galletas".
+el chocolate|A los chicos les encanta el chocolate.
+el helado|¡Vamos a tomar un helado!
+los caramelos / las golosinas|Demasiadas golosinas hacen mal a los dientes.
+la miel|Le pongo miel al té.
+la mermelada|Tostadas con mermelada de frutilla.|Experimente o "dulce de leche"!
+los cereales|Los chicos comen cereales con leche.
+el yogur|Desayuno yogur.
+el pochoclo|Hagamos pochoclo para la película.|Pipoca: "pochoclo" (Arg), "pororó" (Uru), "cabritas" (Chile).
+el maní|La manteca de maní es deliciosa.
+los frutos secos|Como frutos secos de merienda.
+la tostada|Desayuné tostadas.
+el panqueque|La abuela hace los mejores panqueques.|Panqueque com doce de leite é clássico no Uruguai e na Argentina.
+el almuerzo|¿Qué hay de almuerzo?
+la cena|¡La cena está lista!
+con hambre|Tengo mucha hambre.
+dulce|Esta torta es demasiado dulce.
+salado|La sopa está demasiado salada.
+ácido|Los limones son ácidos.
+amargo|Este café es amargo.|O mate também é "amargo" quando sem açúcar.
+fresco|El pescado está muy fresco.
+la receta|¿Me pasás la receta?
+el ingrediente|Tenemos todos los ingredientes.
+la porción / la rebanada|¿Me das una porción de torta?
+el pedazo|Solo un pedacito, por favor.
+hervir|Primero herví el agua.
+la comida sana|Tratamos de comer comida sana.
+la comida chatarra|Demasiada comida chatarra hace mal.

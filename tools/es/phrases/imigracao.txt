@@ -1,0 +1,50 @@
+Acá están mis documentos.
+Pasaporte, por favor.
+¿Necesito visa?
+Acá está mi visa.
+¿Cuál es la fila para extranjeros?
+¿Tengo que llenar este formulario?
+¿Me presta una birome, por favor?
+¿Dónde pongo mi dirección acá?
+¿Me ayuda a completar este formulario?
+¿Cuál es el motivo de su viaje?
+Estoy de vacaciones con mi familia.
+Vengo de turismo.
+Vengo por una reunión de trabajo y para pasear un poco.
+Vengo a visitar a unos amigos.
+Vengo a visitar a mi familia.
+Vengo por un congreso.
+Es mi primera vez en este país.
+¿Cuánto tiempo se va a quedar?
+Me quedo diez días.
+Solo una semana.
+¿Dónde se va a alojar?
+Me alojo en un hotel cerca del centro.
+Me quedo en la casa de un amigo.
+Acá está la reserva del hotel.
+Acá está la dirección del lugar donde me voy a quedar.
+¿Tiene pasaje de vuelta?
+Sí, acá está mi pasaje de vuelta.
+Mi vuelo de vuelta es el quince de este mes.
+Voy a visitar tres ciudades durante el viaje.
+Después de acá, me voy a otra ciudad en micro.|Depois daqui, vou para outra cidade de ônibus.
+¿A qué se dedica?
+Soy profesor en Brasil.|Sou professor no Brasil.
+Trabajo en una oficina.
+Soy jubilado.|Sou aposentado.
+Soy estudiante.
+Mi familia viaja conmigo.
+Estos son mis hijos.
+Viajamos juntos.
+Viajo solo.|Estou viajando sozinho.
+Tengo suficiente dinero y una tarjeta de crédito para el viaje.
+¿Tiene algo para declarar?
+No, no tengo nada para declarar.
+Traigo unos regalos para mi familia, nada caro.
+¿Tengo que declarar esto?
+Son mis cosas personales.
+Traigo chocolate y galletitas de Brasil.
+No traigo frutas ni carne.|Não estou trazendo nenhuma fruta nem carne.
+Abra la valija, por favor.
+Perdón, ¿me lo puede repetir, por favor?
+Perdón, no entiendo. Mi español es básico.|Desculpe, não entendi. Meu espanhol é básico.
