@@ -1,0 +1,1133 @@
+{
+ "id": "es-chile",
+ "title": "Aventura no Chile",
+ "titleEn": "Aventura en Chile",
+ "emoji": "🇨🇱",
+ "intro": "SAG na chegada, metrô e chilenismos, completo e once, neve nos Andes, Valparaíso e vinícola. Com \"¿cachai?\", \"po\", \"bacán\" e \"al tiro\".",
+ "chapters": [
+  {
+   "id": "c1",
+   "emoji": "🛂",
+   "title": "Aduana do SAG",
+   "titleEn": "Aduana y SAG",
+   "scene": {
+    "sky": "day",
+    "items": [
+     [
+      "✈️",
+      "fly"
+     ],
+     [
+      "🏔️",
+      "bob"
+     ],
+     [
+      "🐶",
+      "walk"
+     ]
+    ]
+   },
+   "summary": "SAG, declarar comida e o cachorro farejador.",
+   "start": "start.0",
+   "endings": [
+    "chegada"
+   ],
+   "nodes": {
+    "start.0": {
+     "type": "narration",
+     "pt": "¡Hola, {name}! O Kiko 🎓🦜 chegou a Santiago do Chile, com a Cordilheira dos Andes logo ali! O chileno fala rápido, \"come\" o s final e usa muitas gírias. Mas calma, a gente aprende!",
+     "mood": "talk",
+     "next": "start.1"
+    },
+    "start.1": {
+     "type": "tip",
+     "icon": "🍎",
+     "title": "O SAG é rigoroso!",
+     "pt": "No Chile, o SAG (Serviço Agrícola) controla a entrada de alimentos. É obrigatório declarar frutas, carnes, queijos, mel e sementes no formulário. Não declarar dá multa alta!",
+     "dos": [
+      "Marcar \"sí\" no formulário se tiver qualquer comida",
+      "Jogar frutas no lixo antes da fila"
+     ],
+     "donts": [
+      "Esconder comida na mala",
+      "Achar que um sanduíche \"não conta\""
+     ],
+     "next": "start.2"
+    },
+    "start.2": {
+     "type": "line",
+     "who": "them",
+     "speaker": "Inspector SAG",
+     "en": "Buenas tardes. ¿Trae frutas, carnes, quesos o semillas?",
+     "pt": "Boa tarde. Traz frutas, carnes, queijos ou sementes?",
+     "next": "start.3"
+    },
+    "start.3": {
+     "type": "narration",
+     "pt": "Na bolsa da criança tem uma maçã do avião… 🍎",
+     "mood": "talk",
+     "next": "start.4"
+    },
+    "start.4": {
+     "type": "choice",
+     "prompt": "O que você responde?",
+     "options": [
+      {
+       "text": "Sí, tenemos una manzana. La declaramos.",
+       "tone": "good",
+       "fb": "Perfeito! Declarar nunca dá problema.",
+       "pt": "Sim, temos uma maçã. Estamos declarando.",
+       "lang": "en",
+       "next": "declara.0"
+      },
+      {
+       "text": "No, nada.",
+       "tone": "bad",
+       "fb": "Hmm… o cachorro do SAG tem outra opinião. 🐶",
+       "pt": "Não, nada.",
+       "lang": "en",
+       "next": "perro.0"
+      }
+     ]
+    },
+    "declara.0": {
+     "type": "line",
+     "who": "them",
+     "speaker": "Inspector SAG",
+     "en": "Gracias por declarar. La manzana se queda acá. Pueden pasar.",
+     "pt": "Obrigado por declarar. A maçã fica aqui. Podem passar.",
+     "next": "declara.1"
+    },
+    "declara.1": {
+     "type": "build",
+     "pt": "Obrigado. Tenha um bom dia.",
+     "en": "Gracias. Que tenga un buen día.",
+     "extra": [
+      "tengo",
+      "noche"
+     ],
+     "next": "taxi.0"
+    },
+    "perro.0": {
+     "type": "narration",
+     "pt": "Um labrador do SAG senta ao lado da mochila. A maçã foi encontrada! 😬",
+     "mood": "oops",
+     "next": "perro.1"
+    },
+    "perro.1": {
+     "type": "line",
+     "who": "them",
+     "speaker": "Inspector SAG",
+     "en": "Usted dijo que no traía frutas. Esto es una infracción.",
+     "pt": "O senhor disse que não trazia frutas. Isto é uma infração.",
+     "next": "perro.2"
+    },
+    "perro.2": {
+     "type": "line",
+     "who": "you",
+     "speaker": "Você",
+     "en": "Perdón, me olvidé. Fue sin querer.",
+     "pt": "Desculpe, eu esqueci. Foi sem querer.",
+     "next": "perro.3"
+    },
+    "perro.3": {
+     "type": "line",
+     "who": "them",
+     "speaker": "Inspector SAG",
+     "en": "Esta vez es una advertencia. La próxima, multa.",
+     "pt": "Desta vez é uma advertência. Na próxima, multa.",
+     "next": "taxi.0"
+    },
+    "taxi.0": {
+     "type": "narration",
+     "pt": "Na saída, vocês procuram transporte até o hotel em Providencia.",
+     "mood": "talk",
+     "next": "taxi.1"
+    },
+    "taxi.1": {
+     "type": "gap",
+     "who": "you",
+     "speaker": "Você",
+     "en": "¿Dónde ___ los taxis oficiales?",
+     "answer": "están",
+     "options": [
+      "están",
+      "son",
+      "hay",
+      "tienen"
+     ],
+     "pt": "Onde ficam os táxis oficiais?",
+     "next": "taxi.2"
+    },
+    "taxi.2": {
+     "type": "line",
+     "who": "them",
+     "speaker": "Funcionario",
+     "en": "Allá, al fondo a la derecha. ¡Bienvenidos a Chile!",
+     "pt": "Ali, no fundo à direita. Bem-vindos ao Chile!",
+     "next": "taxi.3"
+    },
+    "taxi.3": {
+     "type": "end",
+     "ending": "chegada",
+     "title": "Final: bem-vindos ao Chile",
+     "pt": "Os Andes nevados aparecem pela janela do táxi. 🏔️🇨🇱"
+    }
+   },
+   "island": [
+    "🛂",
+    "🍎"
+   ]
+  },
+  {
+   "id": "c2",
+   "emoji": "🚇",
+   "title": "Metrô e chilenismos",
+   "titleEn": "Metro y chilenismos",
+   "scene": {
+    "sky": "day",
+    "items": [
+     [
+      "🚇",
+      "drive"
+     ],
+     [
+      "💬",
+      "pulse"
+     ],
+     [
+      "🏙️",
+      "sway"
+     ]
+    ]
+   },
+   "summary": "Cartão bip!, \"ya\", \"¿cachai?\", \"po\" e \"bacán\".",
+   "start": "start.0",
+   "endings": [
+    "bellavista",
+    "perdido"
+   ],
+   "nodes": {
+    "start.0": {
+     "type": "narration",
+     "pt": "O metrô de Santiago é moderno e rápido. Para andar, precisa do cartão \"bip!\".",
+     "mood": "talk",
+     "next": "start.1"
+    },
+    "start.1": {
+     "type": "line",
+     "who": "them",
+     "speaker": "Cajera",
+     "en": "Hola, ¿qué necesita?",
+     "pt": "Olá, do que precisa?",
+     "next": "start.2"
+    },
+    "start.2": {
+     "type": "choice",
+     "prompt": "Peça o cartão:",
+     "options": [
+      {
+       "text": "Hola, quiero comprar dos tarjetas bip y cargarlas, por favor.",
+       "tone": "good",
+       "fb": "Perfeito!",
+       "pt": "Olá, quero comprar dois cartões bip e carregá-los, por favor.",
+       "lang": "en",
+       "next": "start.3"
+      },
+      {
+       "text": "Un ticket.",
+       "tone": "ok",
+       "fb": "Ela entende, mas o cartão bip! é o que você precisa.",
+       "pt": "Um bilhete.",
+       "lang": "en",
+       "next": "start.3"
+      }
+     ]
+    },
+    "start.3": {
+     "type": "line",
+     "who": "them",
+     "speaker": "Cajera",
+     "en": "Ya, ¿cuánto le cargo?",
+     "pt": "Tá, quanto eu carrego?",
+     "next": "start.4"
+    },
+    "start.4": {
+     "type": "explain",
+     "title": "Ya",
+     "pt": "No Chile, \"ya\" serve para quase tudo: \"tá bom\", \"ok\", \"pronto\". \"¡Ya po!\" = \"tá bom, ué!\".",
+     "examples": [
+      {
+       "en": "Ya, gracias.",
+       "pt": "Tá, obrigado."
+      },
+      {
+       "en": "¡Ya po!",
+       "pt": "Tá bom, ué!"
+      }
+     ],
+     "next": "start.5"
+    },
+    "start.5": {
+     "type": "gap",
+     "who": "you",
+     "speaker": "Você",
+     "en": "___ mil pesos en cada una.",
+     "answer": "Cinco",
+     "options": [
+      "Cinco",
+      "Cien",
+      "Quince",
+      "Cero"
+     ],
+     "pt": "Cinco mil pesos em cada um.",
+     "next": "start.6"
+    },
+    "start.6": {
+     "type": "narration",
+     "pt": "No vagão, um jovem chileno puxa conversa.",
+     "mood": "talk",
+     "next": "start.7"
+    },
+    "start.7": {
+     "type": "line",
+     "who": "them",
+     "speaker": "Matías",
+     "en": "¿Cachai el metro? Si vai a Bellavista, bájate en Baquedano, po.",
+     "pt": "Entende o metrô? Se você vai para Bellavista, desce em Baquedano, ué.",
+     "next": "start.8"
+    },
+    "start.8": {
+     "type": "tip",
+     "icon": "🇨🇱",
+     "title": "Chilenismos",
+     "pt": "\"¿Cachai?\" = entendeu?; \"po\" = reforço no fim da frase (de \"pues\"); \"bacán\" = legal; \"al tiro\" = já, na hora; \"luca\" = mil pesos (como na Argentina).",
+     "dos": [
+      "Pedir \"¿Puede hablar más lento?\" se não entender"
+     ],
+     "donts": [
+      "Fingir que entendeu"
+     ],
+     "next": "start.9"
+    },
+    "start.9": {
+     "type": "choice",
+     "prompt": "Você não entendeu nada:",
+     "options": [
+      {
+       "text": "Perdón, no cacho. ¿Puedes hablar más lento?",
+       "tone": "good",
+       "fb": "Genial! Usou o \"cachar\" chileno e pediu calma.",
+       "pt": "Desculpe, não entendi. Pode falar mais devagar?",
+       "lang": "en",
+       "next": "lento.0"
+      },
+      {
+       "text": "Sim com a cabeça e sorrir",
+       "tone": "bad",
+       "fb": "Ih… e agora, onde desce?",
+       "pt": null,
+       "lang": "pt",
+       "next": "perdido.0"
+      }
+     ]
+    },
+    "lento.0": {
+     "type": "line",
+     "who": "them",
+     "speaker": "Matías",
+     "en": "(risas) ¡Bacán! Dije: para ir a Bellavista, bájate en la estación Baquedano.",
+     "pt": "(risos) Legal! Eu disse: para ir a Bellavista, desce na estação Baquedano.",
+     "next": "lento.1"
+    },
+    "lento.1": {
+     "type": "line",
+     "who": "you",
+     "speaker": "Você",
+     "en": "¡Ah, ya! Gracias, muy amable.",
+     "pt": "Ah, tá! Obrigado, muito gentil.",
+     "next": "lento.2"
+    },
+    "lento.2": {
+     "type": "end",
+     "ending": "bellavista",
+     "title": "Final: chegou a Bellavista",
+     "pt": "Bairro boêmio com casas coloridas e a casa do Neruda! 🎨"
+    },
+    "perdido.0": {
+     "type": "narration",
+     "pt": "Vocês passaram de Baquedano e foram parar no fim da linha! 😅",
+     "mood": "oops",
+     "next": "perdido.1"
+    },
+    "perdido.1": {
+     "type": "build",
+     "pt": "Com licença, como volto para Baquedano?",
+     "en": "Disculpe, ¿cómo vuelvo a Baquedano?",
+     "extra": [
+      "voy",
+      "donde"
+     ],
+     "next": "perdido.2"
+    },
+    "perdido.2": {
+     "type": "end",
+     "ending": "perdido",
+     "title": "Final: fim da linha",
+     "pt": "Volta mais longa, mas aprenderam: \"no cacho\" = não entendi!"
+    }
+   },
+   "island": [
+    "🚇",
+    "💬"
+   ]
+  },
+  {
+   "id": "c3",
+   "emoji": "🌭",
+   "title": "Completo e once",
+   "titleEn": "Completo y once",
+   "scene": {
+    "sky": "dusk",
+    "items": [
+     [
+      "🌭",
+      "bob"
+     ],
+     [
+      "🥑",
+      "float"
+     ],
+     [
+      "☕",
+      "pulse"
+     ]
+    ]
+   },
+   "summary": "Completo italiano, palta e a once chilena.",
+   "start": "start.0",
+   "endings": [
+    "once"
+   ],
+   "nodes": {
+    "start.0": {
+     "type": "narration",
+     "pt": "Fome! No Chile, o lanche mais popular é o \"completo\": um cachorro-quente gigante com abacate, tomate e maionese. O \"completo italiano\" tem as cores da bandeira da Itália!",
+     "mood": "talk",
+     "next": "start.1"
+    },
+    "start.1": {
+     "type": "line",
+     "who": "them",
+     "speaker": "Cajero",
+     "en": "¿Qué se va a servir?",
+     "pt": "O que vai querer?",
+     "next": "start.2"
+    },
+    "start.2": {
+     "type": "explain",
+     "title": "Palta",
+     "pt": "Abacate no Chile, Argentina e Uruguai é \"palta\". No México e na Espanha é \"aguacate\". E o chileno coloca palta em tudo!",
+     "examples": [
+      {
+       "en": "Con harta palta, por favor.",
+       "pt": "Com bastante abacate, por favor."
+      }
+     ],
+     "next": "start.3"
+    },
+    "start.3": {
+     "type": "choice",
+     "prompt": "Faça o pedido:",
+     "options": [
+      {
+       "text": "Dos completos italianos y dos sin palta para los niños, por favor.",
+       "tone": "good",
+       "fb": "Perfeito, até pensou nas crianças!",
+       "pt": "Dois completos italianos e dois sem abacate para as crianças, por favor.",
+       "lang": "en",
+       "next": "start.4"
+      },
+      {
+       "text": "Cuatro hot dogs.",
+       "tone": "ok",
+       "fb": "Ele entende, mas aqui é \"completo\"!",
+       "pt": "Quatro cachorros-quentes.",
+       "lang": "en",
+       "next": "start.4"
+      }
+     ]
+    },
+    "start.4": {
+     "type": "line",
+     "who": "them",
+     "speaker": "Cajero",
+     "en": "¿Para servir o para llevar?",
+     "pt": "Para comer aqui ou para viagem?",
+     "next": "start.5"
+    },
+    "start.5": {
+     "type": "gap",
+     "who": "you",
+     "speaker": "Você",
+     "en": "Para ___, gracias.",
+     "answer": "servir",
+     "options": [
+      "servir",
+      "salir",
+      "sentir",
+      "subir"
+     ],
+     "pt": "Para comer aqui, obrigado.",
+     "next": "start.6"
+    },
+    "start.6": {
+     "type": "narration",
+     "pt": "À tarde, a família chilena do apartamento ao lado convida vocês para \"tomar once\".",
+     "mood": "talk",
+     "next": "start.7"
+    },
+    "start.7": {
+     "type": "tip",
+     "icon": "☕",
+     "title": "Tomar once",
+     "pt": "\"Once\" é o lanche da tarde/noite chileno, entre 18h e 20h: pão marraqueta, palta, queijo, presunto, chá ou café. Muitas famílias fazem once em vez de jantar.",
+     "dos": [
+      "Aceitar o convite",
+      "Elogiar o pão marraqueta"
+     ],
+     "donts": [
+      "Chegar com fome de jantar completo"
+     ],
+     "next": "start.8"
+    },
+    "start.8": {
+     "type": "line",
+     "who": "them",
+     "speaker": "Señora Carmen",
+     "en": "¿Van a tomar once con nosotros? Hay marraqueta recién hecha.",
+     "pt": "Vão tomar once com a gente? Tem marraqueta fresquinha.",
+     "next": "start.9"
+    },
+    "start.9": {
+     "type": "choice",
+     "prompt": "Responda:",
+     "options": [
+      {
+       "text": "¡Con mucho gusto! ¿Llevamos algo?",
+       "tone": "good",
+       "fb": "Educadíssimo! Oferecer levar algo é sempre bem-visto.",
+       "pt": "Com muito prazer! Levamos alguma coisa?",
+       "lang": "en",
+       "next": "once.0"
+      },
+      {
+       "text": "¿Once? Pero son las siete…",
+       "tone": "ok",
+       "fb": "Hehe, não é a hora! \"Once\" é o nome do lanche.",
+       "pt": "Once? Mas são sete horas…",
+       "lang": "en",
+       "next": "hora.0"
+      }
+     ]
+    },
+    "hora.0": {
+     "type": "line",
+     "who": "them",
+     "speaker": "Señora Carmen",
+     "en": "(risas) No, \"once\" es la merienda, no la hora. ¡Vengan!",
+     "pt": "(risos) Não, \"once\" é o lanche, não a hora. Venham!",
+     "next": "once.0"
+    },
+    "once.0": {
+     "type": "line",
+     "who": "them",
+     "speaker": "Señora Carmen",
+     "en": "¿Té o café? ¿Le pongo palta al pan?",
+     "pt": "Chá ou café? Coloco abacate no pão?",
+     "next": "once.1"
+    },
+    "once.1": {
+     "type": "build",
+     "pt": "Um chá, por favor. E sim, com abacate!",
+     "en": "Un té, por favor. ¡Y sí, con palta!",
+     "extra": [
+      "café",
+      "aguacate"
+     ],
+     "next": "once.2"
+    },
+    "once.2": {
+     "type": "end",
+     "ending": "once",
+     "title": "Final: once em família",
+     "pt": "Marraqueta, palta e conversa boa. ¡Qué rico! ☕🥑"
+    }
+   },
+   "island": [
+    "🌭",
+    "☕"
+   ]
+  },
+  {
+   "id": "c4",
+   "emoji": "🏔️",
+   "title": "Neve nos Andes",
+   "titleEn": "Nieve en los Andes",
+   "scene": {
+    "sky": "day",
+    "items": [
+     [
+      "🏔️",
+      "bob"
+     ],
+     [
+      "⛷️",
+      "drive"
+     ],
+     [
+      "❄️",
+      "spin"
+     ]
+    ]
+   },
+   "summary": "Arrendar, parka, calçar e neve nos Andes.",
+   "start": "start.0",
+   "endings": [
+    "boneco",
+    "esqui"
+   ],
+   "nodes": {
+    "start.0": {
+     "type": "narration",
+     "pt": "Passeio para a neve! A estrada até Farellones tem 40 curvas. Lá em cima, vocês precisam alugar roupa.",
+     "mood": "talk",
+     "next": "start.1"
+    },
+    "start.1": {
+     "type": "line",
+     "who": "them",
+     "speaker": "Encargado",
+     "en": "Hola, ¿qué necesitan arrendar?",
+     "pt": "Olá, o que precisam alugar?",
+     "next": "start.2"
+    },
+    "start.2": {
+     "type": "explain",
+     "title": "Arrendar",
+     "pt": "No Chile, alugar é \"arrendar\". Na Argentina e no Uruguai, \"alquilar\". Os dois são entendidos em todo lugar.",
+     "examples": [
+      {
+       "en": "Quiero arrendar un auto.",
+       "pt": "Quero alugar um carro."
+      }
+     ],
+     "next": "start.3"
+    },
+    "start.3": {
+     "type": "choice",
+     "prompt": "Peça a roupa:",
+     "options": [
+      {
+       "text": "Necesitamos parkas, pantalones de nieve y botas para cuatro.",
+       "tone": "good",
+       "fb": "Perfeito! \"Parka\" é o casaco de neve.",
+       "pt": "Precisamos de jaquetas, calças de neve e botas para quatro.",
+       "lang": "en",
+       "next": "start.4"
+      },
+      {
+       "text": "Ropa de frío, mucha.",
+       "tone": "ok",
+       "fb": "Ele entende, mas vai perguntar tudo de novo.",
+       "pt": "Roupa de frio, muita.",
+       "lang": "en",
+       "next": "start.4"
+      }
+     ]
+    },
+    "start.4": {
+     "type": "line",
+     "who": "them",
+     "speaker": "Encargado",
+     "en": "¿Qué número calzan?",
+     "pt": "Que número vocês calçam?",
+     "next": "start.5"
+    },
+    "start.5": {
+     "type": "gap",
+     "who": "you",
+     "speaker": "Você",
+     "en": "Yo ___ cuarenta y dos.",
+     "answer": "calzo",
+     "options": [
+      "calzo",
+      "como",
+      "cuesta",
+      "cargo"
+     ],
+     "pt": "Eu calço quarenta e dois.",
+     "next": "start.6"
+    },
+    "start.6": {
+     "type": "line",
+     "who": "them",
+     "speaker": "Encargado",
+     "en": "¿Y van a tomar clases de esquí o solo a jugar en la nieve?",
+     "pt": "E vão fazer aula de esqui ou só brincar na neve?",
+     "next": "start.7"
+    },
+    "start.7": {
+     "type": "choice",
+     "prompt": "Escolha:",
+     "options": [
+      {
+       "text": "Queremos una clase de esquí para principiantes.",
+       "tone": "good",
+       "fb": "Corajosos! Vamos lá.",
+       "pt": "Queremos uma aula de esqui para iniciantes.",
+       "lang": "en",
+       "next": "esqui.0"
+      },
+      {
+       "text": "Solo jugar en la nieve y hacer un mono de nieve.",
+       "tone": "good",
+       "fb": "Divertido e seguro! \"Mono de nieve\" = boneco de neve.",
+       "pt": "Só brincar na neve e fazer um boneco de neve.",
+       "lang": "en",
+       "next": "boneco.0"
+      }
+     ]
+    },
+    "esqui.0": {
+     "type": "line",
+     "who": "them",
+     "speaker": "Instructora",
+     "en": "Rodillas flexionadas… ¡y frenen haciendo cuña! ¡Eso!",
+     "pt": "Joelhos flexionados… e freiem fazendo cunha! Isso!",
+     "next": "esqui.1"
+    },
+    "esqui.1": {
+     "type": "narration",
+     "pt": "Você cai três vezes, mas na quarta desce a pista inteira! ⛷️",
+     "mood": "talk",
+     "next": "esqui.2"
+    },
+    "esqui.2": {
+     "type": "line",
+     "who": "you",
+     "speaker": "Você",
+     "en": "¡Lo logré! ¡Qué bacán!",
+     "pt": "Consegui! Que legal!",
+     "next": "esqui.3"
+    },
+    "esqui.3": {
+     "type": "end",
+     "ending": "esqui",
+     "title": "Final: esquiador iniciante",
+     "pt": "Desceu a pista dos Andes! ⛷️🏔️"
+    },
+    "boneco.0": {
+     "type": "narration",
+     "pt": "As crianças fazem um boneco de neve com um gorro chileno. ⛄",
+     "mood": "talk",
+     "next": "boneco.1"
+    },
+    "boneco.1": {
+     "type": "build",
+     "pt": "Que frio! Vamos tomar um chocolate quente.",
+     "en": "¡Qué frío! Vamos a tomar un chocolate caliente.",
+     "extra": [
+      "calor",
+      "frío"
+     ],
+     "next": "boneco.2"
+    },
+    "boneco.2": {
+     "type": "end",
+     "ending": "boneco",
+     "title": "Final: boneco de neve",
+     "pt": "Primeira neve das crianças, que lembrança! ⛄❄️"
+    }
+   },
+   "island": [
+    "🏔️",
+    "⛷️"
+   ]
+  },
+  {
+   "id": "c5",
+   "emoji": "🎨",
+   "title": "Valparaíso",
+   "titleEn": "Valparaíso",
+   "scene": {
+    "sky": "day",
+    "items": [
+     [
+      "🎨",
+      "bob"
+     ],
+     [
+      "🚡",
+      "float"
+     ],
+     [
+      "⚓",
+      "sway"
+     ]
+    ]
+   },
+   "summary": "Cerros, ascensores, \"al tiro\", \"harto\" e cuidado com o celular.",
+   "start": "start.0",
+   "endings": [
+    "valpo"
+   ],
+   "nodes": {
+    "start.0": {
+     "type": "narration",
+     "pt": "Valparaíso: um porto cheio de morros (\"cerros\"), casas coloridas e grafites. Para subir os morros há os antigos \"ascensores\" (funiculares).",
+     "mood": "talk",
+     "next": "start.1"
+    },
+    "start.1": {
+     "type": "line",
+     "who": "them",
+     "speaker": "Boletero",
+     "en": "¿Suben al Cerro Alegre? Son cien pesos por persona.",
+     "pt": "Vão subir ao Cerro Alegre? São cem pesos por pessoa.",
+     "next": "start.2"
+    },
+    "start.2": {
+     "type": "choice",
+     "prompt": "Responda:",
+     "options": [
+      {
+       "text": "Sí, cuatro boletos, por favor.",
+       "tone": "good",
+       "fb": "Perfeito!",
+       "pt": "Sim, quatro bilhetes, por favor.",
+       "lang": "en",
+       "next": "start.3"
+      },
+      {
+       "text": "¿Cuatro? ¿Es seguro? Parece muy viejo.",
+       "tone": "ok",
+       "fb": "Hehe, é antigo mas funciona há mais de cem anos!",
+       "pt": "Quatro? É seguro? Parece muito velho.",
+       "lang": "en",
+       "next": "start.3"
+      }
+     ]
+    },
+    "start.3": {
+     "type": "tip",
+     "icon": "📱",
+     "title": "Atenção com o celular",
+     "pt": "Em lugares turísticos e cheios, como o centro de Valparaíso, guarde bem o celular e a carteira. Use a mochila na frente.",
+     "dos": [
+      "Mochila na frente",
+      "Tirar foto e guardar o celular"
+     ],
+     "donts": [
+      "Deixar o celular na mesa do bar",
+      "Andar à noite em ruas vazias"
+     ],
+     "next": "start.4"
+    },
+    "start.4": {
+     "type": "narration",
+     "pt": "No Cerro Alegre, uma artista vende quadros de Valparaíso.",
+     "mood": "talk",
+     "next": "start.5"
+    },
+    "start.5": {
+     "type": "line",
+     "who": "them",
+     "speaker": "Artista",
+     "en": "¿Le gusta? Lo pinté yo. Es la vista desde el Paseo Atkinson.",
+     "pt": "Gostou? Eu que pintei. É a vista do Passeio Atkinson.",
+     "next": "start.6"
+    },
+    "start.6": {
+     "type": "gap",
+     "who": "you",
+     "speaker": "Você",
+     "en": "¡Es precioso! ¿Cuánto ___?",
+     "answer": "vale",
+     "options": [
+      "vale",
+      "pesa",
+      "mide",
+      "dura"
+     ],
+     "pt": "É lindo! Quanto custa?",
+     "next": "start.7"
+    },
+    "start.7": {
+     "type": "line",
+     "who": "them",
+     "speaker": "Artista",
+     "en": "Quince lucas.",
+     "pt": "Quinze mil.",
+     "next": "start.8"
+    },
+    "start.8": {
+     "type": "choice",
+     "prompt": "O que você faz?",
+     "options": [
+      {
+       "text": "Me lo llevo. ¿Me lo puede envolver bien para el avión?",
+       "tone": "good",
+       "fb": "Ótimo, já pensando na viagem!",
+       "pt": "Vou levar. Pode embrulhar bem para o avião?",
+       "lang": "en",
+       "next": "compra.0"
+      },
+      {
+       "text": "Está muy caro, gracias.",
+       "tone": "ok",
+       "fb": "Tudo bem recusar com educação.",
+       "pt": "Está muito caro, obrigado.",
+       "lang": "en",
+       "next": "mirador.0"
+      }
+     ]
+    },
+    "compra.0": {
+     "type": "line",
+     "who": "them",
+     "speaker": "Artista",
+     "en": "¡Al tiro! Con harto papel para que no se dañe.",
+     "pt": "Na hora! Com bastante papel para não estragar.",
+     "next": "compra.1"
+    },
+    "compra.1": {
+     "type": "explain",
+     "title": "Al tiro",
+     "pt": "\"Al tiro\" é uma expressão chilena que quer dizer \"agora mesmo, na hora\". \"Harto\" = muito, bastante.",
+     "examples": [
+      {
+       "en": "Vengo al tiro.",
+       "pt": "Já volto."
+      },
+      {
+       "en": "Hace harto frío.",
+       "pt": "Está fazendo muito frio."
+      }
+     ],
+     "next": "mirador.0"
+    },
+    "mirador.0": {
+     "type": "narration",
+     "pt": "No mirante, o pôr do sol pinta o porto de laranja. 🌅",
+     "mood": "talk",
+     "next": "mirador.1"
+    },
+    "mirador.1": {
+     "type": "build",
+     "pt": "Que vista linda! Tira uma foto nossa?",
+     "en": "¡Qué vista más linda! ¿Nos saca una foto?",
+     "extra": [
+      "toma",
+      "fea"
+     ],
+     "next": "mirador.2"
+    },
+    "mirador.2": {
+     "type": "end",
+     "ending": "valpo",
+     "title": "Final: pôr do sol em Valpo",
+     "pt": "Os chilenos chamam a cidade de \"Valpo\". Inesquecível! 🌅🎨"
+    }
+   },
+   "island": [
+    "🎨",
+    "🚡"
+   ]
+  },
+  {
+   "id": "c6",
+   "emoji": "🍷",
+   "title": "Vinícola e despedida",
+   "titleEn": "Viña y despedida",
+   "scene": {
+    "sky": "dusk",
+    "items": [
+     [
+      "🍇",
+      "bob"
+     ],
+     [
+      "🍷",
+      "sway"
+     ],
+     [
+      "🛫",
+      "fly"
+     ]
+    ]
+   },
+   "summary": "Viña, carménère, \"me gusta\" e despedida com chilenismos.",
+   "start": "start.0",
+   "endings": [
+    "volta"
+   ],
+   "nodes": {
+    "start.0": {
+     "type": "narration",
+     "pt": "Último passeio: uma vinícola (\"viña\") no Vale do Maipo, perto de Santiago. O Chile é famoso pelo vinho carménère.",
+     "mood": "talk",
+     "next": "start.1"
+    },
+    "start.1": {
+     "type": "line",
+     "who": "them",
+     "speaker": "Guía",
+     "en": "Bienvenidos a la viña. ¿Los niños quieren jugo de uva mientras los adultos prueban vino?",
+     "pt": "Bem-vindos à vinícola. As crianças querem suco de uva enquanto os adultos provam vinho?",
+     "next": "start.2"
+    },
+    "start.2": {
+     "type": "choice",
+     "prompt": "Responda:",
+     "options": [
+      {
+       "text": "¡Sí, perfecto! Gracias por pensar en los niños.",
+       "tone": "good",
+       "fb": "Simpático e educado!",
+       "pt": "Sim, perfeito! Obrigado por pensar nas crianças.",
+       "lang": "en",
+       "next": "prova.0"
+      },
+      {
+       "text": "No, ellos también toman vino.",
+       "tone": "bad",
+       "fb": "Nãooo! Crianças não bebem vinho. 😅",
+       "pt": "Não, eles também bebem vinho.",
+       "lang": "en",
+       "next": "nao.0"
+      }
+     ]
+    },
+    "nao.0": {
+     "type": "line",
+     "who": "them",
+     "speaker": "Guía",
+     "en": "(risas) ¡Imposible! Los niños, jugo de uva.",
+     "pt": "(risos) Impossível! Crianças, suco de uva.",
+     "next": "nao.1"
+    },
+    "nao.1": {
+     "type": "line",
+     "who": "you",
+     "speaker": "Você",
+     "en": "¡Era una broma! Jugo para ellos, claro.",
+     "pt": "Era brincadeira! Suco para eles, claro.",
+     "next": "prova.0"
+    },
+    "prova.0": {
+     "type": "line",
+     "who": "them",
+     "speaker": "Guía",
+     "en": "Este es un carménère. ¿Qué le parece?",
+     "pt": "Este é um carménère. O que acha?",
+     "next": "prova.1"
+    },
+    "prova.1": {
+     "type": "gap",
+     "who": "you",
+     "speaker": "Você",
+     "en": "Es muy suave. Me ___ mucho.",
+     "answer": "gusta",
+     "options": [
+      "gusta",
+      "gusto",
+      "gustan",
+      "gustas"
+     ],
+     "pt": "É muito suave. Gosto muito.",
+     "next": "prova.2"
+    },
+    "prova.2": {
+     "type": "explain",
+     "title": "Gustar",
+     "pt": "\"Me gusta\" funciona ao contrário do português: a coisa é o sujeito. \"Me gusta el vino\" (singular), \"me gustan los vinos\" (plural).",
+     "examples": [
+      {
+       "en": "Me gusta el carménère.",
+       "pt": "Gosto do carménère."
+      },
+      {
+       "en": "Me gustan las empanadas.",
+       "pt": "Gosto das empanadas."
+      }
+     ],
+     "next": "prova.3"
+    },
+    "prova.3": {
+     "type": "narration",
+     "pt": "No dia seguinte, no aeroporto, a señora Carmen e o Matías vêm se despedir com um abraço.",
+     "mood": "talk",
+     "next": "prova.4"
+    },
+    "prova.4": {
+     "type": "line",
+     "who": "them",
+     "speaker": "Matías",
+     "en": "¿Y? ¿Les gustó Chile, po?",
+     "pt": "E aí? Gostaram do Chile?",
+     "next": "prova.5"
+    },
+    "prova.5": {
+     "type": "choice",
+     "prompt": "Responda:",
+     "options": [
+      {
+       "text": "¡Nos encantó! Chile es bacán. ¡Vamos a volver al tiro!",
+       "tone": "good",
+       "fb": "Hahaha, usou dois chilenismos! Os chilenos vão adorar.",
+       "pt": "Adoramos! O Chile é demais. Vamos voltar logo!",
+       "lang": "en",
+       "next": "prova.6"
+      },
+      {
+       "text": "Sí, gracias.",
+       "tone": "ok",
+       "fb": "Correto, mas pouco caloroso para a despedida.",
+       "pt": "Sim, obrigado.",
+       "lang": "en",
+       "next": "prova.6"
+      }
+     ]
+    },
+    "prova.6": {
+     "type": "build",
+     "pt": "Muito obrigado por tudo. Até logo!",
+     "en": "Muchas gracias por todo. ¡Hasta luego!",
+     "extra": [
+      "nada",
+      "pronto"
+     ],
+     "next": "prova.7"
+    },
+    "prova.7": {
+     "type": "end",
+     "ending": "volta",
+     "title": "Final: hasta luego, Chile",
+     "pt": "Parabéns! Vocês completaram a Aventura no Chile. 🇨🇱✈️🇧🇷 Repita os capítulos para descobrir outros caminhos!"
+    }
+   },
+   "island": [
+    "🍷",
+    "🇧🇷"
+   ]
+  }
+ ],
+ "theme": "andes",
+ "route": "🛫 São Paulo → Santiago",
+ "boss": {
+  "name": "O Condor dos Andes",
+  "emoji": "🦅",
+  "intro": "O Condor dos Andes guarda a cordilheira e só deixa passar quem fala espanhol de verdade. ¿Cachai?"
+ }
+}

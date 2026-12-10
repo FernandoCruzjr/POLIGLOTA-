@@ -1,0 +1,1355 @@
+{
+ "id": "es-argentina",
+ "title": "Aventura em Buenos Aires",
+ "titleEn": "Aventura en Buenos Aires",
+ "emoji": "🇦🇷",
+ "intro": "Migração em Ezeiza, plata e lucas, parrilla, subte e colectivo, feira de San Telmo e a roda de mate. Tudo em espanhol rioplatense, com \"vos\" e \"che\".",
+ "chapters": [
+  {
+   "id": "c1",
+   "emoji": "🛂",
+   "title": "Chegada em Ezeiza",
+   "titleEn": "Llegada a Ezeiza",
+   "scene": {
+    "sky": "day",
+    "items": [
+     [
+      "✈️",
+      "fly"
+     ],
+     [
+      "🇦🇷",
+      "wave"
+     ],
+     [
+      "🛂",
+      "pulse"
+     ]
+    ]
+   },
+   "summary": "Migração, \"buen día\", remís e táxi trucho.",
+   "start": "start.0",
+   "endings": [
+    "remis",
+    "trucho"
+   ],
+   "nodes": {
+    "start.0": {
+     "type": "narration",
+     "pt": "¡Hola, {name}! Aqui é o Professor Kiko 🎓🦜, agora falando espanhol! Vocês acabaram de pousar no aeroporto de Ezeiza, em Buenos Aires. O espanhol daqui é o rioplatense: \"vos\" em vez de \"tú\", e o \"ll\" e o \"y\" soam como \"ch\" chiado. \"Calle\" vira \"cashe\"!",
+     "mood": "talk",
+     "next": "start.1"
+    },
+    "start.1": {
+     "type": "tip",
+     "icon": "🇦🇷",
+     "title": "Brasileiro na Argentina",
+     "pt": "Brasileiros entram na Argentina só com o RG (carteira de identidade) ou passaporte, sem visto. O documento precisa estar em bom estado e ter menos de 10 anos.",
+     "dos": [
+      "Levar RG em bom estado ou passaporte",
+      "Ter o endereço do hotel à mão",
+      "Cumprimentar com \"buen día\""
+     ],
+     "donts": [
+      "Levar CNH como documento de viagem",
+      "Fazer piadas na fila da migração"
+     ],
+     "next": "start.2"
+    },
+    "start.2": {
+     "type": "line",
+     "who": "them",
+     "speaker": "Oficial",
+     "en": "Buen día. Documento, por favor. ¿Motivo del viaje?",
+     "pt": "Bom dia. Documento, por favor. Motivo da viagem?",
+     "next": "start.3"
+    },
+    "start.3": {
+     "type": "choice",
+     "prompt": "Como você responde?",
+     "options": [
+      {
+       "text": "Buen día. Venimos de vacaciones, por una semana.",
+       "tone": "good",
+       "fb": "Perfeito: cumprimento, motivo e tempo. Curto e claro.",
+       "pt": "Bom dia. Viemos de férias, por uma semana.",
+       "lang": "en",
+       "next": "hotel.0"
+      },
+      {
+       "text": "Turismo.",
+       "tone": "ok",
+       "fb": "Funciona! Mas um \"buen día\" antes deixa tudo mais simpático.",
+       "pt": "Turismo.",
+       "lang": "en",
+       "next": "hotel.0"
+      },
+      {
+       "text": "Vengo a trabajar un poquito y pasear.",
+       "tone": "bad",
+       "fb": "Cuidado! \"Trabajar\" faz o oficial pensar em trabalho sem visto. Veja…",
+       "pt": "Venho trabalhar um pouquinho e passear.",
+       "lang": "en",
+       "next": "trabajo.0"
+      }
+     ]
+    },
+    "trabajo.0": {
+     "type": "line",
+     "who": "them",
+     "speaker": "Oficial",
+     "en": "¿Trabajar? ¿Tiene permiso de trabajo?",
+     "pt": "Trabalhar? Tem permissão de trabalho?",
+     "next": "trabajo.1"
+    },
+    "trabajo.1": {
+     "type": "line",
+     "who": "you",
+     "speaker": "Você",
+     "en": "No, no. Perdón, me expresé mal. Venimos solo de vacaciones.",
+     "pt": "Não, não. Desculpe, eu me expressei mal. Viemos só de férias.",
+     "next": "trabajo.2"
+    },
+    "trabajo.2": {
+     "type": "line",
+     "who": "them",
+     "speaker": "Oficial",
+     "en": "Ah, bueno. Tenga cuidado con lo que dice acá. Siga.",
+     "pt": "Ah, tá. Tenha cuidado com o que diz aqui. Pode seguir.",
+     "next": "hotel.0"
+    },
+    "hotel.0": {
+     "type": "line",
+     "who": "them",
+     "speaker": "Oficial",
+     "en": "¿Dónde se van a alojar?",
+     "pt": "Onde vão se hospedar?",
+     "next": "hotel.1"
+    },
+    "hotel.1": {
+     "type": "gap",
+     "who": "you",
+     "speaker": "Você",
+     "en": "En un ___ en Palermo.",
+     "answer": "hotel",
+     "options": [
+      "hotel",
+      "hospital",
+      "colectivo",
+      "boliche"
+     ],
+     "pt": "Num hotel em Palermo.",
+     "next": "hotel.2"
+    },
+    "hotel.2": {
+     "type": "line",
+     "who": "them",
+     "speaker": "Oficial",
+     "en": "Perfecto. Bienvenidos a la Argentina.",
+     "pt": "Perfeito. Bem-vindos à Argentina.",
+     "next": "hotel.3"
+    },
+    "hotel.3": {
+     "type": "narration",
+     "pt": "Na saída, dezenas de pessoas oferecem \"¡Taxi, taxi!\". O Kiko avisa: o mais seguro é o táxi oficial do balcão ou um \"remís\" (carro com motorista, preço combinado antes).",
+     "mood": "talk",
+     "next": "hotel.4"
+    },
+    "hotel.4": {
+     "type": "explain",
+     "title": "Remís",
+     "pt": "Na Argentina, \"remís\" é um carro com motorista e preço fechado antes da corrida. No aeroporto há balcões oficiais.",
+     "examples": [
+      {
+       "en": "¿Cuánto sale hasta Palermo?",
+       "pt": "Quanto custa até Palermo?"
+      },
+      {
+       "en": "¿Me lleva a esta dirección?",
+       "pt": "Me leva para este endereço?"
+      }
+     ],
+     "next": "hotel.5"
+    },
+    "hotel.5": {
+     "type": "choice",
+     "prompt": "Escolha o transporte:",
+     "options": [
+      {
+       "text": "Quiero un remís a Palermo. ¿Cuánto sale?",
+       "tone": "good",
+       "fb": "Ótimo! No balcão oficial, preço fechado. \"¿Cuánto sale?\" é bem argentino.",
+       "pt": "Quero um remís para Palermo. Quanto custa?",
+       "lang": "en",
+       "next": "remis.0"
+      },
+      {
+       "text": "Aceitar o primeiro desconhecido que oferece táxi",
+       "tone": "bad",
+       "fb": "Hmm… vamos ver no que dá.",
+       "pt": null,
+       "lang": "pt",
+       "next": "trucho.0"
+      }
+     ]
+    },
+    "remis.0": {
+     "type": "line",
+     "who": "them",
+     "speaker": "Atendente",
+     "en": "Sale cuarenta mil pesos. ¿Paga en efectivo o con tarjeta?",
+     "pt": "Custa quarenta mil pesos. Paga em dinheiro ou com cartão?",
+     "next": "remis.1"
+    },
+    "remis.1": {
+     "type": "build",
+     "pt": "Com cartão, por favor.",
+     "en": "Con tarjeta, por favor.",
+     "extra": [
+      "efectivo",
+      "plata"
+     ],
+     "next": "remis.2"
+    },
+    "remis.2": {
+     "type": "end",
+     "ending": "remis",
+     "title": "Final: remís seguro",
+     "pt": "Viagem tranquila até Palermo. ¡Bienvenidos a Buenos Aires! 🚗🇦🇷"
+    },
+    "trucho.0": {
+     "type": "narration",
+     "pt": "O motorista não tem identificação e, no meio do caminho, diz que o preço \"es en dólares\". 😬",
+     "mood": "oops",
+     "next": "trucho.1"
+    },
+    "trucho.1": {
+     "type": "line",
+     "who": "them",
+     "speaker": "Chofer",
+     "en": "Son cien dólares, amigo.",
+     "pt": "São cem dólares, amigo.",
+     "next": "trucho.2"
+    },
+    "trucho.2": {
+     "type": "line",
+     "who": "you",
+     "speaker": "Você",
+     "en": "¡No! Habíamos dicho pesos. Pare acá, por favor.",
+     "pt": "Não! Tínhamos combinado pesos. Pare aqui, por favor.",
+     "next": "trucho.3"
+    },
+    "trucho.3": {
+     "type": "explain",
+     "title": "Trucho",
+     "pt": "\"Trucho\" é a gíria argentina para falso, pirata. \"Un taxi trucho\" é um táxi clandestino. Fuja deles!",
+     "examples": [
+      {
+       "en": "Ese taxi es trucho.",
+       "pt": "Esse táxi é clandestino."
+      }
+     ],
+     "next": "trucho.4"
+    },
+    "trucho.4": {
+     "type": "end",
+     "ending": "trucho",
+     "title": "Final: táxi trucho",
+     "pt": "Vocês desceram e pegaram um táxi oficial. Lição: no aeroporto, só balcão oficial! 🚕"
+    }
+   },
+   "island": [
+    "🛂",
+    "✈️"
+   ]
+  },
+  {
+   "id": "c2",
+   "emoji": "💵",
+   "title": "Dinheiro e câmbio",
+   "titleEn": "Plata y cambio",
+   "scene": {
+    "sky": "day",
+    "items": [
+     [
+      "💵",
+      "float"
+     ],
+     [
+      "🏦",
+      "pulse"
+     ],
+     [
+      "💳",
+      "spin"
+     ]
+    ]
+   },
+   "summary": "Plata, lucas, vos e desconto em efetivo.",
+   "start": "start.0",
+   "endings": [
+    "cartao",
+    "desconto"
+   ],
+   "nodes": {
+    "start.0": {
+     "type": "narration",
+     "pt": "Em Buenos Aires, dinheiro se chama \"plata\" e mil pesos é \"una luca\". O Kiko explica que muita coisa se paga com cartão, mas efetivo ainda ajuda em feiras e táxis.",
+     "mood": "talk",
+     "next": "start.1"
+    },
+    "start.1": {
+     "type": "tip",
+     "icon": "💵",
+     "title": "Câmbio na Argentina",
+     "pt": "Os preços na Argentina mudam rápido. Compare: cartão de crédito estrangeiro costuma usar uma cotação boa; casas de câmbio oficiais também. Nunca troque dinheiro com quem aborda você na rua (os \"arbolitos\" da Calle Florida).",
+     "dos": [
+      "Trocar em casa de câmbio oficial",
+      "Perguntar se aceitam cartão",
+      "Conferir o troco"
+     ],
+     "donts": [
+      "Trocar com desconhecidos na rua",
+      "Andar com muita plata no bolso"
+     ],
+     "next": "start.2"
+    },
+    "start.2": {
+     "type": "line",
+     "who": "them",
+     "speaker": "Cajero",
+     "en": "Hola, ¿qué necesitás?",
+     "pt": "Oi, do que você precisa?",
+     "next": "start.3"
+    },
+    "start.3": {
+     "type": "explain",
+     "title": "Vos",
+     "pt": "Na Argentina e no Uruguai se usa \"vos\" em vez de \"tú\": \"¿qué necesitás?\", \"¿de dónde sos?\", \"vos tenés\". Com desconhecidos mais velhos ou em situação formal, use \"usted\".",
+     "examples": [
+      {
+       "en": "¿De dónde sos?",
+       "pt": "De onde você é?"
+      },
+      {
+       "en": "Vos tenés razón.",
+       "pt": "Você tem razão."
+      }
+     ],
+     "next": "start.4"
+    },
+    "start.4": {
+     "type": "choice",
+     "prompt": "Você quer trocar 100 dólares:",
+     "options": [
+      {
+       "text": "Quiero cambiar cien dólares a pesos, por favor.",
+       "tone": "good",
+       "fb": "Perfeito e educado!",
+       "pt": "Quero trocar cem dólares por pesos, por favor.",
+       "lang": "en",
+       "next": "start.5"
+      },
+      {
+       "text": "Dame pesos.",
+       "tone": "ok",
+       "fb": "Ele entende, mas \"por favor\" faz falta.",
+       "pt": "Me dá pesos.",
+       "lang": "en",
+       "next": "start.5"
+      }
+     ]
+    },
+    "start.5": {
+     "type": "line",
+     "who": "them",
+     "speaker": "Cajero",
+     "en": "Dale. Acá tenés: ciento veinte lucas.",
+     "pt": "Beleza. Aqui está: cento e vinte mil.",
+     "next": "start.6"
+    },
+    "start.6": {
+     "type": "gap",
+     "who": "you",
+     "speaker": "Você",
+     "en": "¿Me lo podés dar en billetes más ___?",
+     "answer": "chicos",
+     "options": [
+      "chicos",
+      "grandes",
+      "caros",
+      "lindos"
+     ],
+     "pt": "Pode me dar em notas menores?",
+     "next": "start.7"
+    },
+    "start.7": {
+     "type": "line",
+     "who": "them",
+     "speaker": "Cajero",
+     "en": "Sí, obvio.",
+     "pt": "Sim, claro.",
+     "next": "start.8"
+    },
+    "start.8": {
+     "type": "narration",
+     "pt": "Depois, numa loja de lembranças em Florida, a vendedora pergunta como você vai pagar.",
+     "mood": "talk",
+     "next": "start.9"
+    },
+    "start.9": {
+     "type": "line",
+     "who": "them",
+     "speaker": "Vendedora",
+     "en": "Son quince lucas. ¿Efectivo o tarjeta?",
+     "pt": "São quinze mil. Dinheiro ou cartão?",
+     "next": "start.10"
+    },
+    "start.10": {
+     "type": "choice",
+     "prompt": "O que você faz?",
+     "options": [
+      {
+       "text": "¿Hay descuento en efectivo?",
+       "tone": "good",
+       "fb": "Esperto! Muitas lojas dão desconto pagando em efetivo.",
+       "pt": "Tem desconto em dinheiro?",
+       "lang": "en",
+       "next": "desc.0"
+      },
+      {
+       "text": "Con tarjeta, por favor.",
+       "tone": "good",
+       "fb": "Prático e seguro!",
+       "pt": "Com cartão, por favor.",
+       "lang": "en",
+       "next": "tarjeta.0"
+      }
+     ]
+    },
+    "desc.0": {
+     "type": "line",
+     "who": "them",
+     "speaker": "Vendedora",
+     "en": "Sí, diez por ciento. Te queda en trece quinientos.",
+     "pt": "Sim, dez por cento. Fica em treze e quinhentos.",
+     "next": "desc.1"
+    },
+    "desc.1": {
+     "type": "build",
+     "pt": "Ótimo, levo dois.",
+     "en": "Bárbaro, me llevo dos.",
+     "extra": [
+      "tres",
+      "compro"
+     ],
+     "next": "desc.2"
+    },
+    "desc.2": {
+     "type": "end",
+     "ending": "desconto",
+     "title": "Final: desconto em efetivo",
+     "pt": "Economizou umas lucas! 🤑"
+    },
+    "tarjeta.0": {
+     "type": "line",
+     "who": "them",
+     "speaker": "Vendedora",
+     "en": "Perfecto. Insertá la tarjeta acá… Listo. ¿Querés el ticket?",
+     "pt": "Perfeito. Insira o cartão aqui… Pronto. Quer o recibo?",
+     "next": "tarjeta.1"
+    },
+    "tarjeta.1": {
+     "type": "line",
+     "who": "you",
+     "speaker": "Você",
+     "en": "Sí, gracias. ¡Chau!",
+     "pt": "Sim, obrigado. Tchau!",
+     "next": "tarjeta.2"
+    },
+    "tarjeta.2": {
+     "type": "end",
+     "ending": "cartao",
+     "title": "Final: pago com cartão",
+     "pt": "Compra feita sem andar com muita plata. 💳"
+    }
+   },
+   "island": [
+    "💵",
+    "🏦"
+   ]
+  },
+  {
+   "id": "c3",
+   "emoji": "🥩",
+   "title": "Na parrilla",
+   "titleEn": "En la parrilla",
+   "scene": {
+    "sky": "dusk",
+    "items": [
+     [
+      "🥩",
+      "bob"
+     ],
+     [
+      "🍷",
+      "sway"
+     ],
+     [
+      "🔥",
+      "pulse"
+     ]
+    ]
+   },
+   "summary": "Mozo, malbec, bife de chorizo, pontos da carne e propina.",
+   "start": "start.0",
+   "endings": [
+    "parrilla",
+    "sem_gorjeta"
+   ],
+   "nodes": {
+    "start.0": {
+     "type": "narration",
+     "pt": "Noite de parrilla! O argentino janta tarde: antes das 21h o restaurante está vazio. Vocês chegam às 21h30, no horário certo. 😄",
+     "mood": "talk",
+     "next": "start.1"
+    },
+    "start.1": {
+     "type": "line",
+     "who": "them",
+     "speaker": "Mozo",
+     "en": "¡Buenas noches! ¿Mesa para cuántos?",
+     "pt": "Boa noite! Mesa para quantos?",
+     "next": "start.2"
+    },
+    "start.2": {
+     "type": "gap",
+     "who": "you",
+     "speaker": "Você",
+     "en": "Para ___, por favor.",
+     "answer": "cuatro",
+     "options": [
+      "cuatro",
+      "cuarto",
+      "cuarenta",
+      "catorce"
+     ],
+     "pt": "Para quatro, por favor.",
+     "next": "start.3"
+    },
+    "start.3": {
+     "type": "line",
+     "who": "them",
+     "speaker": "Mozo",
+     "en": "Pasen. Acá tienen la carta. ¿Qué van a tomar?",
+     "pt": "Entrem. Aqui está o cardápio. O que vão beber?",
+     "next": "start.4"
+    },
+    "start.4": {
+     "type": "explain",
+     "title": "Mozo e carta",
+     "pt": "Garçom na Argentina é \"mozo\"; o cardápio é \"la carta\". Para chamar: \"¡Disculpá!\" ou um sinal com a mão. Nunca \"psiu\"!",
+     "examples": [
+      {
+       "en": "¿Me traés la carta?",
+       "pt": "Me traz o cardápio?"
+      },
+      {
+       "en": "¡Disculpá!",
+       "pt": "Com licença!"
+      }
+     ],
+     "next": "start.5"
+    },
+    "start.5": {
+     "type": "choice",
+     "prompt": "Peça as bebidas:",
+     "options": [
+      {
+       "text": "Un malbec para mí, una agua sin gas y dos jugos para los chicos.",
+       "tone": "good",
+       "fb": "Perfeito! Malbec é o vinho símbolo da Argentina.",
+       "pt": "Um malbec para mim, uma água sem gás e dois sucos para as crianças.",
+       "lang": "en",
+       "next": "start.6"
+      },
+      {
+       "text": "Dos Coca y ya.",
+       "tone": "ok",
+       "fb": "Funciona, mas pediu pouco para quatro!",
+       "pt": "Duas Coca e só.",
+       "lang": "en",
+       "next": "start.6"
+      }
+     ]
+    },
+    "start.6": {
+     "type": "line",
+     "who": "them",
+     "speaker": "Mozo",
+     "en": "¿Y para comer? El bife de chorizo está buenísimo.",
+     "pt": "E para comer? O bife de chorizo está ótimo.",
+     "next": "start.7"
+    },
+    "start.7": {
+     "type": "tip",
+     "icon": "🥩",
+     "title": "Pontos da carne",
+     "pt": "Na Argentina: \"vuelta y vuelta\" (quase cru), \"jugoso\" (malpassado), \"a punto\" (ao ponto), \"cocido\" (bem passado). E \"bife de chorizo\" não é linguiça: é contrafilé!",
+     "dos": [
+      "Provar chimichurri e provoleta",
+      "Pedir \"a punto\" se tiver dúvida"
+     ],
+     "donts": [
+      "Pedir ketchup para a carne 😅"
+     ],
+     "next": "start.8"
+    },
+    "start.8": {
+     "type": "choice",
+     "prompt": "Como você quer a carne?",
+     "options": [
+      {
+       "text": "Un bife de chorizo a punto, por favor.",
+       "tone": "good",
+       "fb": "Ótima escolha!",
+       "pt": "Um bife de chorizo ao ponto, por favor.",
+       "lang": "en",
+       "next": "punto.0"
+      },
+      {
+       "text": "Un bife de chorizo… ¿es salchicha?",
+       "tone": "ok",
+       "fb": "Pergunta justa! Vamos ver a reação do mozo.",
+       "pt": "Um bife de chorizo… é salsicha?",
+       "lang": "en",
+       "next": "salchicha.0"
+      }
+     ]
+    },
+    "punto.0": {
+     "type": "line",
+     "who": "them",
+     "speaker": "Mozo",
+     "en": "Excelente elección. ¿Algo más? ¿Una provoleta para compartir?",
+     "pt": "Excelente escolha. Algo mais? Uma provoleta para dividir?",
+     "next": "punto.1"
+    },
+    "punto.1": {
+     "type": "line",
+     "who": "you",
+     "speaker": "Você",
+     "en": "¡Dale, una provoleta!",
+     "pt": "Beleza, uma provoleta!",
+     "next": "cuenta.0"
+    },
+    "salchicha.0": {
+     "type": "line",
+     "who": "them",
+     "speaker": "Mozo",
+     "en": "¡No, no! (risas) Es un corte de carne, como el contrafilé de ustedes.",
+     "pt": "Não, não! (risos) É um corte de carne, como o contrafilé de vocês.",
+     "next": "salchicha.1"
+    },
+    "salchicha.1": {
+     "type": "line",
+     "who": "you",
+     "speaker": "Você",
+     "en": "¡Ah, qué bueno! Entonces uno a punto.",
+     "pt": "Ah, que bom! Então um ao ponto.",
+     "next": "cuenta.0"
+    },
+    "cuenta.0": {
+     "type": "narration",
+     "pt": "Depois de um banquete, hora de pedir a conta.",
+     "mood": "talk",
+     "next": "cuenta.1"
+    },
+    "cuenta.1": {
+     "type": "build",
+     "pt": "A conta, por favor.",
+     "en": "La cuenta, por favor.",
+     "extra": [
+      "el",
+      "cuento"
+     ],
+     "next": "cuenta.2"
+    },
+    "cuenta.2": {
+     "type": "line",
+     "who": "them",
+     "speaker": "Mozo",
+     "en": "Acá tienen. El servicio no está incluido.",
+     "pt": "Aqui está. O serviço não está incluído.",
+     "next": "cuenta.3"
+    },
+    "cuenta.3": {
+     "type": "explain",
+     "title": "Propina",
+     "pt": "Gorjeta é \"propina\". Na Argentina, o normal é deixar uns 10% em dinheiro na mesa. \"Cubierto\" é a taxa de pão e talheres, não é gorjeta.",
+     "examples": [
+      {
+       "en": "¿La propina está incluida?",
+       "pt": "A gorjeta está incluída?"
+      }
+     ],
+     "next": "cuenta.4"
+    },
+    "cuenta.4": {
+     "type": "choice",
+     "prompt": "A gorjeta:",
+     "options": [
+      {
+       "text": "Deixar 10% de propina em efetivo",
+       "tone": "good",
+       "fb": "Perfeito, como fazem os argentinos.",
+       "pt": null,
+       "lang": "pt",
+       "next": "fim_bom.0"
+      },
+      {
+       "text": "Não deixar nada",
+       "tone": "bad",
+       "fb": "O mozo ficou triste…",
+       "pt": null,
+       "lang": "pt",
+       "next": "fim_ruim.0"
+      }
+     ]
+    },
+    "fim_bom.0": {
+     "type": "line",
+     "who": "them",
+     "speaker": "Mozo",
+     "en": "¡Muchas gracias! Vuelvan cuando quieran.",
+     "pt": "Muito obrigado! Voltem quando quiserem.",
+     "next": "fim_bom.1"
+    },
+    "fim_bom.1": {
+     "type": "end",
+     "ending": "parrilla",
+     "title": "Final: parrilla perfeita",
+     "pt": "Barriga cheia e mozo feliz. ¡Qué noche! 🥩🍷"
+    },
+    "fim_ruim.0": {
+     "type": "narration",
+     "pt": "O mozo recolhe os pratos em silêncio. Na Argentina, ele vive muito da propina. 😕",
+     "mood": "oops",
+     "next": "fim_ruim.1"
+    },
+    "fim_ruim.1": {
+     "type": "end",
+     "ending": "sem_gorjeta",
+     "title": "Final: sem propina",
+     "pt": "Da próxima vez, deixe uns 10% em dinheiro na mesa."
+    }
+   },
+   "island": [
+    "🥩",
+    "🍷"
+   ]
+  },
+  {
+   "id": "c4",
+   "emoji": "🚇",
+   "title": "Subte e colectivo",
+   "titleEn": "Subte y colectivo",
+   "scene": {
+    "sky": "day",
+    "items": [
+     [
+      "🚇",
+      "drive"
+     ],
+     [
+      "🚌",
+      "drive"
+     ],
+     [
+      "🗺️",
+      "sway"
+     ]
+    ]
+   },
+   "summary": "SUBE, subte, colectivo e o imperativo com vos.",
+   "start": "start.0",
+   "endings": [
+    "caminito",
+    "perdido"
+   ],
+   "nodes": {
+    "start.0": {
+     "type": "narration",
+     "pt": "Para circular por Buenos Aires vocês têm o \"subte\" (metrô) e o \"colectivo\" (ônibus). Para os dois, precisa do cartão SUBE.",
+     "mood": "talk",
+     "next": "start.1"
+    },
+    "start.1": {
+     "type": "line",
+     "who": "them",
+     "speaker": "Kiosquero",
+     "en": "Hola, ¿qué buscabas?",
+     "pt": "Oi, o que você procurava?",
+     "next": "start.2"
+    },
+    "start.2": {
+     "type": "choice",
+     "prompt": "Peça o cartão:",
+     "options": [
+      {
+       "text": "Hola, ¿tenés tarjeta SUBE? Necesito dos.",
+       "tone": "good",
+       "fb": "Isso! \"Tenés\" é o vos argentino.",
+       "pt": "Oi, você tem cartão SUBE? Preciso de dois.",
+       "lang": "en",
+       "next": "start.3"
+      },
+      {
+       "text": "Quiero un ticket de metro.",
+       "tone": "ok",
+       "fb": "Aqui não se vende bilhete avulso: precisa da SUBE. E metrô é \"subte\".",
+       "pt": "Quero um bilhete de metrô.",
+       "lang": "en",
+       "next": "start.3"
+      }
+     ]
+    },
+    "start.3": {
+     "type": "line",
+     "who": "them",
+     "speaker": "Kiosquero",
+     "en": "Sí. ¿Les cargo saldo?",
+     "pt": "Sim. Coloco saldo para vocês?",
+     "next": "start.4"
+    },
+    "start.4": {
+     "type": "gap",
+     "who": "you",
+     "speaker": "Você",
+     "en": "Sí, ___ diez mil pesos en cada una.",
+     "answer": "cargame",
+     "options": [
+      "cargame",
+      "comeme",
+      "llamame",
+      "cantame"
+     ],
+     "pt": "Sim, coloca dez mil pesos em cada um.",
+     "next": "start.5"
+    },
+    "start.5": {
+     "type": "narration",
+     "pt": "Agora vocês querem ir até o bairro de La Boca. O Kiko diz que lá não chega o subte: é de colectivo.",
+     "mood": "talk",
+     "next": "start.6"
+    },
+    "start.6": {
+     "type": "line",
+     "who": "them",
+     "speaker": "Señora",
+     "en": "¿Se perdieron, chicos?",
+     "pt": "Se perderam, pessoal?",
+     "next": "start.7"
+    },
+    "start.7": {
+     "type": "choice",
+     "prompt": "Pergunte o caminho:",
+     "options": [
+      {
+       "text": "Disculpe, señora, ¿qué colectivo va a La Boca?",
+       "tone": "good",
+       "fb": "Perfeito: \"usted\" para uma senhora desconhecida.",
+       "pt": "Com licença, senhora, que ônibus vai para La Boca?",
+       "lang": "en",
+       "next": "ok.0"
+      },
+      {
+       "text": "¿Dónde está el autobús para La Boca?",
+       "tone": "ok",
+       "fb": "Entende-se, mas aqui ônibus é \"colectivo\".",
+       "pt": "Onde está o ônibus para La Boca?",
+       "lang": "en",
+       "next": "ok.0"
+      }
+     ]
+    },
+    "ok.0": {
+     "type": "line",
+     "who": "them",
+     "speaker": "Señora",
+     "en": "Tomá el sesenta y cuatro, en la parada de enfrente. Avisale al chofer que bajás en Caminito.",
+     "pt": "Pegue o 64, no ponto em frente. Avise o motorista que você desce no Caminito.",
+     "next": "ok.1"
+    },
+    "ok.1": {
+     "type": "explain",
+     "title": "Imperativo com vos",
+     "pt": "Com \"vos\", o imperativo leva acento no fim: \"tomá\", \"bajá\", \"avisá\", \"mirá\". Com \"usted\": \"tome\", \"baje\", \"mire\".",
+     "examples": [
+      {
+       "en": "Mirá, ahí viene.",
+       "pt": "Olha, aí vem."
+      },
+      {
+       "en": "Bajá acá.",
+       "pt": "Desce aqui."
+      }
+     ],
+     "next": "ok.2"
+    },
+    "ok.2": {
+     "type": "narration",
+     "pt": "No ônibus, vocês não sabem onde descer.",
+     "mood": "talk",
+     "next": "ok.3"
+    },
+    "ok.3": {
+     "type": "choice",
+     "prompt": "Fale com o motorista:",
+     "options": [
+      {
+       "text": "Disculpe, ¿me avisa cuando lleguemos a Caminito?",
+       "tone": "good",
+       "fb": "Ótimo, educado e útil!",
+       "pt": "Com licença, me avisa quando chegarmos ao Caminito?",
+       "lang": "en",
+       "next": "chega.0"
+      },
+      {
+       "text": "Ficar calado e torcer",
+       "tone": "bad",
+       "fb": "Arriscado…",
+       "pt": null,
+       "lang": "pt",
+       "next": "perdido.0"
+      }
+     ]
+    },
+    "chega.0": {
+     "type": "line",
+     "who": "them",
+     "speaker": "Chofer",
+     "en": "¡Caminito! Bajá acá, flaco.",
+     "pt": "Caminito! Desce aqui, cara.",
+     "next": "chega.1"
+    },
+    "chega.1": {
+     "type": "line",
+     "who": "you",
+     "speaker": "Você",
+     "en": "¡Gracias, muy amable!",
+     "pt": "Obrigado, muito gentil!",
+     "next": "chega.2"
+    },
+    "chega.2": {
+     "type": "end",
+     "ending": "caminito",
+     "title": "Final: chegou no Caminito",
+     "pt": "Casinhas coloridas e tango na rua! 🎨"
+    },
+    "perdido.0": {
+     "type": "narration",
+     "pt": "Vocês passaram do ponto e foram parar longe! 😅",
+     "mood": "oops",
+     "next": "perdido.1"
+    },
+    "perdido.1": {
+     "type": "build",
+     "pt": "Com licença, como volto para o Caminito?",
+     "en": "Disculpe, ¿cómo vuelvo a Caminito?",
+     "extra": [
+      "voy",
+      "donde"
+     ],
+     "next": "perdido.2"
+    },
+    "perdido.2": {
+     "type": "end",
+     "ending": "perdido",
+     "title": "Final: passou do ponto",
+     "pt": "Uma caminhada extra, mas chegaram. Da próxima vez, peça para avisarem!"
+    }
+   },
+   "island": [
+    "🚇",
+    "🚌"
+   ]
+  },
+  {
+   "id": "c5",
+   "emoji": "💃",
+   "title": "Feira de San Telmo",
+   "titleEn": "Feria de San Telmo",
+   "scene": {
+    "sky": "day",
+    "items": [
+     [
+      "💃",
+      "sway"
+     ],
+     [
+      "🎻",
+      "bob"
+     ],
+     [
+      "🛍️",
+      "float"
+     ]
+    ]
+   },
+   "summary": "Feira, \"¿cuánto sale?\", pechincha simpática e tango.",
+   "start": "start.0",
+   "endings": [
+    "tango"
+   ],
+   "nodes": {
+    "start.0": {
+     "type": "narration",
+     "pt": "Domingo é dia de feira em San Telmo: antiguidades, artesanato e casais dançando tango na praça Dorrego.",
+     "mood": "talk",
+     "next": "start.1"
+    },
+    "start.1": {
+     "type": "line",
+     "who": "them",
+     "speaker": "Artesano",
+     "en": "¡Hola! ¿Te gusta? Es un mate de calabaza, hecho a mano.",
+     "pt": "Oi! Gostou? É uma cuia de cabaça, feita à mão.",
+     "next": "start.2"
+    },
+    "start.2": {
+     "type": "choice",
+     "prompt": "Pergunte o preço:",
+     "options": [
+      {
+       "text": "¡Está hermoso! ¿Cuánto sale?",
+       "tone": "good",
+       "fb": "Perfeito: elogio + preço. Bem argentino!",
+       "pt": "Está lindo! Quanto custa?",
+       "lang": "en",
+       "next": "start.3"
+      },
+      {
+       "text": "¿Cuánto cuesta esto?",
+       "tone": "ok",
+       "fb": "Correto. \"¿Cuánto sale?\" soa mais local.",
+       "pt": "Quanto custa isto?",
+       "lang": "en",
+       "next": "start.3"
+      }
+     ]
+    },
+    "start.3": {
+     "type": "line",
+     "who": "them",
+     "speaker": "Artesano",
+     "en": "Treinta lucas, con la bombilla.",
+     "pt": "Trinta mil, com a bomba.",
+     "next": "start.4"
+    },
+    "start.4": {
+     "type": "tip",
+     "icon": "🤝",
+     "title": "Pechinchar na feira",
+     "pt": "Em feiras de artesanato dá para pedir um descontinho com simpatia, principalmente se comprar mais de uma peça. Em lojas, não.",
+     "dos": [
+      "Sorrir e elogiar",
+      "Oferecer comprar duas peças"
+     ],
+     "donts": [
+      "Ofender o trabalho do artesão",
+      "Pechinchar em loja com preço fixo"
+     ],
+     "next": "start.5"
+    },
+    "start.5": {
+     "type": "choice",
+     "prompt": "O que você faz?",
+     "options": [
+      {
+       "text": "Si me llevo dos, ¿me hacés un precio?",
+       "tone": "good",
+       "fb": "Clássico! Comprar mais é a melhor forma de conseguir desconto.",
+       "pt": "Se eu levar dois, você me faz um preço?",
+       "lang": "en",
+       "next": "precio.0"
+      },
+      {
+       "text": "¡Muy caro! Te doy diez.",
+       "tone": "bad",
+       "fb": "Ofender o preço com uma oferta baixíssima não pega bem…",
+       "pt": "Muito caro! Te dou dez.",
+       "lang": "en",
+       "next": "caro.0"
+      }
+     ]
+    },
+    "precio.0": {
+     "type": "line",
+     "who": "them",
+     "speaker": "Artesano",
+     "en": "Dale, te dejo los dos en cincuenta.",
+     "pt": "Beleza, deixo os dois por cinquenta.",
+     "next": "precio.1"
+    },
+    "precio.1": {
+     "type": "build",
+     "pt": "Fechado! Embrulha para presente?",
+     "en": "¡Trato hecho! ¿Me lo envolvés para regalo?",
+     "extra": [
+      "paquete",
+      "compra"
+     ],
+     "next": "tango.0"
+    },
+    "caro.0": {
+     "type": "line",
+     "who": "them",
+     "speaker": "Artesano",
+     "en": "¿Diez? No, flaco, esto es trabajo de una semana.",
+     "pt": "Dez? Não, cara, isso é trabalho de uma semana.",
+     "next": "caro.1"
+    },
+    "caro.1": {
+     "type": "line",
+     "who": "you",
+     "speaker": "Você",
+     "en": "Tenés razón, perdón. Me llevo uno a treinta.",
+     "pt": "Você tem razão, desculpa. Levo um por trinta.",
+     "next": "tango.0"
+    },
+    "tango.0": {
+     "type": "narration",
+     "pt": "Na praça, um bailarino de tango convida {spousePt} para dançar! 💃🕺",
+     "mood": "talk",
+     "next": "tango.1"
+    },
+    "tango.1": {
+     "type": "line",
+     "who": "them",
+     "speaker": "Bailarín",
+     "en": "¿Bailamos un tanguito?",
+     "pt": "Vamos dançar um tanguinho?",
+     "next": "tango.2"
+    },
+    "tango.2": {
+     "type": "gap",
+     "who": "you",
+     "speaker": "Você",
+     "en": "¡Sí! Pero no sé ___ tango.",
+     "answer": "bailar",
+     "options": [
+      "bailar",
+      "cantar",
+      "comer",
+      "tomar"
+     ],
+     "pt": "Sim! Mas não sei dançar tango.",
+     "next": "tango.3"
+    },
+    "tango.3": {
+     "type": "line",
+     "who": "them",
+     "speaker": "Bailarín",
+     "en": "¡No importa! Yo te enseño. Uno, dos, tres…",
+     "pt": "Não importa! Eu te ensino. Um, dois, três…",
+     "next": "tango.4"
+    },
+    "tango.4": {
+     "type": "end",
+     "ending": "tango",
+     "title": "Final: tango em San Telmo",
+     "pt": "Uma foto inesquecível dançando tango na praça! 💃📸"
+    }
+   },
+   "island": [
+    "💃",
+    "🎻"
+   ]
+  },
+  {
+   "id": "c6",
+   "emoji": "🧉",
+   "title": "Mate e despedida",
+   "titleEn": "Mate y despedida",
+   "scene": {
+    "sky": "dusk",
+    "items": [
+     [
+      "🧉",
+      "bob"
+     ],
+     [
+      "🌳",
+      "sway"
+     ],
+     [
+      "🛫",
+      "fly"
+     ]
+    ]
+   },
+   "summary": "Roda de mate, \"gracias\" que encerra e despedidas.",
+   "start": "start.0",
+   "endings": [
+    "volta"
+   ],
+   "nodes": {
+    "start.0": {
+     "type": "narration",
+     "pt": "Último dia! Vocês conheceram uma família argentina no hotel, e eles convidam para tomar mate no parque de Palermo.",
+     "mood": "talk",
+     "next": "start.1"
+    },
+    "start.1": {
+     "type": "line",
+     "who": "them",
+     "speaker": "Sofía",
+     "en": "¿Tomás mate? Es amargo, eh.",
+     "pt": "Você toma mate? É amargo, hein.",
+     "next": "start.2"
+    },
+    "start.2": {
+     "type": "tip",
+     "icon": "🧉",
+     "title": "A roda de mate",
+     "pt": "O \"cebador\" prepara e passa a cuia. Você toma tudo e devolve para ele. Não mexa na bomba! E atenção: dizer \"gracias\" significa \"não quero mais\".",
+     "dos": [
+      "Tomar tudo antes de devolver",
+      "Devolver sempre para quem ceba"
+     ],
+     "donts": [
+      "Mexer na bombilla",
+      "Dizer \"gracias\" se quiser outro"
+     ],
+     "next": "start.3"
+    },
+    "start.3": {
+     "type": "choice",
+     "prompt": "Você recebe a cuia:",
+     "options": [
+      {
+       "text": "Tomar tudo e devolver para a Sofía sem dizer nada",
+       "tone": "good",
+       "fb": "Perfeito! É assim que se faz.",
+       "pt": null,
+       "lang": "pt",
+       "next": "mais.0"
+      },
+      {
+       "text": "Mexer a bomba para misturar",
+       "tone": "bad",
+       "fb": "Ihh! Isso entope o mate…",
+       "pt": null,
+       "lang": "pt",
+       "next": "bomba.0"
+      }
+     ]
+    },
+    "bomba.0": {
+     "type": "line",
+     "who": "them",
+     "speaker": "Sofía",
+     "en": "¡Nooo, la bombilla no se toca! (risas)",
+     "pt": "Nãooo, a bomba não se mexe! (risos)",
+     "next": "bomba.1"
+    },
+    "bomba.1": {
+     "type": "line",
+     "who": "you",
+     "speaker": "Você",
+     "en": "¡Perdón! No sabía.",
+     "pt": "Desculpa! Eu não sabia.",
+     "next": "mais.0"
+    },
+    "mais.0": {
+     "type": "line",
+     "who": "them",
+     "speaker": "Sofía",
+     "en": "¿Otro?",
+     "pt": "Mais um?",
+     "next": "mais.1"
+    },
+    "mais.1": {
+     "type": "choice",
+     "prompt": "Você já está satisfeit{o}:",
+     "options": [
+      {
+       "text": "No, gracias. ¡Estaba riquísimo!",
+       "tone": "good",
+       "fb": "Isso! O \"gracias\" encerra a sua vez na roda.",
+       "pt": "Não, obrigado. Estava delicioso!",
+       "lang": "en",
+       "next": "mais.2"
+      },
+      {
+       "text": "Gracias… (e esperar mais um)",
+       "tone": "ok",
+       "fb": "Ninguém vai te passar mais: \"gracias\" quer dizer que chega!",
+       "pt": "Obrigado…",
+       "lang": "en",
+       "next": "mais.2"
+      }
+     ]
+    },
+    "mais.2": {
+     "type": "narration",
+     "pt": "Hora de ir para o aeroporto. Sofía dá um beijo no rosto de cada um: na Argentina, até homens se cumprimentam com um beijo.",
+     "mood": "talk",
+     "next": "mais.3"
+    },
+    "mais.3": {
+     "type": "line",
+     "who": "them",
+     "speaker": "Sofía",
+     "en": "¡Fue un placer! Volvé pronto, ¿eh?",
+     "pt": "Foi um prazer! Volte logo, hein?",
+     "next": "mais.4"
+    },
+    "mais.4": {
+     "type": "build",
+     "pt": "Obrigado por tudo. Vamos voltar!",
+     "en": "Gracias por todo. ¡Vamos a volver!",
+     "extra": [
+      "para",
+      "venir"
+     ],
+     "next": "mais.5"
+    },
+    "mais.5": {
+     "type": "explain",
+     "title": "Despedidas rioplatenses",
+     "pt": "Para se despedir: \"¡Chau!\", \"¡Nos vemos!\", \"¡Cuidate!\". E o argentino ama um \"¡Suerte!\".",
+     "examples": [
+      {
+       "en": "¡Chau, nos vemos!",
+       "pt": "Tchau, até mais!"
+      },
+      {
+       "en": "¡Cuidate mucho!",
+       "pt": "Se cuida!"
+      }
+     ],
+     "next": "mais.6"
+    },
+    "mais.6": {
+     "type": "end",
+     "ending": "volta",
+     "title": "Final: hasta pronto, Buenos Aires",
+     "pt": "Parabéns! Vocês completaram a Aventura em Buenos Aires. 🇦🇷✈️🇧🇷 Repita os capítulos para descobrir outros caminhos!"
+    }
+   },
+   "island": [
+    "🧉",
+    "🇧🇷"
+   ]
+  }
+ ],
+ "theme": "tango",
+ "route": "🛫 São Paulo → Buenos Aires",
+ "boss": {
+  "name": "O Patovica do Boliche",
+  "emoji": "🕴️",
+  "intro": "O Patovica (segurança) do boliche só deixa entrar quem fala espanhol de verdade! Mostre tudo o que você aprendeu em Buenos Aires."
+ }
+}

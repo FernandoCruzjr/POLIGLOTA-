@@ -1,0 +1,1121 @@
+{
+ "id": "es-uruguay",
+ "title": "Aventura no Uruguai",
+ "titleEn": "Aventura en Uruguay",
+ "emoji": "🇺🇾",
+ "intro": "Barco até Colonia, bicicleta nas ruas de pedra, chivito em Montevidéu, praia em Punta del Este, farmácia e candombe. Com \"ta\", \"bo\" e \"capaz\".",
+ "chapters": [
+  {
+   "id": "c1",
+   "emoji": "⛴️",
+   "title": "Barco para Colonia",
+   "titleEn": "Buquebus a Colonia",
+   "scene": {
+    "sky": "sea",
+    "items": [
+     [
+      "⛴️",
+      "swim"
+     ],
+     [
+      "🌊",
+      "wave"
+     ],
+     [
+      "🐦",
+      "fly"
+     ]
+    ]
+   },
+   "summary": "Buquebus, \"ta\", \"bo\", \"capaz\" e nunca confundir uruguaio com argentino.",
+   "start": "start.0",
+   "endings": [
+    "amigo",
+    "gafe"
+   ],
+   "nodes": {
+    "start.0": {
+     "type": "narration",
+     "pt": "¡Hola, {name}! Professor Kiko 🎓🦜 aqui. De Buenos Aires, vocês atravessam o Rio da Prata de barco até Colonia del Sacramento, no Uruguai. Uma hora de viagem!",
+     "mood": "talk",
+     "next": "start.1"
+    },
+    "start.1": {
+     "type": "tip",
+     "icon": "🇺🇾",
+     "title": "O espanhol uruguaio",
+     "pt": "O uruguaio também usa \"vos\" e o \"ll\" chiado, como o argentino. Mas tem marcas próprias: \"ta\" (tá bom), \"bo\" (ei, cara), \"capaz\" (talvez) e \"¿viste?\" no fim das frases.",
+     "dos": [
+      "Dizer \"ta\" para concordar",
+      "Cumprimentar com \"buen día\""
+     ],
+     "donts": [
+      "Chamar o uruguaio de argentino! 😅"
+     ],
+     "next": "start.2"
+    },
+    "start.2": {
+     "type": "line",
+     "who": "them",
+     "speaker": "Funcionaria",
+     "en": "Buen día. Pasaportes o cédulas, por favor. ¿Viajan juntos?",
+     "pt": "Bom dia. Passaportes ou identidades, por favor. Viajam juntos?",
+     "next": "start.3"
+    },
+    "start.3": {
+     "type": "choice",
+     "prompt": "Responda:",
+     "options": [
+      {
+       "text": "Sí, somos una familia: mi {spouse}, los chicos y yo.",
+       "tone": "good",
+       "fb": "Perfeito! \"Los chicos\" = as crianças.",
+       "pt": "Sim, somos uma família: {spousePt}, as crianças e eu.",
+       "lang": "en",
+       "next": "start.4"
+      },
+      {
+       "text": "Sí.",
+       "tone": "ok",
+       "fb": "Correto, mas um pouco seco.",
+       "pt": "Sim.",
+       "lang": "en",
+       "next": "start.4"
+      }
+     ]
+    },
+    "start.4": {
+     "type": "narration",
+     "pt": "A migração é feita uma vez só, com oficiais argentinos e uruguaios lado a lado. Prático!",
+     "mood": "talk",
+     "next": "start.5"
+    },
+    "start.5": {
+     "type": "line",
+     "who": "them",
+     "speaker": "Funcionaria",
+     "en": "Ta. Embarque por la puerta tres. ¡Buen viaje!",
+     "pt": "Tá. Embarque pelo portão três. Boa viagem!",
+     "next": "start.6"
+    },
+    "start.6": {
+     "type": "narration",
+     "pt": "No barco, um uruguaio puxa conversa.",
+     "mood": "talk",
+     "next": "start.7"
+    },
+    "start.7": {
+     "type": "line",
+     "who": "them",
+     "speaker": "Gonzalo",
+     "en": "¿De dónde son? ¿Argentinos?",
+     "pt": "De onde vocês são? Argentinos?",
+     "next": "start.8"
+    },
+    "start.8": {
+     "type": "choice",
+     "prompt": "O que você diz?",
+     "options": [
+      {
+       "text": "No, somos brasileños, de São Paulo. ¿Y vos?",
+       "tone": "good",
+       "fb": "Ótimo! E devolveu a pergunta com \"vos\".",
+       "pt": "Não, somos brasileiros, de São Paulo. E você?",
+       "lang": "en",
+       "next": "charla.0"
+      },
+      {
+       "text": "¿Y vos sos argentino?",
+       "tone": "bad",
+       "fb": "Perguntar se um uruguaio é argentino… ih! 😬",
+       "pt": "E você é argentino?",
+       "lang": "en",
+       "next": "ofende.0"
+      }
+     ]
+    },
+    "charla.0": {
+     "type": "line",
+     "who": "them",
+     "speaker": "Gonzalo",
+     "en": "¡Brasileños! Yo soy de Montevideo. Capaz que nos vemos por allá.",
+     "pt": "Brasileiros! Eu sou de Montevidéu. Talvez a gente se veja por lá.",
+     "next": "charla.1"
+    },
+    "charla.1": {
+     "type": "explain",
+     "title": "Capaz",
+     "pt": "No Uruguai, \"capaz\" quer dizer \"talvez\": \"capaz que llueve\" = talvez chova.",
+     "examples": [
+      {
+       "en": "Capaz que vamos mañana.",
+       "pt": "Talvez a gente vá amanhã."
+      }
+     ],
+     "next": "charla.2"
+    },
+    "charla.2": {
+     "type": "end",
+     "ending": "amigo",
+     "title": "Final: amigo uruguaio",
+     "pt": "Vocês chegaram a Colonia com uma dica de restaurante e um amigo novo. 🇺🇾"
+    },
+    "ofende.0": {
+     "type": "line",
+     "who": "them",
+     "speaker": "Gonzalo",
+     "en": "¿Argentino yo? ¡No, bo! Soy uruguayo, de Montevideo.",
+     "pt": "Eu, argentino? Não, cara! Sou uruguaio, de Montevidéu.",
+     "next": "ofende.1"
+    },
+    "ofende.1": {
+     "type": "line",
+     "who": "you",
+     "speaker": "Você",
+     "en": "¡Perdón! Somos brasileños y todavía no distinguimos los acentos.",
+     "pt": "Desculpa! Somos brasileiros e ainda não distinguimos os sotaques.",
+     "next": "ofende.2"
+    },
+    "ofende.2": {
+     "type": "line",
+     "who": "them",
+     "speaker": "Gonzalo",
+     "en": "(risas) Ta, te perdono. Pero no lo hagas de nuevo, ¿eh?",
+     "pt": "(risos) Tá, te perdoo. Mas não faça de novo, hein?",
+     "next": "ofende.3"
+    },
+    "ofende.3": {
+     "type": "end",
+     "ending": "gafe",
+     "title": "Final: gafe perdoada",
+     "pt": "Lição aprendida: uruguaio é uruguaio! 🇺🇾"
+    }
+   },
+   "island": [
+    "⛴️",
+    "🌊"
+   ]
+  },
+  {
+   "id": "c2",
+   "emoji": "🚲",
+   "title": "Colonia de bicicleta",
+   "titleEn": "Colonia en bici",
+   "scene": {
+    "sky": "day",
+    "items": [
+     [
+      "🚲",
+      "drive"
+     ],
+     [
+      "🏘️",
+      "bob"
+     ],
+     [
+      "🌳",
+      "sway"
+     ]
+    ]
+   },
+   "summary": "Alquilar, precisar, o farol e frutilla.",
+   "start": "start.0",
+   "endings": [
+    "farol",
+    "sorvete"
+   ],
+   "nodes": {
+    "start.0": {
+     "type": "narration",
+     "pt": "Colonia del Sacramento tem ruas de pedra do tempo dos portugueses! O melhor jeito de conhecer é de bicicleta ou de carrinho de golfe.",
+     "mood": "talk",
+     "next": "start.1"
+    },
+    "start.1": {
+     "type": "line",
+     "who": "them",
+     "speaker": "Encargado",
+     "en": "¡Hola! ¿Qué precisan?",
+     "pt": "Oi! Do que precisam?",
+     "next": "start.2"
+    },
+    "start.2": {
+     "type": "explain",
+     "title": "Precisar",
+     "pt": "No Uruguai é muito comum \"precisar\" no lugar de \"necesitar\": \"¿Qué precisás?\". Igualzinho ao português!",
+     "examples": [
+      {
+       "en": "Preciso un baño.",
+       "pt": "Preciso de um banheiro."
+      }
+     ],
+     "next": "start.3"
+    },
+    "start.3": {
+     "type": "choice",
+     "prompt": "Peça para alugar:",
+     "options": [
+      {
+       "text": "Queremos alquilar cuatro bicicletas por tres horas.",
+       "tone": "good",
+       "fb": "Perfeito! Alugar é \"alquilar\".",
+       "pt": "Queremos alugar quatro bicicletas por três horas.",
+       "lang": "en",
+       "next": "bici.0"
+      },
+      {
+       "text": "¿Tienen carritos de golf? Somos cuatro.",
+       "tone": "good",
+       "fb": "Ótima escolha para descansar as pernas!",
+       "pt": "Têm carrinhos de golfe? Somos quatro.",
+       "lang": "en",
+       "next": "carrito.0"
+      }
+     ]
+    },
+    "bici.0": {
+     "type": "line",
+     "who": "them",
+     "speaker": "Encargado",
+     "en": "Ta. Son cuatrocientos pesos uruguayos por bici. ¿Quieren cascos?",
+     "pt": "Tá. São quatrocentos pesos uruguaios por bicicleta. Querem capacetes?",
+     "next": "bici.1"
+    },
+    "bici.1": {
+     "type": "gap",
+     "who": "you",
+     "speaker": "Você",
+     "en": "Sí, cascos para ___, por favor.",
+     "answer": "todos",
+     "options": [
+      "todos",
+      "nadie",
+      "nada",
+      "nunca"
+     ],
+     "pt": "Sim, capacetes para todos, por favor.",
+     "next": "faro.0"
+    },
+    "carrito.0": {
+     "type": "line",
+     "who": "them",
+     "speaker": "Encargado",
+     "en": "Sí. ¿Tiene licencia de conducir?",
+     "pt": "Sim. Tem carteira de motorista?",
+     "next": "carrito.1"
+    },
+    "carrito.1": {
+     "type": "build",
+     "pt": "Sim, aqui está a minha carteira.",
+     "en": "Sí, acá está mi licencia.",
+     "extra": [
+      "carnet",
+      "aquí"
+     ],
+     "next": "faro.0"
+    },
+    "faro.0": {
+     "type": "narration",
+     "pt": "Vocês passeiam pela Calle de los Suspiros e chegam ao farol.",
+     "mood": "talk",
+     "next": "faro.1"
+    },
+    "faro.1": {
+     "type": "line",
+     "who": "them",
+     "speaker": "Guía",
+     "en": "El faro está abierto. ¿Quieren subir? Son ciento dieciocho escalones.",
+     "pt": "O farol está aberto. Querem subir? São cento e dezoito degraus.",
+     "next": "faro.2"
+    },
+    "faro.2": {
+     "type": "choice",
+     "prompt": "Vocês sobem?",
+     "options": [
+      {
+       "text": "¡Dale, subimos! La vista debe ser increíble.",
+       "tone": "good",
+       "fb": "Vale a pena! A vista do Rio da Prata é linda.",
+       "pt": "Bora, vamos subir! A vista deve ser incrível.",
+       "lang": "en",
+       "next": "vista.0"
+      },
+      {
+       "text": "No, gracias, estamos muy cansados.",
+       "tone": "ok",
+       "fb": "Compreensível depois de pedalar!",
+       "pt": "Não, obrigado, estamos muito cansados.",
+       "lang": "en",
+       "next": "sorvete.0"
+      }
+     ]
+    },
+    "vista.0": {
+     "type": "narration",
+     "pt": "Lá de cima, dá até para ver Buenos Aires no horizonte num dia claro! 🌅",
+     "mood": "talk",
+     "next": "vista.1"
+    },
+    "vista.1": {
+     "type": "line",
+     "who": "you",
+     "speaker": "Você",
+     "en": "¡Qué lindo! Se ve Buenos Aires.",
+     "pt": "Que lindo! Dá para ver Buenos Aires.",
+     "next": "vista.2"
+    },
+    "vista.2": {
+     "type": "end",
+     "ending": "farol",
+     "title": "Final: vista do farol",
+     "pt": "Pôr do sol inesquecível em Colonia. 🌅"
+    },
+    "sorvete.0": {
+     "type": "line",
+     "who": "them",
+     "speaker": "Heladero",
+     "en": "¿Un heladito? Tenemos dulce de leche y frutilla.",
+     "pt": "Um sorvetinho? Temos doce de leite e morango.",
+     "next": "sorvete.1"
+    },
+    "sorvete.1": {
+     "type": "explain",
+     "title": "Frutilla",
+     "pt": "Morango no Uruguai, Argentina e Chile é \"frutilla\". Na Espanha e no México é \"fresa\".",
+     "examples": [
+      {
+       "en": "Un helado de frutilla, por favor.",
+       "pt": "Um sorvete de morango, por favor."
+      }
+     ],
+     "next": "sorvete.2"
+    },
+    "sorvete.2": {
+     "type": "end",
+     "ending": "sorvete",
+     "title": "Final: sorvete de doce de leite",
+     "pt": "Doce de leite uruguaio, o melhor do mundo (segundo os uruguaios). 🍦"
+    }
+   },
+   "island": [
+    "🚲",
+    "🏘️"
+   ]
+  },
+  {
+   "id": "c3",
+   "emoji": "🥪",
+   "title": "Chivito em Montevidéu",
+   "titleEn": "Chivito en Montevideo",
+   "scene": {
+    "sky": "day",
+    "items": [
+     [
+      "🥪",
+      "bob"
+     ],
+     [
+      "🍟",
+      "float"
+     ],
+     [
+      "🏙️",
+      "sway"
+     ]
+    ]
+   },
+   "summary": "Chivito, Maracanazo na esportiva e desconto do IVA.",
+   "start": "start.0",
+   "endings": [
+    "chivito"
+   ],
+   "nodes": {
+    "start.0": {
+     "type": "narration",
+     "pt": "Montevidéu! Hora de provar o prato nacional: o chivito, um sanduíche gigante de carne, presunto, queijo, ovo, alface e tomate, com batata frita.",
+     "mood": "talk",
+     "next": "start.1"
+    },
+    "start.1": {
+     "type": "line",
+     "who": "them",
+     "speaker": "Moza",
+     "en": "¡Buenas! ¿Ya saben qué van a pedir?",
+     "pt": "Olá! Já sabem o que vão pedir?",
+     "next": "start.2"
+    },
+    "start.2": {
+     "type": "choice",
+     "prompt": "Faça o pedido:",
+     "options": [
+      {
+       "text": "Dos chivitos al plato para compartir, por favor.",
+       "tone": "good",
+       "fb": "Esperto! O chivito é enorme: um para dois basta.",
+       "pt": "Dois chivitos no prato para dividir, por favor.",
+       "lang": "en",
+       "next": "start.3"
+      },
+      {
+       "text": "Cuatro chivitos.",
+       "tone": "ok",
+       "fb": "Hmm… são gigantes! Vai sobrar muito.",
+       "pt": "Quatro chivitos.",
+       "lang": "en",
+       "next": "start.3"
+      }
+     ]
+    },
+    "start.3": {
+     "type": "line",
+     "who": "them",
+     "speaker": "Moza",
+     "en": "¿Y para tomar?",
+     "pt": "E para beber?",
+     "next": "start.4"
+    },
+    "start.4": {
+     "type": "gap",
+     "who": "you",
+     "speaker": "Você",
+     "en": "Una ___ de agua mineral y dos refrescos.",
+     "answer": "botella",
+     "options": [
+      "botella",
+      "bolsa",
+      "caja",
+      "taza"
+     ],
+     "pt": "Uma garrafa de água mineral e dois refrigerantes.",
+     "next": "start.5"
+    },
+    "start.5": {
+     "type": "narration",
+     "pt": "Enquanto esperam, a mesa ao lado está tomando mate e conversando sobre futebol.",
+     "mood": "talk",
+     "next": "start.6"
+    },
+    "start.6": {
+     "type": "line",
+     "who": "them",
+     "speaker": "Vecino",
+     "en": "¿Brasileños? ¡Qué partido el del Maracanazo, eh! (risas)",
+     "pt": "Brasileiros? Que jogo aquele do Maracanazo, hein! (risos)",
+     "next": "start.7"
+    },
+    "start.7": {
+     "type": "tip",
+     "icon": "⚽",
+     "title": "O Maracanazo",
+     "pt": "Em 1950, o Uruguai venceu o Brasil no Maracanã e foi campeão do mundo. Os uruguaios adoram lembrar disso, sempre com bom humor!",
+     "dos": [
+      "Levar na esportiva",
+      "Falar de futebol com simpatia"
+     ],
+     "donts": [
+      "Ficar bravo com a provocação"
+     ],
+     "next": "start.8"
+    },
+    "start.8": {
+     "type": "choice",
+     "prompt": "Responda:",
+     "options": [
+      {
+       "text": "(risas) ¡Ta, ta! Pero tenemos cinco Copas, ¿eh?",
+       "tone": "good",
+       "fb": "Na esportiva e com \"ta\"! Os uruguaios vão adorar.",
+       "pt": "(risos) Tá, tá! Mas temos cinco Copas, hein?",
+       "lang": "en",
+       "next": "futebol.0"
+      },
+      {
+       "text": "No me gusta el fútbol.",
+       "tone": "ok",
+       "fb": "Tudo bem, mas a conversa acabou ali…",
+       "pt": "Não gosto de futebol.",
+       "lang": "en",
+       "next": "conta.0"
+      }
+     ]
+    },
+    "futebol.0": {
+     "type": "line",
+     "who": "them",
+     "speaker": "Vecino",
+     "en": "¡Jaja, bien ahí! ¿Querés probar el mate?",
+     "pt": "Haha, mandou bem! Quer provar o mate?",
+     "next": "futebol.1"
+    },
+    "futebol.1": {
+     "type": "line",
+     "who": "you",
+     "speaker": "Você",
+     "en": "¡Sí, con mucho gusto!",
+     "pt": "Sim, com muito prazer!",
+     "next": "conta.0"
+    },
+    "conta.0": {
+     "type": "build",
+     "pt": "A conta, por favor. Aceitam cartão?",
+     "en": "La cuenta, por favor. ¿Aceptan tarjeta?",
+     "extra": [
+      "acepta",
+      "plata"
+     ],
+     "next": "conta.1"
+    },
+    "conta.1": {
+     "type": "line",
+     "who": "them",
+     "speaker": "Moza",
+     "en": "Sí. Y con tarjeta extranjera tienen devolución del IVA en restaurantes.",
+     "pt": "Sim. E com cartão estrangeiro vocês têm devolução do imposto nos restaurantes.",
+     "next": "conta.2"
+    },
+    "conta.2": {
+     "type": "explain",
+     "title": "Devolução do IVA",
+     "pt": "No Uruguai, turista que paga com cartão estrangeiro em restaurantes recebe desconto do imposto (IVA). Vale a pena!",
+     "examples": [
+      {
+       "en": "¿Tienen devolución del IVA?",
+       "pt": "Têm devolução do IVA?"
+      }
+     ],
+     "next": "conta.3"
+    },
+    "conta.3": {
+     "type": "end",
+     "ending": "chivito",
+     "title": "Final: chivito e amizade",
+     "pt": "Barriga cheia em Montevidéu! 🥪🇺🇾"
+    }
+   },
+   "island": [
+    "🥪",
+    "🧉"
+   ]
+  },
+  {
+   "id": "c4",
+   "emoji": "🏖️",
+   "title": "Praia em Punta del Este",
+   "titleEn": "Playa en Punta del Este",
+   "scene": {
+    "sky": "day",
+    "items": [
+     [
+      "🏖️",
+      "bob"
+     ],
+     [
+      "☀️",
+      "spin"
+     ],
+     [
+      "✋",
+      "wave"
+     ]
+    ]
+   },
+   "summary": "Playa Brava e Mansa, bañero e protetor solar.",
+   "start": "start.0",
+   "endings": [
+    "praia",
+    "queimado"
+   ],
+   "nodes": {
+    "start.0": {
+     "type": "narration",
+     "pt": "Punta del Este, a praia mais famosa do Uruguai! Lá está a escultura gigante da mão saindo da areia: \"Los Dedos\".",
+     "mood": "talk",
+     "next": "start.1"
+    },
+    "start.1": {
+     "type": "line",
+     "who": "them",
+     "speaker": "Bañero",
+     "en": "¡Buenas! Hoy hay bandera roja en la Brava. Mejor vayan a la Mansa.",
+     "pt": "Olá! Hoje tem bandeira vermelha na Brava. Melhor irem à Mansa.",
+     "next": "start.2"
+    },
+    "start.2": {
+     "type": "explain",
+     "title": "Brava e Mansa",
+     "pt": "Punta del Este tem dois lados: a Playa Brava, de mar aberto e ondas fortes, e a Playa Mansa, de águas calmas. \"Bañero\" é o salva-vidas.",
+     "examples": [
+      {
+       "en": "¿Se puede nadar acá?",
+       "pt": "Pode nadar aqui?"
+      }
+     ],
+     "next": "start.3"
+    },
+    "start.3": {
+     "type": "choice",
+     "prompt": "O que vocês fazem?",
+     "options": [
+      {
+       "text": "Gracias por avisar. Vamos a la Mansa con los chicos.",
+       "tone": "good",
+       "fb": "Sábio! Com crianças, praia calma.",
+       "pt": "Obrigado por avisar. Vamos para a Mansa com as crianças.",
+       "lang": "en",
+       "next": "mansa.0"
+      },
+      {
+       "text": "Ir à Brava mesmo assim para tirar foto na mão",
+       "tone": "ok",
+       "fb": "Foto sim, mas nada de entrar no mar!",
+       "pt": null,
+       "lang": "pt",
+       "next": "dedos.0"
+      }
+     ]
+    },
+    "dedos.0": {
+     "type": "narration",
+     "pt": "Vocês tiram a foto clássica nos Dedos. As crianças querem entrar no mar…",
+     "mood": "talk",
+     "next": "dedos.1"
+    },
+    "dedos.1": {
+     "type": "line",
+     "who": "them",
+     "speaker": "Bañero",
+     "en": "¡Eh! ¡Salgan del agua! ¡Hay corriente!",
+     "pt": "Ei! Saiam da água! Tem correnteza!",
+     "next": "dedos.2"
+    },
+    "dedos.2": {
+     "type": "line",
+     "who": "you",
+     "speaker": "Você",
+     "en": "¡Perdón! Ya salimos.",
+     "pt": "Desculpa! Já estamos saindo.",
+     "next": "mansa.0"
+    },
+    "mansa.0": {
+     "type": "narration",
+     "pt": "Na Mansa, o sol está fortíssimo. Vocês esqueceram o protetor solar!",
+     "mood": "oops",
+     "next": "mansa.1"
+    },
+    "mansa.1": {
+     "type": "gap",
+     "who": "you",
+     "speaker": "Você",
+     "en": "Disculpe, ¿dónde puedo comprar ___ solar?",
+     "answer": "protector",
+     "options": [
+      "protector",
+      "profesor",
+      "proyector",
+      "producto"
+     ],
+     "pt": "Com licença, onde posso comprar protetor solar?",
+     "next": "mansa.2"
+    },
+    "mansa.2": {
+     "type": "line",
+     "who": "them",
+     "speaker": "Vendedor",
+     "en": "Acá mismo tengo. ¿Factor cincuenta?",
+     "pt": "Aqui mesmo eu tenho. Fator cinquenta?",
+     "next": "mansa.3"
+    },
+    "mansa.3": {
+     "type": "choice",
+     "prompt": "Responda:",
+     "options": [
+      {
+       "text": "Sí, el cincuenta para los chicos, por favor.",
+       "tone": "good",
+       "fb": "Perfeito!",
+       "pt": "Sim, o cinquenta para as crianças, por favor.",
+       "lang": "en",
+       "next": "mansa.4"
+      },
+      {
+       "text": "No, no necesitamos.",
+       "tone": "bad",
+       "fb": "Com o sol uruguaio de verão? Cuidado…",
+       "pt": "Não, não precisamos.",
+       "lang": "en",
+       "next": "queimado.0"
+      }
+     ]
+    },
+    "mansa.4": {
+     "type": "end",
+     "ending": "praia",
+     "title": "Final: dia perfeito na praia",
+     "pt": "Sol, mar calmo e protetor solar. ☀️🏖️"
+    },
+    "queimado.0": {
+     "type": "narration",
+     "pt": "No fim do dia, todos estão vermelhos como camarão! 🦐",
+     "mood": "oops",
+     "next": "queimado.1"
+    },
+    "queimado.1": {
+     "type": "build",
+     "pt": "Estamos queimados de sol.",
+     "en": "Estamos quemados por el sol.",
+     "extra": [
+      "quemando",
+      "luna"
+     ],
+     "next": "queimado.2"
+    },
+    "queimado.2": {
+     "type": "end",
+     "ending": "queimado",
+     "title": "Final: vermelhos de sol",
+     "pt": "Amanhã é dia de farmácia…"
+    }
+   },
+   "island": [
+    "🏖️",
+    "✋"
+   ]
+  },
+  {
+   "id": "c5",
+   "emoji": "💊",
+   "title": "Na farmácia",
+   "titleEn": "En la farmacia",
+   "scene": {
+    "sky": "day",
+    "items": [
+     [
+      "💊",
+      "pulse"
+     ],
+     [
+      "🤒",
+      "bob"
+     ],
+     [
+      "🏥",
+      "float"
+     ]
+    ]
+   },
+   "summary": "Sintomas, \"panza\", paracetamol e \"cada seis horas\".",
+   "start": "start.0",
+   "endings": [
+    "farmacia"
+   ],
+   "nodes": {
+    "start.0": {
+     "type": "narration",
+     "pt": "Um dos filhos acordou com dor de barriga e um pouco de febre. Vocês vão à farmácia.",
+     "mood": "talk",
+     "next": "start.1"
+    },
+    "start.1": {
+     "type": "line",
+     "who": "them",
+     "speaker": "Farmacéutica",
+     "en": "Buen día, ¿en qué te puedo ayudar?",
+     "pt": "Bom dia, em que posso te ajudar?",
+     "next": "start.2"
+    },
+    "start.2": {
+     "type": "choice",
+     "prompt": "Explique o problema:",
+     "options": [
+      {
+       "text": "Mi hijo tiene dolor de panza y un poco de fiebre.",
+       "tone": "good",
+       "fb": "Perfeito! \"Panza\" é barriga, bem rioplatense.",
+       "pt": "Meu filho está com dor de barriga e um pouco de febre.",
+       "lang": "en",
+       "next": "start.3"
+      },
+      {
+       "text": "Mi hijo está malo.",
+       "tone": "ok",
+       "fb": "Entende-se, mas diga os sintomas.",
+       "pt": "Meu filho está doente.",
+       "lang": "en",
+       "next": "start.3"
+      }
+     ]
+    },
+    "start.3": {
+     "type": "line",
+     "who": "them",
+     "speaker": "Farmacéutica",
+     "en": "¿Cuántos años tiene? ¿Desde cuándo está así?",
+     "pt": "Quantos anos ele tem? Desde quando está assim?",
+     "next": "start.4"
+    },
+    "start.4": {
+     "type": "gap",
+     "who": "you",
+     "speaker": "Você",
+     "en": "Tiene ocho años. Está así ___ anoche.",
+     "answer": "desde",
+     "options": [
+      "desde",
+      "hasta",
+      "hace",
+      "para"
+     ],
+     "pt": "Tem oito anos. Está assim desde ontem à noite.",
+     "next": "start.5"
+    },
+    "start.5": {
+     "type": "tip",
+     "icon": "💊",
+     "title": "Remédios no exterior",
+     "pt": "Leve o nome do princípio ativo, não da marca: \"paracetamol\", \"ibuprofeno\". Marcas mudam de país para país.",
+     "dos": [
+      "Dizer idade e peso da criança",
+      "Perguntar a dose: \"¿cada cuántas horas?\""
+     ],
+     "donts": [
+      "Dar remédio de adulto para criança"
+     ],
+     "next": "start.6"
+    },
+    "start.6": {
+     "type": "line",
+     "who": "them",
+     "speaker": "Farmacéutica",
+     "en": "Le doy paracetamol en jarabe. Cinco mililitros cada seis horas.",
+     "pt": "Vou te dar paracetamol em xarope. Cinco mililitros a cada seis horas.",
+     "next": "start.7"
+    },
+    "start.7": {
+     "type": "choice",
+     "prompt": "Confirme a dose:",
+     "options": [
+      {
+       "text": "Cinco mililitros cada seis horas. ¿Y si no mejora?",
+       "tone": "good",
+       "fb": "Excelente: repetiu a dose e perguntou o próximo passo.",
+       "pt": "Cinco mililitros a cada seis horas. E se não melhorar?",
+       "lang": "en",
+       "next": "medico.0"
+      },
+      {
+       "text": "Ta, gracias.",
+       "tone": "ok",
+       "fb": "Tudo bem, mas repetir a dose evita erros.",
+       "pt": "Tá, obrigado.",
+       "lang": "en",
+       "next": "fim.0"
+      }
+     ]
+    },
+    "medico.0": {
+     "type": "line",
+     "who": "them",
+     "speaker": "Farmacéutica",
+     "en": "Si no mejora en dos días, vayan a la emergencia del hospital.",
+     "pt": "Se não melhorar em dois dias, vão ao pronto-socorro do hospital.",
+     "next": "medico.1"
+    },
+    "medico.1": {
+     "type": "explain",
+     "title": "Emergencia",
+     "pt": "Pronto-socorro em espanhol é \"emergencia\" ou \"guardia\" (na Argentina). Ambulância: \"ambulancia\".",
+     "examples": [
+      {
+       "en": "¿Dónde queda la emergencia?",
+       "pt": "Onde fica o pronto-socorro?"
+      }
+     ],
+     "next": "fim.0"
+    },
+    "fim.0": {
+     "type": "build",
+     "pt": "Muito obrigado pela ajuda.",
+     "en": "Muchas gracias por la ayuda.",
+     "extra": [
+      "mucho",
+      "ayudar"
+     ],
+     "next": "fim.1"
+    },
+    "fim.1": {
+     "type": "narration",
+     "pt": "No dia seguinte, o pequeno já está correndo na praia de novo! 🏃",
+     "mood": "talk",
+     "next": "fim.2"
+    },
+    "fim.2": {
+     "type": "end",
+     "ending": "farmacia",
+     "title": "Final: tudo resolvido",
+     "pt": "Saúde em dia e vocabulário novo! 💊"
+    }
+   },
+   "island": [
+    "💊",
+    "🤒"
+   ]
+  },
+  {
+   "id": "c6",
+   "emoji": "🥁",
+   "title": "Candombe e despedida",
+   "titleEn": "Candombe y despedida",
+   "scene": {
+    "sky": "night",
+    "items": [
+     [
+      "🥁",
+      "bob"
+     ],
+     [
+      "🌙",
+      "float"
+     ],
+     [
+      "🛫",
+      "fly"
+     ]
+    ]
+   },
+   "summary": "Candombe, \"el paisito\" e a despedida em Carrasco.",
+   "start": "start.0",
+   "endings": [
+    "volta"
+   ],
+   "nodes": {
+    "start.0": {
+     "type": "narration",
+     "pt": "Última noite em Montevidéu, no bairro Sur. Vocês ouvem tambores: é o candombe, ritmo afro-uruguaio patrimônio da humanidade!",
+     "mood": "talk",
+     "next": "start.1"
+    },
+    "start.1": {
+     "type": "line",
+     "who": "them",
+     "speaker": "Tamborilero",
+     "en": "¿Quieren probar el tambor? ¡Vengan!",
+     "pt": "Querem experimentar o tambor? Venham!",
+     "next": "start.2"
+    },
+    "start.2": {
+     "type": "choice",
+     "prompt": "Vocês aceitam?",
+     "options": [
+      {
+       "text": "¡Sí! ¿Cómo se toca?",
+       "tone": "good",
+       "fb": "Ótimo! Curiosidade abre portas.",
+       "pt": "Sim! Como se toca?",
+       "lang": "en",
+       "next": "toca.0"
+      },
+      {
+       "text": "Preferimos mirar, gracias.",
+       "tone": "ok",
+       "fb": "Tudo bem, mas perderam uma experiência e tanto!",
+       "pt": "Preferimos olhar, obrigado.",
+       "lang": "en",
+       "next": "tchau.0"
+      }
+     ]
+    },
+    "toca.0": {
+     "type": "line",
+     "who": "them",
+     "speaker": "Tamborilero",
+     "en": "Mano izquierda abierta, la derecha con el palo. ¡Así! ¡Bien ahí!",
+     "pt": "Mão esquerda aberta, a direita com a baqueta. Assim! Mandou bem!",
+     "next": "toca.1"
+    },
+    "toca.1": {
+     "type": "line",
+     "who": "you",
+     "speaker": "Você",
+     "en": "¡Qué divertido! ¡Me encanta el candombe!",
+     "pt": "Que divertido! Adoro o candombe!",
+     "next": "tchau.0"
+    },
+    "tchau.0": {
+     "type": "narration",
+     "pt": "No dia seguinte, no aeroporto de Carrasco, o Gonzalo do barco aparece para se despedir!",
+     "mood": "talk",
+     "next": "tchau.1"
+    },
+    "tchau.1": {
+     "type": "line",
+     "who": "them",
+     "speaker": "Gonzalo",
+     "en": "¿Y? ¿Qué les pareció el paisito?",
+     "pt": "E aí? O que acharam do paisito?",
+     "next": "tchau.2"
+    },
+    "tchau.2": {
+     "type": "explain",
+     "title": "El paisito",
+     "pt": "Os uruguaios chamam o próprio país, com carinho, de \"el paisito\" (o paisinho).",
+     "examples": [
+      {
+       "en": "Me encanta el paisito.",
+       "pt": "Adoro o paisinho."
+      }
+     ],
+     "next": "tchau.3"
+    },
+    "tchau.3": {
+     "type": "choice",
+     "prompt": "Responda:",
+     "options": [
+      {
+       "text": "¡Nos encantó! La gente es muy amable. Capaz que volvemos el año que viene.",
+       "tone": "good",
+       "fb": "Perfeito! E ainda usou o \"capaz\" uruguaio.",
+       "pt": "Adoramos! O povo é muito gentil. Talvez a gente volte no ano que vem.",
+       "lang": "en",
+       "next": "tchau.4"
+      },
+      {
+       "text": "Bien.",
+       "tone": "ok",
+       "fb": "Hmm, seco para uma despedida.",
+       "pt": "Bem.",
+       "lang": "en",
+       "next": "tchau.4"
+      }
+     ]
+    },
+    "tchau.4": {
+     "type": "build",
+     "pt": "Obrigado por tudo. Até a próxima!",
+     "en": "Gracias por todo. ¡Hasta la próxima!",
+     "extra": [
+      "luego",
+      "nada"
+     ],
+     "next": "tchau.5"
+    },
+    "tchau.5": {
+     "type": "end",
+     "ending": "volta",
+     "title": "Final: hasta la próxima, Uruguay",
+     "pt": "Parabéns! Vocês completaram a Aventura no Uruguai. 🇺🇾✈️🇧🇷 Repita os capítulos para descobrir outros caminhos!"
+    }
+   },
+   "island": [
+    "🥁",
+    "🇧🇷"
+   ]
+  }
+ ],
+ "theme": "rambla",
+ "route": "⛴️ Buenos Aires → Colonia → Montevidéu",
+ "boss": {
+  "name": "O Gaúcho Matrero",
+  "emoji": "🤠",
+  "intro": "O Gaúcho Matrero desafia você no meio do campo uruguaio! Só passa quem fala espanhol de verdade."
+ }
+}

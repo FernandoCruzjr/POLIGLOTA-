@@ -1,0 +1,4474 @@
+{
+ "version": 1,
+ "perDay": 10,
+ "categories": [
+  {
+   "id": "postos",
+   "name": "Grados de la Armada",
+   "emoji": "🎖️",
+   "desc": "Oficiais e praças nas Armadas de Chile, Argentina e Uruguai. A equivalência com a Marinha do Brasil é aproximada; os nomes mudam um pouco de país para país.",
+   "words": [
+    {
+     "id": "es-postos.almirante",
+     "en": "Almirante",
+     "pt": "Almirante de Esquadra",
+     "pron": "al-mi-RAN-te",
+     "ex": "El Almirante va a pasar revista a la escuadra mañana.",
+     "exPt": "O Almirante vai inspecionar a esquadra amanhã."
+    },
+    {
+     "id": "es-postos.vicealmirante",
+     "en": "Vicealmirante",
+     "pt": "Vice-Almirante",
+     "pron": "bi-se-al-mi-RAN-te",
+     "ex": "El Vicealmirante comanda la escuadra.",
+     "exPt": "O Vice-Almirante comanda a esquadra."
+    },
+    {
+     "id": "es-postos.contraalmirante",
+     "en": "Contraalmirante",
+     "pt": "Contra-Almirante (Chile e Argentina também têm \"Comodoro\")",
+     "pron": "kon-tra-al-mi-RAN-te",
+     "ex": "El Contraalmirante viene a bordo.",
+     "exPt": "O Contra-Almirante está vindo a bordo."
+    },
+    {
+     "id": "es-postos.capitan-de-navio",
+     "en": "Capitán de Navío",
+     "pt": "Capitão de Mar e Guerra",
+     "pron": "ka-pi-TAN de na-BI-o",
+     "ex": "El Capitán de Navío está en el puente.",
+     "exPt": "O Comandante (CMG) está no passadiço."
+    },
+    {
+     "id": "es-postos.capitan-de-fragata",
+     "en": "Capitán de Fragata",
+     "pt": "Capitão de Fragata",
+     "pron": "ka-pi-TAN de fra-GA-ta",
+     "ex": "El Capitán de Fragata Silva es el segundo comandante.",
+     "exPt": "O Capitão de Fragata Silva é o imediato."
+    },
+    {
+     "id": "es-postos.capitan-de-corbeta",
+     "en": "Capitán de Corbeta",
+     "pt": "Capitão de Corveta",
+     "pron": "ka-pi-TAN de kor-BE-ta",
+     "ex": "Ella fue ascendida a Capitán de Corbeta.",
+     "exPt": "Ela foi promovida a Capitão de Corveta."
+    },
+    {
+     "id": "es-postos.teniente-de-navio",
+     "en": "Teniente de Navío / Teniente Primero",
+     "pt": "Capitão-Tenente (\"Teniente de Navío\" na Argentina; \"Teniente Primero\" no Chile)",
+     "pron": "te-NIEN-te de na-BI-o / te-NIEN-te pri-ME-ro",
+     "ex": "El Teniente de Navío es el oficial de guardia.",
+     "exPt": "O Capitão-Tenente é o oficial de serviço no convés."
+    },
+    {
+     "id": "es-postos.teniente-de-fragata",
+     "en": "Teniente de Fragata / Teniente Segundo",
+     "pt": "Primeiro-Tenente",
+     "pron": "te-NIEN-te de fra-GA-ta / te-NIEN-te se-GUN-do",
+     "ex": "Él es Teniente de Fragata en el departamento de máquinas.",
+     "exPt": "Ele é Primeiro-Tenente no departamento de máquinas."
+    },
+    {
+     "id": "es-postos.teniente-de-corbeta",
+     "en": "Teniente de Corbeta / Subteniente",
+     "pt": "Segundo-Tenente",
+     "pron": "te-NIEN-te de kor-BE-ta / sub-te-NIEN-te",
+     "ex": "El nuevo subteniente se presentó a bordo hoy.",
+     "exPt": "O novo Segundo-Tenente se apresentou a bordo hoje."
+    },
+    {
+     "id": "es-postos.guardiamarina",
+     "en": "Guardiamarina / Cadete",
+     "pt": "Guarda-Marinha / Aspirante",
+     "pron": "guar-dia-ma-RI-na / ka-DE-te",
+     "ex": "Los guardiamarinas están en su viaje de instrucción.",
+     "exPt": "Os guardas-marinha estão na viagem de instrução."
+    },
+    {
+     "id": "es-postos.suboficial-mayor",
+     "en": "Suboficial Mayor",
+     "pt": "Suboficial",
+     "pron": "su-bo-fi-SIAL ma-SHOR",
+     "ex": "El Suboficial Mayor conoce todos los sistemas de a bordo.",
+     "exPt": "O Suboficial conhece todos os sistemas de bordo."
+    },
+    {
+     "id": "es-postos.suboficial",
+     "en": "Suboficial / Sargento Primero",
+     "pt": "Primeiro-Sargento",
+     "pron": "su-bo-fi-SIAL / sar-RREN-to pri-ME-ro",
+     "ex": "Preséntese al Sargento Primero.",
+     "exPt": "Apresente-se ao Primeiro-Sargento."
+    },
+    {
+     "id": "es-postos.sargento-segundo",
+     "en": "Sargento Segundo",
+     "pt": "Segundo-Sargento",
+     "pron": "sar-RREN-to se-GUN-do",
+     "ex": "El Sargento Segundo dirige el equipo de guardia.",
+     "exPt": "O Segundo-Sargento lidera a equipe de serviço."
+    },
+    {
+     "id": "es-postos.cabo-principal",
+     "en": "Cabo Principal / Cabo Primero",
+     "pt": "Terceiro-Sargento / Cabo graduado",
+     "pron": "KA-bo prin-si-PAL / KA-bo pri-ME-ro",
+     "ex": "Dos cabos están en el radar.",
+     "exPt": "Dois cabos estão no radar."
+    },
+    {
+     "id": "es-postos.cabo",
+     "en": "Cabo",
+     "pt": "Cabo",
+     "pron": "KA-bo",
+     "ex": "El cabo revisó las amarras.",
+     "exPt": "O cabo conferiu as espias."
+    },
+    {
+     "id": "es-postos.marinero",
+     "en": "Marinero",
+     "pt": "Marinheiro",
+     "pron": "ma-ri-NE-ro",
+     "ex": "El marinero está de vigía.",
+     "exPt": "O marinheiro está de vigia."
+    },
+    {
+     "id": "es-postos.grumete",
+     "en": "Grumete",
+     "pt": "Grumete / recruta",
+     "pron": "gru-ME-te",
+     "ex": "Todo grumete aprende a hacer nudos.",
+     "exPt": "Todo grumete aprende a dar nós."
+    },
+    {
+     "id": "es-postos.comandante",
+     "en": "Comandante (del buque)",
+     "pt": "Comandante (do navio)",
+     "pron": "ko-man-DAN-te (del BU-ke)",
+     "ex": "El Comandante quiere un informe cada hora.",
+     "exPt": "O Comandante quer um relatório a cada hora."
+    },
+    {
+     "id": "es-postos.segundo-comandante",
+     "en": "Segundo Comandante",
+     "pt": "Imediato",
+     "pron": "se-GUN-do ko-man-DAN-te",
+     "ex": "Pídale permiso al Segundo Comandante.",
+     "exPt": "Peça permissão ao Imediato."
+    },
+    {
+     "id": "es-postos.oficial-de-guardia",
+     "en": "Oficial de Guardia",
+     "pt": "Oficial de Serviço (no passadiço)",
+     "pron": "o-fi-SIAL de GUAR-dia",
+     "ex": "El Oficial de Guardia tiene la maniobra.",
+     "exPt": "O oficial de serviço está com a manobra."
+    },
+    {
+     "id": "es-postos.jefe-de-estado-mayor",
+     "en": "Jefe de Estado Mayor",
+     "pt": "Chefe do Estado-Maior",
+     "pron": "RRE-fe de es-TA-do ma-SHOR",
+     "ex": "El Jefe de Estado Mayor aprobó el plan.",
+     "exPt": "O Chefe do Estado-Maior aprovou o plano."
+    },
+    {
+     "id": "es-postos.agregado-naval",
+     "en": "Agregado Naval",
+     "pt": "Adido Naval",
+     "pron": "a-gre-GA-do na-BAL",
+     "ex": "El Agregado Naval trabaja en la embajada.",
+     "exPt": "O Adido Naval trabalha na embaixada."
+    }
+   ]
+  },
+  {
+   "id": "navio",
+   "name": "Partes del buque",
+   "emoji": "🚢",
+   "desc": "Onde fica cada coisa a bordo: proa, popa, puente, sala de máquinas…",
+   "words": [
+    {
+     "id": "es-navio.proa",
+     "en": "la proa",
+     "pt": "proa",
+     "pron": "la PRO-a",
+     "ex": "El ancla está en la proa.",
+     "exPt": "A âncora fica na proa."
+    },
+    {
+     "id": "es-navio.popa",
+     "en": "la popa",
+     "pt": "popa",
+     "pron": "la PO-pa",
+     "ex": "La cubierta de vuelo está en la popa.",
+     "exPt": "O convoo fica na popa."
+    },
+    {
+     "id": "es-navio.babor",
+     "en": "babor",
+     "pt": "bombordo",
+     "pron": "ba-BOR",
+     "ex": "¡Contacto por babor!",
+     "exPt": "Contato a bombordo!"
+    },
+    {
+     "id": "es-navio.estribor",
+     "en": "estribor",
+     "pt": "boreste",
+     "pron": "es-tri-BOR",
+     "ex": "Caiga a estribor.",
+     "exPt": "Guinar para boreste."
+    },
+    {
+     "id": "es-navio.puente",
+     "en": "el puente",
+     "pt": "passadiço",
+     "pron": "el PUEN-te",
+     "ex": "El Comandante está en el puente.",
+     "exPt": "O comandante está no passadiço."
+    },
+    {
+     "id": "es-navio.cubierta",
+     "en": "la cubierta",
+     "pt": "convés",
+     "pron": "la ku-BIER-ta",
+     "ex": "¡Toda la dotación a cubierta!",
+     "exPt": "Todos ao convés!"
+    },
+    {
+     "id": "es-navio.cubierta-de-vuelo",
+     "en": "la cubierta de vuelo",
+     "pt": "convoo",
+     "pron": "la ku-BIER-ta de BUE-lo",
+     "ex": "El helicóptero está en la cubierta de vuelo.",
+     "exPt": "O helicóptero está no convoo."
+    },
+    {
+     "id": "es-navio.hangar",
+     "en": "el hangar",
+     "pt": "hangar",
+     "pron": "el an-GAR",
+     "ex": "El helicóptero está en el hangar.",
+     "exPt": "O helicóptero está no hangar."
+    },
+    {
+     "id": "es-navio.casco",
+     "en": "el casco",
+     "pt": "casco",
+     "pron": "el KAS-ko",
+     "ex": "El casco se pintó el mes pasado.",
+     "exPt": "O casco foi pintado mês passado."
+    },
+    {
+     "id": "es-navio.quilla",
+     "en": "la quilla",
+     "pt": "quilha",
+     "pron": "la KI-sha",
+     "ex": "La quilla recorre el fondo del buque.",
+     "exPt": "A quilha corre ao longo do fundo do navio."
+    },
+    {
+     "id": "es-navio.palo",
+     "en": "el palo / el mástil",
+     "pt": "mastro",
+     "pron": "el PA-lo / el MAS-til",
+     "ex": "El radar está en el palo.",
+     "exPt": "O radar fica no mastro."
+    },
+    {
+     "id": "es-navio.sala-de-maquinas",
+     "en": "la sala de máquinas",
+     "pt": "praça de máquinas",
+     "pron": "la SA-la de MA-ki-nas",
+     "ex": "Hay una vía de agua en la sala de máquinas.",
+     "exPt": "Há um vazamento na praça de máquinas."
+    },
+    {
+     "id": "es-navio.cocina",
+     "en": "la cocina",
+     "pt": "cozinha (de bordo)",
+     "pron": "la ko-SI-na",
+     "ex": "El almuerzo está listo en la cocina.",
+     "exPt": "O almoço está pronto na cozinha."
+    },
+    {
+     "id": "es-navio.comedor-de-la-dotacion",
+     "en": "el comedor de la dotación",
+     "pt": "rancho (refeitório das praças)",
+     "pron": "el ko-me-DOR de la do-ta-SION",
+     "ex": "La dotación come en el comedor.",
+     "exPt": "A tripulação come no rancho."
+    },
+    {
+     "id": "es-navio.camara-de-oficiales",
+     "en": "la cámara de oficiales",
+     "pt": "praça-d'armas",
+     "pron": "la KA-ma-ra de o-fi-SIA-les",
+     "ex": "Los oficiales se reúnen en la cámara.",
+     "exPt": "Os oficiais se reúnem na praça-d'armas."
+    },
+    {
+     "id": "es-navio.sollado",
+     "en": "el sollado / las literas",
+     "pt": "alojamento / beliches",
+     "pron": "el so-SHA-do / las li-TE-ras",
+     "ex": "Mi sollado está dos cubiertas más abajo.",
+     "exPt": "Meu alojamento fica dois conveses abaixo."
+    },
+    {
+     "id": "es-navio.bano",
+     "en": "el baño / los servicios",
+     "pt": "banheiro (de bordo)",
+     "pron": "el BA-nho / los ser-BI-sios",
+     "ex": "¿Dónde están los baños?",
+     "exPt": "Onde fica o banheiro?"
+    },
+    {
+     "id": "es-navio.escala",
+     "en": "la escala",
+     "pt": "escada (de bordo)",
+     "pron": "la es-KA-la",
+     "ex": "Use la escala para bajar.",
+     "exPt": "Use a escada para descer."
+    },
+    {
+     "id": "es-navio.escotilla",
+     "en": "la escotilla",
+     "pt": "escotilha",
+     "pron": "la es-ko-TI-sha",
+     "ex": "¡Cierre la escotilla!",
+     "exPt": "Feche a escotilha!"
+    },
+    {
+     "id": "es-navio.mamparo",
+     "en": "el mamparo",
+     "pt": "antepara",
+     "pron": "el mam-PA-ro",
+     "ex": "El mamparo es estanco.",
+     "exPt": "A antepara é estanque."
+    },
+    {
+     "id": "es-navio.compartimiento",
+     "en": "el compartimiento",
+     "pt": "compartimento",
+     "pron": "el kom-par-ti-MIEN-to",
+     "ex": "Selle el compartimiento.",
+     "exPt": "Isole o compartimento."
+    },
+    {
+     "id": "es-navio.planchada",
+     "en": "la planchada",
+     "pt": "prancha de embarque",
+     "pron": "la plan-TCHA-da",
+     "ex": "Espere en la planchada.",
+     "exPt": "Aguarde na prancha."
+    },
+    {
+     "id": "es-navio.alcazar",
+     "en": "el alcázar",
+     "pt": "tombadilho (área de honra)",
+     "pron": "el al-KA-sar",
+     "ex": "Salude al pabellón en el alcázar.",
+     "exPt": "Cumprimente o pavilhão no tombadilho."
+    },
+    {
+     "id": "es-navio.central-de-informacion-de-combate",
+     "en": "la central de información de combate (CIC)",
+     "pt": "centro de operações de combate (COC)",
+     "pron": "la sen-TRAL de in-for-ma-SION de kom-BA-te (SIK)",
+     "ex": "Preséntese en la CIC.",
+     "exPt": "Apresente-se ao COC."
+    },
+    {
+     "id": "es-navio.enfermeria",
+     "en": "la enfermería",
+     "pt": "enfermaria",
+     "pron": "la en-fer-me-RI-a",
+     "ex": "Llévelo a la enfermería.",
+     "exPt": "Leve-o para a enfermaria."
+    },
+    {
+     "id": "es-navio.helice",
+     "en": "la hélice",
+     "pt": "hélice",
+     "pron": "la E-li-se",
+     "ex": "Manténgase lejos de las hélices.",
+     "exPt": "Fique longe das hélices."
+    },
+    {
+     "id": "es-navio.timon",
+     "en": "el timón",
+     "pt": "leme",
+     "pron": "el ti-MON",
+     "ex": "¡El timón no responde!",
+     "exPt": "O leme não está respondendo."
+    }
+   ]
+  },
+  {
+   "id": "meios",
+   "name": "Buques y medios",
+   "emoji": "⚓",
+   "desc": "Tipos de buque, aeronaves e embarcações.",
+   "words": [
+    {
+     "id": "es-meios.buque-de-guerra",
+     "en": "el buque de guerra",
+     "pt": "navio de guerra",
+     "pron": "el BU-ke de GUE-rra",
+     "ex": "Se aproxima un buque de guerra.",
+     "exPt": "Um navio de guerra está se aproximando."
+    },
+    {
+     "id": "es-meios.fragata",
+     "en": "la fragata",
+     "pt": "fragata",
+     "pron": "la fra-GA-ta",
+     "ex": "La fragata escoltó el convoy.",
+     "exPt": "A fragata escoltou o comboio."
+    },
+    {
+     "id": "es-meios.corbeta",
+     "en": "la corbeta",
+     "pt": "corveta",
+     "pron": "la kor-BE-ta",
+     "ex": "La corbeta patrulla la costa.",
+     "exPt": "A corveta patrulha o litoral."
+    },
+    {
+     "id": "es-meios.destructor",
+     "en": "el destructor",
+     "pt": "contratorpedeiro",
+     "pron": "el des-truk-TOR",
+     "ex": "Dos destructores se sumaron al ejercicio.",
+     "exPt": "Dois contratorpedeiros entraram no exercício."
+    },
+    {
+     "id": "es-meios.portaaviones",
+     "en": "el portaaviones",
+     "pt": "porta-aviões",
+     "pron": "el por-ta-a-BIO-nes",
+     "ex": "El portaaviones lanzó sus aviones.",
+     "exPt": "O porta-aviões lançou seus jatos."
+    },
+    {
+     "id": "es-meios.portahelicopteros",
+     "en": "el portahelicópteros",
+     "pt": "porta-helicópteros",
+     "pron": "el por-ta-e-li-KOP-te-ros",
+     "ex": "El portahelicópteros es el buque insignia.",
+     "exPt": "O porta-helicópteros é a capitânia."
+    },
+    {
+     "id": "es-meios.buque-insignia",
+     "en": "el buque insignia",
+     "pt": "navio-capitânia",
+     "pron": "el BU-ke in-SIG-nia",
+     "ex": "El almirante está en el buque insignia.",
+     "exPt": "O almirante está na capitânia."
+    },
+    {
+     "id": "es-meios.submarino",
+     "en": "el submarino",
+     "pt": "submarino",
+     "pron": "el sub-ma-RI-no",
+     "ex": "El submarino se sumergió al amanecer.",
+     "exPt": "O submarino mergulhou ao amanhecer."
+    },
+    {
+     "id": "es-meios.patrullero",
+     "en": "el patrullero",
+     "pt": "navio-patrulha",
+     "pron": "el pa-tru-SHE-ro",
+     "ex": "El patrullero detuvo un pesquero.",
+     "exPt": "O navio-patrulha parou um barco de pesca."
+    },
+    {
+     "id": "es-meios.buque-tanque",
+     "en": "el buque tanque / el petrolero",
+     "pt": "navio-tanque",
+     "pron": "el BU-ke TAN-ke / el pe-tro-LE-ro",
+     "ex": "Vamos a reabastecernos del petrolero.",
+     "exPt": "Vamos reabastecer do navio-tanque."
+    },
+    {
+     "id": "es-meios.buque-de-desembarco",
+     "en": "el buque de desembarco",
+     "pt": "navio de desembarque",
+     "pron": "el BU-ke de de-sem-BAR-ko",
+     "ex": "Los infantes de marina están en el buque de desembarco.",
+     "exPt": "Os fuzileiros estão no navio de desembarque."
+    },
+    {
+     "id": "es-meios.dragaminas",
+     "en": "el dragaminas",
+     "pt": "navio varredor",
+     "pron": "el dra-ga-MI-nas",
+     "ex": "El dragaminas limpió el canal.",
+     "exPt": "O varredor limpou o canal."
+    },
+    {
+     "id": "es-meios.buque-hidrografico",
+     "en": "el buque hidrográfico",
+     "pt": "navio hidrográfico",
+     "pron": "el BU-ke i-dro-GRA-fi-ko",
+     "ex": "El buque hidrográfico hace mapas del fondo del mar.",
+     "exPt": "O navio hidrográfico mapeia o fundo do mar."
+    },
+    {
+     "id": "es-meios.remolcador",
+     "en": "el remolcador",
+     "pt": "rebocador",
+     "pron": "el rre-mol-ka-DOR",
+     "ex": "Dos remolcadores nos ayudaron a atracar.",
+     "exPt": "Dois rebocadores nos ajudaram a atracar."
+    },
+    {
+     "id": "es-meios.bote-semirrigido",
+     "en": "el bote semirrígido",
+     "pt": "bote semirrígido",
+     "pron": "el BO-te se-mi-RRI-rri-do",
+     "ex": "¡Arríen el semirrígido!",
+     "exPt": "Arriar o semirrígido!"
+    },
+    {
+     "id": "es-meios.helicoptero",
+     "en": "el helicóptero",
+     "pt": "helicóptero",
+     "pron": "el e-li-KOP-te-ro",
+     "ex": "El helicóptero está listo para despegar.",
+     "exPt": "O helicóptero está pronto para decolar."
+    },
+    {
+     "id": "es-meios.avion-de-patrulla-maritima",
+     "en": "el avión de patrulla marítima",
+     "pt": "aeronave de patrulha marítima",
+     "pron": "el a-BION de pa-TRU-sha ma-RI-ti-ma",
+     "ex": "Un avión de patrulla marítima avistó el buque.",
+     "exPt": "Uma aeronave de patrulha avistou a embarcação."
+    },
+    {
+     "id": "es-meios.grupo-de-tarea",
+     "en": "el grupo de tarea",
+     "pt": "grupo-tarefa",
+     "pron": "el GRU-po de ta-RE-a",
+     "ex": "Nuestro grupo de tarea zarpa a las 0600.",
+     "exPt": "Nosso grupo-tarefa suspende às 06h00."
+    },
+    {
+     "id": "es-meios.escuadra",
+     "en": "la escuadra / la flota",
+     "pt": "esquadra / frota",
+     "pron": "la es-KUA-dra / la FLO-ta",
+     "ex": "La escuadra está en puerto.",
+     "exPt": "A esquadra está no porto."
+    },
+    {
+     "id": "es-meios.buque-mercante",
+     "en": "el buque mercante",
+     "pt": "navio mercante",
+     "pron": "el BU-ke mer-KAN-te",
+     "ex": "Un buque mercante cruza por la proa.",
+     "exPt": "Um navio mercante está cruzando pela proa."
+    }
+   ]
+  },
+  {
+   "id": "ordens",
+   "name": "Órdenes y voces de mando",
+   "emoji": "📣",
+   "desc": "As vozes de mando que se ouvem a bordo.",
+   "words": [
+    {
+     "id": "es-ordens.toda-la-dotacion",
+     "en": "¡Toda la dotación!",
+     "pt": "Toda a tripulação / guarnição",
+     "pron": "TO-da la do-ta-SION!",
+     "ex": "¡Toda la dotación a sus puestos de combate!",
+     "exPt": "Toda a guarnição, guarnecer postos de combate!"
+    },
+    {
+     "id": "es-ordens.cubrir-puestos",
+     "en": "¡Cubrir puestos!",
+     "pt": "Guarnecer os postos",
+     "pron": "ku-BRIR PUES-tos!",
+     "ex": "Cubran puestos de maniobra para salir a la mar.",
+     "exPt": "Guarnecer os postos de suspender e fundear."
+    },
+    {
+     "id": "es-ordens.zafarrancho-de-combate",
+     "en": "¡Zafarrancho de combate!",
+     "pt": "Postos de combate!",
+     "pron": "sa-fa-RRAN-tcho de kom-BA-te!",
+     "ex": "¡Zafarrancho de combate, zafarrancho de combate!",
+     "exPt": "Postos de combate, postos de combate!"
+    },
+    {
+     "id": "es-ordens.sin-efecto",
+     "en": "¡Sin efecto!",
+     "pt": "Cancela! / Desconsidere",
+     "pron": "sin e-FEK-to!",
+     "ex": "¡Sin efecto la orden!",
+     "exPt": "Cancela essa ordem!"
+    },
+    {
+     "id": "es-ordens.a-la-orden-mi-comandante",
+     "en": "¡A la orden, mi Comandante!",
+     "pt": "Sim, senhor! (entendido e cumprido)",
+     "pron": "a la OR-den, mi ko-man-DAN-te!",
+     "ex": "A la orden. Cayendo a estribor.",
+     "exPt": "Sim, senhor. Guinando para boreste."
+    },
+    {
+     "id": "es-ordens.continuen",
+     "en": "¡Continúen!",
+     "pt": "Prossiga / continuem",
+     "pron": "kon-ti-NU-en!",
+     "ex": "Continúen con su trabajo.",
+     "exPt": "Continuem com o trabalho."
+    },
+    {
+     "id": "es-ordens.listos-para",
+     "en": "¡Listos para…! / En espera",
+     "pt": "Aguardar / preparar",
+     "pron": "LIS-tos PA-ra…! / en es-PE-ra",
+     "ex": "Listos para recibir el cabo.",
+     "exPt": "Preparar para receber a espia."
+    },
+    {
+     "id": "es-ordens.asegurar",
+     "en": "¡Asegurar! / Retirarse de…",
+     "pt": "Encerrar / fixar / dispensar",
+     "pron": "a-se-gu-RAR! / rre-ti-RAR-se de…",
+     "ex": "Retirarse de zafarrancho de combate.",
+     "exPt": "Desguarnecer postos de combate."
+    },
+    {
+     "id": "es-ordens.ejecute",
+     "en": "¡Ejecute!",
+     "pt": "Execute / faça-se",
+     "pron": "e-rre-KU-te!",
+     "ex": "Rumbo dos-siete-cero. ¡Ejecute!",
+     "exPt": "Rumo dois-sete-zero. Execute."
+    },
+    {
+     "id": "es-ordens.atencion",
+     "en": "¡Atención! / ¡Firmes!",
+     "pt": "Sentido! (alguém importante chegou)",
+     "pron": "a-ten-SION! / FIR-mes!",
+     "ex": "¡Firmes! Llegó el Comandante.",
+     "exPt": "Sentido! O Comandante chegou."
+    },
+    {
+     "id": "es-ordens.descanso",
+     "en": "¡Descanso!",
+     "pt": "Descansar / à vontade",
+     "pron": "des-KAN-so!",
+     "ex": "Descanso, señores.",
+     "exPt": "À vontade, pessoal."
+    },
+    {
+     "id": "es-ordens.a-formar",
+     "en": "¡A formar!",
+     "pt": "Entrar em forma",
+     "pron": "a for-MAR!",
+     "ex": "A formar en la cubierta de vuelo.",
+     "exPt": "Entrar em forma no convoo."
+    },
+    {
+     "id": "es-ordens.rompan-filas",
+     "en": "¡Rompan filas!",
+     "pt": "Dispensados / fora de forma",
+     "pron": "RROM-pan FI-las!",
+     "ex": "Gracias, equipo. ¡Rompan filas!",
+     "exPt": "Obrigado, equipe. Dispensados."
+    },
+    {
+     "id": "es-ordens.presentarse-a",
+     "en": "Presentarse a",
+     "pt": "Apresentar-se a",
+     "pron": "pre-sen-TAR-se a",
+     "ex": "Preséntese al Segundo Comandante de inmediato.",
+     "exPt": "Apresente-se ao Imediato imediatamente."
+    },
+    {
+     "id": "es-ordens.permiso-para-subir-a-bordo",
+     "en": "¿Permiso para subir a bordo?",
+     "pt": "Permissão para embarcar?",
+     "pron": "per-MI-so PA-ra su-BIR a BOR-do?",
+     "ex": "¿Permiso para subir a bordo, mi Comandante?",
+     "exPt": "Permissão para embarcar, senhor?"
+    },
+    {
+     "id": "es-ordens.permiso-concedido",
+     "en": "Permiso concedido",
+     "pt": "Permissão concedida",
+     "pron": "per-MI-so kon-se-DI-do",
+     "ex": "Permiso concedido. Bienvenido a bordo.",
+     "exPt": "Permissão concedida. Bem-vindo a bordo."
+    },
+    {
+     "id": "es-ordens.atencion-a-bordo",
+     "en": "¡Atención a bordo!",
+     "pt": "Atenção a bordo (anúncio)",
+     "pron": "a-ten-SION a BOR-do!",
+     "ex": "Atención a bordo: el buque zarpa a las 0800.",
+     "exPt": "Atenção: o navio suspenderá às 08h00."
+    },
+    {
+     "id": "es-ordens.despejar-la-cubierta",
+     "en": "Despejar la cubierta",
+     "pt": "Liberar o convés",
+     "pron": "des-pe-RRAR la ku-BIER-ta",
+     "ex": "Despejen la cubierta para operaciones aéreas.",
+     "exPt": "Liberar o convés para operações aéreas."
+    },
+    {
+     "id": "es-ordens.a-la-carrera",
+     "en": "¡A la carrera!",
+     "pt": "Rápido! / Correndo!",
+     "pron": "a la ka-RRE-ra!",
+     "ex": "¡Traigan la manguera, a la carrera!",
+     "exPt": "Tragam a mangueira, rápido!"
+    },
+    {
+     "id": "es-ordens.muy-bien",
+     "en": "Muy bien",
+     "pt": "Muito bem (ciente; dito pelo superior)",
+     "pron": "mui BIEN",
+     "ex": "Muy bien. Continúe.",
+     "exPt": "Ciente. Prossiga."
+    }
+   ]
+  },
+  {
+   "id": "radio",
+   "name": "Comunicaciones radiales",
+   "emoji": "📻",
+   "desc": "Palavras de procedimento usadas no VHF em espanhol. Muitas marinhas usam também as do inglês.",
+   "words": [
+    {
+     "id": "es-radio.cambio",
+     "en": "Cambio",
+     "pt": "Câmbio (sua vez de falar)",
+     "pron": "KAM-bio",
+     "ex": "Solicito sus intenciones, cambio.",
+     "exPt": "Solicito suas intenções, câmbio."
+    },
+    {
+     "id": "es-radio.fuera",
+     "en": "Fuera / Corto",
+     "pt": "Fim de transmissão (\"cambio y fuera\" é comum, mas o correto é um OU outro)",
+     "pron": "FUE-ra / KOR-to",
+     "ex": "Gracias por su cooperación, fuera.",
+     "exPt": "Obrigado pela cooperação, fim."
+    },
+    {
+     "id": "es-radio.recibido",
+     "en": "Recibido / Copiado",
+     "pt": "Recebido / entendido (\"copiado\" é muito usado no Cone Sul)",
+     "pron": "rre-si-BI-do / ko-PIA-do",
+     "ex": "Recibido, me mantendré alejado.",
+     "exPt": "Entendido, vou me manter afastado."
+    },
+    {
+     "id": "es-radio.recibido-cumplire",
+     "en": "Recibido, cumpliré",
+     "pt": "Entendido e cumprirei (wilco)",
+     "pron": "rre-si-BI-do, kum-pli-RE",
+     "ex": "Recibido, cumpliré. Cayendo a estribor.",
+     "exPt": "Entendido, cumprirei; guinando para boreste."
+    },
+    {
+     "id": "es-radio.repita",
+     "en": "Repita",
+     "pt": "Repita",
+     "pron": "rre-PI-ta",
+     "ex": "Repita su último mensaje, cambio.",
+     "exPt": "Repita a última mensagem, câmbio."
+    },
+    {
+     "id": "es-radio.repito",
+     "en": "Repito",
+     "pt": "Repito",
+     "pron": "rre-PI-to",
+     "ex": "Repito: manténgase alejado de mi proa.",
+     "exPt": "Repito: mantenha-se afastado da minha proa."
+    },
+    {
+     "id": "es-radio.espere",
+     "en": "Espere",
+     "pt": "Aguarde (pausa curta)",
+     "pron": "es-PE-re",
+     "ex": "Espere, fuera.",
+     "exPt": "Aguarde, fim."
+    },
+    {
+     "id": "es-radio.afirmativo",
+     "en": "Afirmativo",
+     "pt": "Afirmativo / sim",
+     "pron": "a-fir-ma-TI-bo",
+     "ex": "Afirmativo, estamos listos.",
+     "exPt": "Afirmativo, estamos prontos."
+    },
+    {
+     "id": "es-radio.negativo",
+     "en": "Negativo",
+     "pt": "Negativo / não",
+     "pron": "ne-ga-TI-bo",
+     "ex": "Negativo, no podemos cumplir.",
+     "exPt": "Negativo, não podemos cumprir."
+    },
+    {
+     "id": "es-radio.correccion",
+     "en": "Corrección",
+     "pt": "Correção",
+     "pron": "ko-rrek-SION",
+     "ex": "Velocidad quince nudos, corrección, doce nudos.",
+     "exPt": "Velocidade quinze nós, correção, doze nós."
+    },
+    {
+     "id": "es-radio.prueba-de-radio",
+     "en": "Prueba de radio",
+     "pt": "Teste de rádio",
+     "pron": "PRUE-ba de RRA-dio",
+     "ex": "Prueba de radio, ¿cómo me copia?",
+     "exPt": "Teste de rádio, como me recebe?"
+    },
+    {
+     "id": "es-radio.fuerte-y-claro",
+     "en": "Fuerte y claro",
+     "pt": "Alto e claro (recebo bem)",
+     "pron": "FUER-te i KLA-ro",
+     "ex": "Lo copio fuerte y claro.",
+     "exPt": "Recebo você alto e claro."
+    },
+    {
+     "id": "es-radio.separacion",
+     "en": "Separación",
+     "pt": "Separação (pausa entre partes)",
+     "pron": "se-pa-ra-SION",
+     "ex": "Mensaje uno, separación, mensaje dos.",
+     "exPt": "Mensagem um, separação, mensagem dois."
+    },
+    {
+     "id": "es-radio.aqui",
+     "en": "Aquí / Le habla",
+     "pt": "Aqui é (identificação)",
+     "pron": "a-KI / le A-bla",
+     "ex": "Buque de guerra brasileño, aquí buque de guerra chileno.",
+     "exPt": "Navio de guerra brasileiro, aqui é o navio chileno."
+    },
+    {
+     "id": "es-radio.mayday",
+     "en": "Mayday",
+     "pt": "Socorro (perigo grave e iminente)",
+     "pron": "mai-DAI",
+     "ex": "¡Mayday, mayday, mayday!",
+     "exPt": "Socorro, socorro, socorro!"
+    },
+    {
+     "id": "es-radio.pan-pan",
+     "en": "Pan-pan",
+     "pt": "Urgência",
+     "pron": "PAN PAN",
+     "ex": "Pan-pan, tenemos una emergencia médica.",
+     "exPt": "Urgência, temos uma emergência médica."
+    },
+    {
+     "id": "es-radio.seguridad",
+     "en": "Seguridad (Sécurité)",
+     "pt": "Segurança (aviso de navegação)",
+     "pron": "se-gu-ri-DAD (SE-ku-ri-te)",
+     "ex": "Sécurité: contenedor a la deriva en posición…",
+     "exPt": "Segurança: contêiner à deriva na posição…"
+    },
+    {
+     "id": "es-radio.canal-uno-seis",
+     "en": "Canal uno-seis",
+     "pt": "Canal 16 (chamada e socorro)",
+     "pron": "ka-NAL U-no SEIS",
+     "ex": "Llámelos por el canal uno-seis.",
+     "exPt": "Chame-os no canal 16."
+    },
+    {
+     "id": "es-radio.pase-al-canal",
+     "en": "Pase al canal…",
+     "pt": "Mudar para o canal…",
+     "pron": "PA-se al ka-NAL…",
+     "ex": "Pase al canal siete-dos.",
+     "exPt": "Mude para o canal 72."
+    },
+    {
+     "id": "es-radio.solicito-sus-intenciones",
+     "en": "Solicito sus intenciones",
+     "pt": "Solicito suas intenções",
+     "pron": "so-li-SI-to sus in-ten-SIO-nes",
+     "ex": "Buque desconocido, solicito sus intenciones, cambio.",
+     "exPt": "Embarcação desconhecida, solicito suas intenções, câmbio."
+    },
+    {
+     "id": "es-radio.como-me-copia",
+     "en": "¿Cómo me copia?",
+     "pt": "Como me recebe?",
+     "pron": "KO-mo me KO-pia?",
+     "ex": "Prueba de radio, ¿cómo me copia?",
+     "exPt": "Teste de rádio, como me recebe?"
+    }
+   ]
+  },
+  {
+   "id": "alfabeto",
+   "name": "Alfabeto fonético y números",
+   "emoji": "🔤",
+   "desc": "Soletrar no rádio como a OTAN/OACI. Os nomes das letras são os mesmos em todas as marinhas; os números se falam algarismo por algarismo.",
+   "words": [
+    {
+     "id": "es-alfabeto.alfa",
+     "en": "Alfa",
+     "pt": "A",
+     "pron": "AL-fa",
+     "ex": "Alfa, Bravo, Charlie.",
+     "exPt": "A, B, C."
+    },
+    {
+     "id": "es-alfabeto.bravo",
+     "en": "Bravo",
+     "pt": "B",
+     "pron": "BRA-bo",
+     "ex": "Bravo Zulu: ¡bien hecho!",
+     "exPt": "Bravo Zulu: muito bem!"
+    },
+    {
+     "id": "es-alfabeto.charlie",
+     "en": "Charlie",
+     "pt": "C",
+     "pron": "TCHAR-lie",
+     "ex": "Charlie Charlie significa correcto.",
+     "exPt": "Charlie Charlie significa correto."
+    },
+    {
+     "id": "es-alfabeto.delta",
+     "en": "Delta",
+     "pt": "D",
+     "pron": "DEL-ta",
+     "ex": "Deletree: Delta, Echo…",
+     "exPt": "Soletre: D, E…"
+    },
+    {
+     "id": "es-alfabeto.echo",
+     "en": "Echo",
+     "pt": "E",
+     "pron": "E-tcho",
+     "ex": "Echo, Foxtrot, Golf.",
+     "exPt": "E, F, G."
+    },
+    {
+     "id": "es-alfabeto.foxtrot",
+     "en": "Foxtrot",
+     "pt": "F",
+     "pron": "foks-TROT",
+     "ex": "Foxtrot es la letra F.",
+     "exPt": "Foxtrot é a letra F."
+    },
+    {
+     "id": "es-alfabeto.golf",
+     "en": "Golf",
+     "pt": "G",
+     "pron": "GOLF",
+     "ex": "Golf, Hotel, India.",
+     "exPt": "G, H, I."
+    },
+    {
+     "id": "es-alfabeto.hotel",
+     "en": "Hotel",
+     "pt": "H",
+     "pron": "o-TEL",
+     "ex": "Hotel es la letra H.",
+     "exPt": "Hotel é a letra H."
+    },
+    {
+     "id": "es-alfabeto.india",
+     "en": "India",
+     "pt": "I",
+     "pron": "IN-dia",
+     "ex": "India, Juliett, Kilo.",
+     "exPt": "I, J, K."
+    },
+    {
+     "id": "es-alfabeto.juliett",
+     "en": "Juliett",
+     "pt": "J",
+     "pron": "rru-LIETT",
+     "ex": "Juliett es la letra J.",
+     "exPt": "Juliett é a letra J."
+    },
+    {
+     "id": "es-alfabeto.kilo",
+     "en": "Kilo",
+     "pt": "K",
+     "pron": "KI-lo",
+     "ex": "Kilo, Lima, Mike.",
+     "exPt": "K, L, M."
+    },
+    {
+     "id": "es-alfabeto.lima",
+     "en": "Lima",
+     "pt": "L",
+     "pron": "LI-ma",
+     "ex": "Lima es la letra L.",
+     "exPt": "Lima é a letra L."
+    },
+    {
+     "id": "es-alfabeto.mike",
+     "en": "Mike",
+     "pt": "M",
+     "pron": "MI-ke",
+     "ex": "Mike, November, Oscar.",
+     "exPt": "M, N, O."
+    },
+    {
+     "id": "es-alfabeto.november",
+     "en": "November",
+     "pt": "N",
+     "pron": "no-bem-BER",
+     "ex": "November es la letra N.",
+     "exPt": "November é a letra N."
+    },
+    {
+     "id": "es-alfabeto.oscar",
+     "en": "Oscar",
+     "pt": "O",
+     "pron": "os-KAR",
+     "ex": "La bandera Oscar significa hombre al agua.",
+     "exPt": "A bandeira Oscar significa homem ao mar."
+    },
+    {
+     "id": "es-alfabeto.papa",
+     "en": "Papa",
+     "pt": "P",
+     "pron": "PA-pa",
+     "ex": "Papa, Quebec, Romeo.",
+     "exPt": "P, Q, R."
+    },
+    {
+     "id": "es-alfabeto.quebec",
+     "en": "Quebec",
+     "pt": "Q",
+     "pron": "ke-BEK",
+     "ex": "Quebec es la letra Q.",
+     "exPt": "Quebec é a letra Q."
+    },
+    {
+     "id": "es-alfabeto.romeo",
+     "en": "Romeo",
+     "pt": "R",
+     "pron": "rro-ME-o",
+     "ex": "Romeo, Sierra, Tango.",
+     "exPt": "R, S, T."
+    },
+    {
+     "id": "es-alfabeto.sierra",
+     "en": "Sierra",
+     "pt": "S",
+     "pron": "SIE-rra",
+     "ex": "Sierra es la letra S.",
+     "exPt": "Sierra é a letra S."
+    },
+    {
+     "id": "es-alfabeto.tango",
+     "en": "Tango",
+     "pt": "T",
+     "pron": "TAN-go",
+     "ex": "Tango es la letra T.",
+     "exPt": "Tango é a letra T."
+    },
+    {
+     "id": "es-alfabeto.uniform",
+     "en": "Uniform",
+     "pt": "U",
+     "pron": "u-ni-FORM",
+     "ex": "Uniform, Victor, Whiskey.",
+     "exPt": "U, V, W."
+    },
+    {
+     "id": "es-alfabeto.victor",
+     "en": "Victor",
+     "pt": "V",
+     "pron": "bik-TOR",
+     "ex": "Victor es la letra V.",
+     "exPt": "Victor é a letra V."
+    },
+    {
+     "id": "es-alfabeto.whiskey",
+     "en": "Whiskey",
+     "pt": "W",
+     "pron": "uis-KEI",
+     "ex": "Whiskey es la letra W.",
+     "exPt": "Whiskey é a letra W."
+    },
+    {
+     "id": "es-alfabeto.x-ray",
+     "en": "X-ray",
+     "pt": "X",
+     "pron": "KS RRAI",
+     "ex": "X-ray, Yankee, Zulu.",
+     "exPt": "X, Y, Z."
+    },
+    {
+     "id": "es-alfabeto.yankee",
+     "en": "Yankee",
+     "pt": "Y",
+     "pron": "shan-KE-e",
+     "ex": "Yankee es la letra Y.",
+     "exPt": "Yankee é a letra Y."
+    },
+    {
+     "id": "es-alfabeto.zulu",
+     "en": "Zulu",
+     "pt": "Z (e hora UTC)",
+     "pron": "SU-lu",
+     "ex": "La reunión es a las 1400 Zulu.",
+     "exPt": "A reunião é às 14h00 UTC."
+    },
+    {
+     "id": "es-alfabeto.nueve",
+     "en": "nueve",
+     "pt": "nove (no rádio)",
+     "pron": "NUE-be",
+     "ex": "Rumbo uno-nueve-cero.",
+     "exPt": "Rumo um-nove-zero."
+    },
+    {
+     "id": "es-alfabeto.tres",
+     "en": "tres",
+     "pt": "três (no rádio)",
+     "pron": "TRES",
+     "ex": "Velocidad tres-cero nudos.",
+     "exPt": "Velocidade trinta nós."
+    },
+    {
+     "id": "es-alfabeto.cinco",
+     "en": "cinco",
+     "pt": "cinco (no rádio)",
+     "pron": "SIN-ko",
+     "ex": "Canal cinco.",
+     "exPt": "Canal cinco."
+    },
+    {
+     "id": "es-alfabeto.cero-ocho-cero-cero",
+     "en": "cero ocho cero cero",
+     "pt": "08h00 (horário militar)",
+     "pron": "SE-ro O-tcho SE-ro SE-ro",
+     "ex": "Formación a las cero ocho cero cero.",
+     "exPt": "Formatura às 08h00."
+    }
+   ]
+  },
+  {
+   "id": "navegacao",
+   "name": "Navegación y maniobra",
+   "emoji": "🧭",
+   "desc": "Rumo, velocidade, posição e as ordens de timón e máquinas.",
+   "words": [
+    {
+     "id": "es-navegacao.rumbo",
+     "en": "el rumbo",
+     "pt": "rumo",
+     "pron": "el RRUM-bo",
+     "ex": "Gobierne al rumbo cero-nueve-cero.",
+     "exPt": "Governe no rumo zero-nove-zero."
+    },
+    {
+     "id": "es-navegacao.proa",
+     "en": "la proa (dirección)",
+     "pt": "proa (direção para onde aponta)",
+     "pron": "la PRO-a (di-rek-SION)",
+     "ex": "Nuestra proa es norte.",
+     "exPt": "Nossa proa é norte."
+    },
+    {
+     "id": "es-navegacao.marcacion",
+     "en": "la marcación",
+     "pt": "marcação",
+     "pron": "la mar-ka-SION",
+     "ex": "Contacto en marcación dos-dos-cinco.",
+     "exPt": "Contato na marcação dois-dois-cinco."
+    },
+    {
+     "id": "es-navegacao.distancia",
+     "en": "la distancia",
+     "pt": "distância",
+     "pron": "la dis-TAN-sia",
+     "ex": "Distancia cinco millas.",
+     "exPt": "Distância cinco milhas."
+    },
+    {
+     "id": "es-navegacao.nudo",
+     "en": "el nudo",
+     "pt": "nó (velocidade)",
+     "pron": "el NU-do",
+     "ex": "Navegamos a quince nudos.",
+     "exPt": "Estamos a quinze nós."
+    },
+    {
+     "id": "es-navegacao.milla-nautica",
+     "en": "la milla náutica",
+     "pt": "milha náutica",
+     "pron": "la MI-sha NAU-ti-ka",
+     "ex": "El puerto está a veinte millas náuticas.",
+     "exPt": "O porto está a vinte milhas náuticas."
+    },
+    {
+     "id": "es-navegacao.latitud",
+     "en": "la latitud",
+     "pt": "latitude",
+     "pron": "la la-ti-TUD",
+     "ex": "Latitud veintidós grados sur.",
+     "exPt": "Latitude vinte e dois graus sul."
+    },
+    {
+     "id": "es-navegacao.longitud",
+     "en": "la longitud",
+     "pt": "longitude",
+     "pron": "la lon-rri-TUD",
+     "ex": "Longitud cuarenta y tres grados oeste.",
+     "exPt": "Longitude quarenta e três graus oeste."
+    },
+    {
+     "id": "es-navegacao.timon-a-estribor",
+     "en": "Timón a estribor",
+     "pt": "Leme a boreste",
+     "pron": "ti-MON a es-tri-BOR",
+     "ex": "Timón a estribor, a rumbo uno-ocho-cero.",
+     "exPt": "Leme a boreste, marcar rumo um-oito-zero."
+    },
+    {
+     "id": "es-navegacao.todo-el-timon-a-babor",
+     "en": "Todo el timón a babor",
+     "pt": "Leme todo a bombordo",
+     "pron": "TO-do el ti-MON a ba-BOR",
+     "ex": "¡Todo el timón a babor!",
+     "exPt": "Leme todo a bombordo!"
+    },
+    {
+     "id": "es-navegacao.timon-a-la-via",
+     "en": "Timón a la vía",
+     "pt": "Leme a meio",
+     "pron": "ti-MON a la BI-a",
+     "ex": "Timón a la vía.",
+     "exPt": "Leme a meio."
+    },
+    {
+     "id": "es-navegacao.asi-como-va",
+     "en": "Así como va",
+     "pt": "Assim como está (manter a proa)",
+     "pron": "a-SI KO-mo BA",
+     "ex": "Así como va.",
+     "exPt": "Manter assim."
+    },
+    {
+     "id": "es-navegacao.avante-toda",
+     "en": "Avante toda",
+     "pt": "Toda força avante",
+     "pron": "a-BAN-te TO-da",
+     "ex": "¡Avante toda!",
+     "exPt": "Toda força avante!"
+    },
+    {
+     "id": "es-navegacao.parar-maquinas",
+     "en": "Parar máquinas",
+     "pt": "Parar máquinas",
+     "pron": "pa-RAR MA-ki-nas",
+     "ex": "¡Parar máquinas!",
+     "exPt": "Parar máquinas!"
+    },
+    {
+     "id": "es-navegacao.atras-despacio",
+     "en": "Atrás despacio",
+     "pt": "Atrás devagar (1/3)",
+     "pron": "a-TRAS des-PA-sio",
+     "ex": "Atrás despacio.",
+     "exPt": "Máquinas atrás um terço."
+    },
+    {
+     "id": "es-navegacao.navegando",
+     "en": "navegando / en navegación",
+     "pt": "em movimento (suspenso)",
+     "pron": "na-be-GAN-do / en na-be-ga-SION",
+     "ex": "El buque está navegando.",
+     "exPt": "O navio está navegando."
+    },
+    {
+     "id": "es-navegacao.fondear",
+     "en": "fondear",
+     "pt": "fundear",
+     "pron": "fon-de-AR",
+     "ex": "Vamos a fondear en la bahía.",
+     "exPt": "Vamos fundear na baía."
+    },
+    {
+     "id": "es-navegacao.levar-anclas",
+     "en": "levar anclas",
+     "pt": "suspender (levantar âncora)",
+     "pron": "le-BAR AN-klas",
+     "ex": "Levamos anclas al amanecer.",
+     "exPt": "Suspender ao amanhecer."
+    },
+    {
+     "id": "es-navegacao.atracar",
+     "en": "atracar / amarrar",
+     "pt": "atracar / amarrar",
+     "pron": "a-tra-KAR / a-ma-RRAR",
+     "ex": "Vamos a atracar en el muelle tres.",
+     "exPt": "Vamos atracar no cais três."
+    },
+    {
+     "id": "es-navegacao.punto-de-maxima-aproximacion",
+     "en": "el punto de máxima aproximación (CPA)",
+     "pt": "ponto de máxima aproximação",
+     "pron": "el PUN-to de MAK-si-ma a-prok-si-ma-SION (KPA)",
+     "ex": "El CPA es de media milla. ¡Demasiado cerca!",
+     "exPt": "O CPA é meia milha. Perto demais!"
+    },
+    {
+     "id": "es-navegacao.carta-nautica",
+     "en": "la carta náutica",
+     "pt": "carta náutica",
+     "pron": "la KAR-ta NAU-ti-ka",
+     "ex": "Sitúe nuestra posición en la carta.",
+     "exPt": "Plote nossa posição na carta."
+    },
+    {
+     "id": "es-navegacao.navegacion-por-estima",
+     "en": "la navegación por estima",
+     "pt": "navegação estimada",
+     "pron": "la na-be-ga-SION por es-TI-ma",
+     "ex": "Sin GPS, use navegación por estima.",
+     "exPt": "Sem GPS, use navegação estimada."
+    }
+   ]
+  },
+  {
+   "id": "marinharia",
+   "name": "Marinería",
+   "emoji": "🪢",
+   "desc": "Cabos, nós, amarração e faina de convés.",
+   "words": [
+    {
+     "id": "es-marinharia.cabo",
+     "en": "el cabo",
+     "pt": "cabo / espia",
+     "pron": "el KA-bo",
+     "ex": "Pase el cabo al muelle.",
+     "exPt": "Passe a espia para o cais."
+    },
+    {
+     "id": "es-marinharia.amarra",
+     "en": "la amarra / la espía",
+     "pt": "espia de amarração",
+     "pron": "la a-MA-rra / la es-PI-a",
+     "ex": "Doblen las amarras.",
+     "exPt": "Dobrar as espias."
+    },
+    {
+     "id": "es-marinharia.guia",
+     "en": "la guía",
+     "pt": "retinida",
+     "pron": "la GUI-a",
+     "ex": "¡Tire la guía!",
+     "exPt": "Lance a retinida!"
+    },
+    {
+     "id": "es-marinharia.nudo",
+     "en": "el nudo",
+     "pt": "nó (de marinheiro)",
+     "pron": "el NU-do",
+     "ex": "Haga un as de guía.",
+     "exPt": "Dê um nó de lais de guia."
+    },
+    {
+     "id": "es-marinharia.as-de-guia",
+     "en": "el as de guía",
+     "pt": "lais de guia",
+     "pron": "el AS de GUI-a",
+     "ex": "El as de guía nunca se corre.",
+     "exPt": "O lais de guia nunca corre."
+    },
+    {
+     "id": "es-marinharia.bita",
+     "en": "la bita",
+     "pt": "cabeço",
+     "pron": "la BI-ta",
+     "ex": "Encapille la gaza en la bita.",
+     "exPt": "Coloque a alça no cabeço."
+    },
+    {
+     "id": "es-marinharia.defensa",
+     "en": "la defensa",
+     "pt": "defensa",
+     "pron": "la de-FEN-sa",
+     "ex": "Pongan las defensas por la borda.",
+     "exPt": "Coloque as defensas pela borda."
+    },
+    {
+     "id": "es-marinharia.cadena-del-ancla",
+     "en": "la cadena del ancla",
+     "pt": "amarra",
+     "pron": "la ka-DE-na del AN-kla",
+     "ex": "Seis grilletes de cadena.",
+     "exPt": "Seis quartéis de amarra."
+    },
+    {
+     "id": "es-marinharia.molinete",
+     "en": "el molinete",
+     "pt": "molinete",
+     "pron": "el mo-li-NE-te",
+     "ex": "Arranque el molinete.",
+     "exPt": "Acionar o molinete."
+    },
+    {
+     "id": "es-marinharia.cobrar",
+     "en": "cobrar / virar",
+     "pt": "alar / puxar",
+     "pron": "ko-BRAR / bi-RAR",
+     "ex": "¡Cobren!",
+     "exPt": "Alar!"
+    },
+    {
+     "id": "es-marinharia.lascar",
+     "en": "lascar / arriar",
+     "pt": "folgar / soltar",
+     "pron": "las-KAR / a-RRIAR",
+     "ex": "Lasque el cabo.",
+     "exPt": "Folgue a espia."
+    },
+    {
+     "id": "es-marinharia.largar",
+     "en": "largar",
+     "pt": "largar (as espias)",
+     "pron": "lar-GAR",
+     "ex": "¡Larguen todo!",
+     "exPt": "Largar tudo!"
+    },
+    {
+     "id": "es-marinharia.hacer-firme",
+     "en": "hacer firme",
+     "pt": "dar volta / amarrar",
+     "pron": "a-SER FIR-me",
+     "ex": "Haga firme el cabo.",
+     "exPt": "Dê volta na espia."
+    },
+    {
+     "id": "es-marinharia.chaleco-salvavidas",
+     "en": "el chaleco salvavidas",
+     "pt": "colete salva-vidas",
+     "pron": "el tcha-LE-ko sal-ba-BI-das",
+     "ex": "Use el chaleco salvavidas en cubierta.",
+     "exPt": "Use o colete no convés."
+    },
+    {
+     "id": "es-marinharia.balsa-salvavidas",
+     "en": "la balsa salvavidas",
+     "pt": "balsa salva-vidas",
+     "pron": "la BAL-sa sal-ba-BI-das",
+     "ex": "Las balsas salvavidas están a ambas bandas.",
+     "exPt": "As balsas ficam dos dois bordos."
+    },
+    {
+     "id": "es-marinharia.salvavidas",
+     "en": "el salvavidas (aro)",
+     "pt": "boia salva-vidas",
+     "pron": "el sal-ba-BI-das (A-ro)",
+     "ex": "¡Tiren el salvavidas!",
+     "exPt": "Joguem a boia!"
+    },
+    {
+     "id": "es-marinharia.grua",
+     "en": "la grúa / el pescante",
+     "pt": "guindaste / turco",
+     "pron": "la GRU-a / el pes-KAN-te",
+     "ex": "Arríe el bote con el pescante.",
+     "exPt": "Arriar o bote com o turco."
+    },
+    {
+     "id": "es-marinharia.arriar",
+     "en": "arriar",
+     "pt": "arriar",
+     "pron": "a-RRIAR",
+     "ex": "¡Arríen el bote!",
+     "exPt": "Arriar o bote!"
+    },
+    {
+     "id": "es-marinharia.izar",
+     "en": "izar",
+     "pt": "içar",
+     "pron": "i-SAR",
+     "ex": "Icen la bandera.",
+     "exPt": "Içar a bandeira."
+    },
+    {
+     "id": "es-marinharia.hacer-un-ayuste",
+     "en": "hacer un ayuste",
+     "pt": "fazer costura (emendar cabo)",
+     "pron": "a-SER un a-SHUS-te",
+     "ex": "Él sabe hacer un ayuste en cualquier cabo.",
+     "exPt": "Ele sabe fazer costura em qualquer cabo."
+    }
+   ]
+  },
+  {
+   "id": "avarias",
+   "name": "Control de averías y emergencias",
+   "emoji": "🧯",
+   "desc": "Incêndio, alagamento, homem ao mar e primeiros socorros.",
+   "words": [
+    {
+     "id": "es-avarias.control-de-averias",
+     "en": "el control de averías",
+     "pt": "controle de avarias (CAv)",
+     "pron": "el kon-TROL de a-be-RI-as",
+     "ex": "¡Equipos de control de averías, informen!",
+     "exPt": "Equipes de CAv, informem!"
+    },
+    {
+     "id": "es-avarias.incendio-incendio-incendio",
+     "en": "¡Incendio, incendio, incendio!",
+     "pt": "Incêndio, incêndio, incêndio!",
+     "pron": "in-SEN-dio, in-SEN-dio, in-SEN-dio!",
+     "ex": "¡Incendio, incendio, incendio en la cocina!",
+     "exPt": "Incêndio na cozinha!"
+    },
+    {
+     "id": "es-avarias.inundacion",
+     "en": "la inundación / la vía de agua",
+     "pt": "alagamento",
+     "pron": "la i-nun-da-SION / la BI-a de A-gua",
+     "ex": "¡Vía de agua en el compartimiento dos!",
+     "exPt": "Alagamento no compartimento dois!"
+    },
+    {
+     "id": "es-avarias.hombre-al-agua",
+     "en": "¡Hombre al agua!",
+     "pt": "Homem ao mar!",
+     "pron": "OM-bre al A-gua!",
+     "ex": "¡Hombre al agua por babor!",
+     "exPt": "Homem ao mar, por bombordo!"
+    },
+    {
+     "id": "es-avarias.perdida",
+     "en": "la pérdida / la fuga",
+     "pt": "vazamento",
+     "pron": "la PER-di-da / la FU-ga",
+     "ex": "Tenemos una pérdida de combustible.",
+     "exPt": "Temos um vazamento de combustível."
+    },
+    {
+     "id": "es-avarias.extintor",
+     "en": "el extintor / el matafuego",
+     "pt": "extintor",
+     "pron": "el eks-tin-TOR / el ma-ta-FUE-go",
+     "ex": "¡Agarre el extintor!",
+     "exPt": "Pegue o extintor!"
+    },
+    {
+     "id": "es-avarias.manguera-contra-incendio",
+     "en": "la manguera contra incendio",
+     "pt": "mangueira de incêndio",
+     "pron": "la man-GUE-ra KON-tra in-SEN-dio",
+     "ex": "Tiendan la manguera.",
+     "exPt": "Estenda a mangueira."
+    },
+    {
+     "id": "es-avarias.humo",
+     "en": "el humo",
+     "pt": "fumaça",
+     "pron": "el U-mo",
+     "ex": "Mucho humo en el pasillo.",
+     "exPt": "Muita fumaça no corredor."
+    },
+    {
+     "id": "es-avarias.equipo-de-respiracion-autonoma",
+     "en": "el equipo de respiración autónoma",
+     "pt": "equipamento de respiração autônoma",
+     "pron": "el e-KI-po de rres-pi-ra-SION au-TO-no-ma",
+     "ex": "Póngase el equipo de respiración autónoma.",
+     "exPt": "Coloque o equipamento de respiração."
+    },
+    {
+     "id": "es-avarias.establecer-limites",
+     "en": "establecer límites",
+     "pt": "estabelecer limites (isolar o incêndio)",
+     "pron": "es-ta-ble-SER LI-mi-tes",
+     "ex": "Establezcan límites a proa y a popa.",
+     "exPt": "Estabelecer limites a vante e a ré."
+    },
+    {
+     "id": "es-avarias.puerta-estanca",
+     "en": "la puerta estanca",
+     "pt": "porta estanque",
+     "pron": "la PUER-ta es-TAN-ka",
+     "ex": "Cierren todas las puertas estancas.",
+     "exPt": "Fechar todas as portas estanques."
+    },
+    {
+     "id": "es-avarias.apuntalar",
+     "en": "apuntalar",
+     "pt": "escorar",
+     "pron": "a-pun-ta-LAR",
+     "ex": "Apuntalen el mamparo.",
+     "exPt": "Escorar a antepara."
+    },
+    {
+     "id": "es-avarias.bomba",
+     "en": "la bomba",
+     "pt": "bomba",
+     "pron": "la BOM-ba",
+     "ex": "¡Arranquen las bombas!",
+     "exPt": "Ligar as bombas!"
+    },
+    {
+     "id": "es-avarias.herido",
+     "en": "el herido / la víctima",
+     "pt": "vítima / ferido",
+     "pron": "el e-RI-do / la BIK-ti-ma",
+     "ex": "Tenemos un herido.",
+     "exPt": "Temos uma vítima."
+    },
+    {
+     "id": "es-avarias.primeros-auxilios",
+     "en": "los primeros auxilios",
+     "pt": "primeiros socorros",
+     "pron": "los pri-ME-ros auk-SI-lios",
+     "ex": "Necesita primeros auxilios.",
+     "exPt": "Ele precisa de primeiros socorros."
+    },
+    {
+     "id": "es-avarias.camilla",
+     "en": "la camilla",
+     "pt": "maca",
+     "pron": "la ka-MI-sha",
+     "ex": "Traigan una camilla al hangar.",
+     "exPt": "Tragam uma maca ao hangar."
+    },
+    {
+     "id": "es-avarias.evacuacion-aeromedica",
+     "en": "la evacuación aeromédica",
+     "pt": "evacuação aeromédica",
+     "pron": "la e-ba-kua-SION a-e-ro-ME-di-ka",
+     "ex": "Soliciten evacuación aeromédica en helicóptero.",
+     "exPt": "Solicitar evacuação aeromédica por helicóptero."
+    },
+    {
+     "id": "es-avarias.abandonar-el-buque",
+     "en": "abandonar el buque",
+     "pt": "abandonar o navio",
+     "pron": "a-ban-do-NAR el BU-ke",
+     "ex": "Prepárense para abandonar el buque.",
+     "exPt": "Preparar para abandonar o navio."
+    },
+    {
+     "id": "es-avarias.formacion",
+     "en": "la formación / el recuento",
+     "pt": "reunião / contagem de pessoal",
+     "pron": "la for-ma-SION / el rre-KUEN-to",
+     "ex": "Formen en sus puestos para el recuento.",
+     "exPt": "Reunir nos postos."
+    },
+    {
+     "id": "es-avarias.todos-presentes",
+     "en": "todos presentes",
+     "pt": "todos presentes (ninguém faltando)",
+     "pron": "TO-dos pre-SEN-tes",
+     "ex": "División uno, todos presentes.",
+     "exPt": "Divisão um, todos presentes."
+    },
+    {
+     "id": "es-avarias.ejercicio",
+     "en": "el ejercicio",
+     "pt": "exercício (treinamento)",
+     "pron": "el e-rrer-SI-sio",
+     "ex": "Esto es un ejercicio, esto es un ejercicio.",
+     "exPt": "Isto é um exercício, isto é um exercício."
+    }
+   ]
+  },
+  {
+   "id": "operacoes",
+   "name": "Operaciones y ejercicios",
+   "emoji": "🛰️",
+   "desc": "Exercícios combinados (UNITAS, ATLASUR, Fraterno…), abordagem, busca e salvamento.",
+   "words": [
+    {
+     "id": "es-operacoes.ejercicio-combinado",
+     "en": "el ejercicio combinado",
+     "pt": "exercício combinado (\"combinado\" = várias marinhas; \"conjunto\" = várias forças)",
+     "pron": "el e-rrer-SI-sio kom-bi-NA-do",
+     "ex": "UNITAS es un ejercicio combinado multinacional.",
+     "exPt": "A UNITAS é um exercício combinado multinacional."
+    },
+    {
+     "id": "es-operacoes.briefing",
+     "en": "el briefing / la reunión previa",
+     "pt": "briefing (reunião de instruções)",
+     "pron": "el brie-FING / la rreu-NION PRE-bia",
+     "ex": "El briefing empieza a las 0700.",
+     "exPt": "O briefing começa às 07h00."
+    },
+    {
+     "id": "es-operacoes.debriefing",
+     "en": "el debriefing / la crítica",
+     "pt": "debriefing (avaliação pós-missão)",
+     "pron": "el de-brie-FING / la KRI-ti-ka",
+     "ex": "Las lecciones aprendidas, en la crítica.",
+     "exPt": "Lições aprendidas no debriefing."
+    },
+    {
+     "id": "es-operacoes.abordaje",
+     "en": "el abordaje / la visita e inspección",
+     "pt": "abordagem / inspeção",
+     "pron": "el a-bor-DA-rre / la bi-SI-ta e ins-pek-SION",
+     "ex": "El trozo de visita está listo.",
+     "exPt": "O grupo de visita e inspeção está pronto."
+    },
+    {
+     "id": "es-operacoes.busqueda-y-rescate",
+     "en": "la búsqueda y rescate (SAR)",
+     "pt": "busca e salvamento (SAR)",
+     "pron": "la BUS-ke-da i rres-KA-te (SAR)",
+     "ex": "Inicien el patrón de búsqueda y rescate.",
+     "exPt": "Iniciar o padrão de busca e salvamento."
+    },
+    {
+     "id": "es-operacoes.reabastecimiento-en-el-mar",
+     "en": "el reabastecimiento en el mar",
+     "pt": "transferência de óleo/carga no mar",
+     "pron": "el rre-a-bas-te-si-MIEN-to en el MAR",
+     "ex": "Prepárense para reabastecimiento en el mar.",
+     "exPt": "Preparar para a faina de transferência no mar."
+    },
+    {
+     "id": "es-operacoes.formacion",
+     "en": "la formación",
+     "pt": "formatura (de navios)",
+     "pron": "la for-ma-SION",
+     "ex": "Tome posición en la formación.",
+     "exPt": "Assuma seu posto na formatura."
+    },
+    {
+     "id": "es-operacoes.puesto",
+     "en": "el puesto",
+     "pt": "posto (na formatura)",
+     "pron": "el PUES-to",
+     "ex": "Estamos en nuestro puesto.",
+     "exPt": "Estamos no posto."
+    },
+    {
+     "id": "es-operacoes.contacto",
+     "en": "el contacto",
+     "pt": "contato",
+     "pron": "el kon-TAK-to",
+     "ex": "Nuevo contacto de superficie en marcación cero-cuatro-cinco.",
+     "exPt": "Novo contato de superfície na marcação zero-quatro-cinco."
+    },
+    {
+     "id": "es-operacoes.superficie",
+     "en": "superficie / submarino / aéreo",
+     "pt": "superfície / submarino / aéreo",
+     "pron": "su-per-FI-sie / sub-ma-RI-no / a-E-re-o",
+     "ex": "Contacto aéreo, bajo y rápido.",
+     "exPt": "Contato aéreo, baixo e rápido."
+    },
+    {
+     "id": "es-operacoes.hostil",
+     "en": "hostil / amigo",
+     "pt": "hostil / amigo",
+     "pron": "os-TIL / a-MI-go",
+     "ex": "Contacto clasificado como amigo.",
+     "exPt": "Contato classificado como amigo."
+    },
+    {
+     "id": "es-operacoes.reglas-de-empenamiento",
+     "en": "las reglas de empeñamiento",
+     "pt": "regras de engajamento",
+     "pron": "las RRE-glas de em-pe-nha-MIEN-to",
+     "ex": "Cumplan las reglas de empeñamiento.",
+     "exPt": "Sigam as regras de engajamento."
+    },
+    {
+     "id": "es-operacoes.mision",
+     "en": "la misión",
+     "pt": "missão",
+     "pron": "la mi-SION",
+     "ex": "Nuestra misión es proteger el tráfico marítimo.",
+     "exPt": "Nossa missão é proteger o tráfego marítimo."
+    },
+    {
+     "id": "es-operacoes.pirateria",
+     "en": "la piratería",
+     "pt": "pirataria",
+     "pron": "la pi-ra-te-RI-a",
+     "ex": "La piratería es una amenaza en el golfo de Guinea.",
+     "exPt": "A pirataria é uma ameaça no Golfo da Guiné."
+    },
+    {
+     "id": "es-operacoes.seguridad-maritima",
+     "en": "la seguridad marítima",
+     "pt": "segurança marítima",
+     "pron": "la se-gu-ri-DAD ma-RI-ti-ma",
+     "ex": "Trabajamos juntos por la seguridad marítima.",
+     "exPt": "Trabalhamos juntos pela segurança marítima."
+    },
+    {
+     "id": "es-operacoes.operaciones-de-paz",
+     "en": "las operaciones de paz",
+     "pt": "manutenção da paz",
+     "pron": "las o-pe-ra-SIO-nes de PAS",
+     "ex": "Uruguay es uno de los países que más aporta a las operaciones de paz de la ONU.",
+     "exPt": "O Uruguai é um dos países que mais contribuem para as operações de paz da ONU."
+    },
+    {
+     "id": "es-operacoes.oficial-de-enlace",
+     "en": "el oficial de enlace",
+     "pt": "oficial de ligação",
+     "pron": "el o-fi-SIAL de en-LA-se",
+     "ex": "Soy el oficial de enlace de la Marina de Brasil.",
+     "exPt": "Sou o oficial de ligação da Marinha do Brasil."
+    },
+    {
+     "id": "es-operacoes.indicativo-de-llamada",
+     "en": "el indicativo de llamada",
+     "pt": "indicativo de chamada",
+     "pron": "el in-di-ka-TI-bo de sha-MA-da",
+     "ex": "¿Cuál es su indicativo de llamada?",
+     "exPt": "Qual é o seu indicativo?"
+    },
+    {
+     "id": "es-operacoes.hora-estimada-de-arribo",
+     "en": "la hora estimada de arribo (ETA)",
+     "pt": "hora estimada de chegada",
+     "pron": "la O-ra es-ti-MA-da de a-RRI-bo (E-ta)",
+     "ex": "Nuestra ETA es a las 1500.",
+     "exPt": "Nossa hora estimada de chegada é 15h00."
+    },
+    {
+     "id": "es-operacoes.passex",
+     "en": "el PASSEX (ejercicio de pasaje)",
+     "pt": "exercício de passagem",
+     "pron": "el pas-SEKS (e-rrer-SI-sio de pa-SA-rre)",
+     "ex": "Hicimos un PASSEX con la fragata argentina.",
+     "exPt": "Fizemos um PASSEX com a fragata argentina."
+    },
+    {
+     "id": "es-operacoes.bravo-zulu",
+     "en": "¡Bravo Zulu!",
+     "pt": "Muito bem! (elogio)",
+     "pron": "BRA-bo SU-lu!",
+     "ex": "¡Bravo Zulu a toda la dotación!",
+     "exPt": "Parabéns a toda a tripulação!"
+    }
+   ]
+  },
+  {
+   "id": "bordo",
+   "name": "Vida a bordo",
+   "emoji": "🛏️",
+   "desc": "Serviço, rotina, licença e o dia a dia da dotação.",
+   "words": [
+    {
+     "id": "es-bordo.dotacion",
+     "en": "la dotación / la tripulación",
+     "pt": "tripulação",
+     "pron": "la do-ta-SION / la tri-pu-la-SION",
+     "ex": "La dotación está lista.",
+     "exPt": "A tripulação está pronta."
+    },
+    {
+     "id": "es-bordo.guardia",
+     "en": "la guardia",
+     "pt": "quarto de serviço",
+     "pron": "la GUAR-dia",
+     "ex": "Tengo la guardia de medianoche.",
+     "exPt": "Estou de serviço no quarto da meia-noite."
+    },
+    {
+     "id": "es-bordo.relevar-la-guardia",
+     "en": "relevar la guardia",
+     "pt": "render o serviço",
+     "pron": "rre-le-BAR la GUAR-dia",
+     "ex": "Lo relevo, mi Teniente.",
+     "exPt": "Eu o rendo, senhor."
+    },
+    {
+     "id": "es-bordo.vigia",
+     "en": "el vigía",
+     "pt": "vigia",
+     "pron": "el bi-RRI-a",
+     "ex": "El vigía informó una luz.",
+     "exPt": "O vigia informou uma luz."
+    },
+    {
+     "id": "es-bordo.diana",
+     "en": "la diana",
+     "pt": "alvorada",
+     "pron": "la DIA-na",
+     "ex": "La diana es a las 0600.",
+     "exPt": "A alvorada é às 06h00."
+    },
+    {
+     "id": "es-bordo.silencio",
+     "en": "el silencio",
+     "pt": "silêncio / apagar luzes",
+     "pron": "el si-LEN-sio",
+     "ex": "Silencio, silencio, apagar luces.",
+     "exPt": "Silêncio, apagar as luzes."
+    },
+    {
+     "id": "es-bordo.rancho",
+     "en": "el rancho / la comida",
+     "pt": "rancho / refeição",
+     "pron": "el RRAN-tcho / la ko-MI-da",
+     "ex": "Está servido el rancho.",
+     "exPt": "O rancho está servido."
+    },
+    {
+     "id": "es-bordo.franquicia",
+     "en": "la franquicia / la salida a tierra",
+     "pt": "licença em terra",
+     "pron": "la fran-KI-sia / la sa-LI-da a TIE-rra",
+     "ex": "La franquicia termina a medianoche.",
+     "exPt": "A licença termina à meia-noite."
+    },
+    {
+     "id": "es-bordo.licencia",
+     "en": "la licencia",
+     "pt": "férias / licença (dias)",
+     "pron": "la li-SEN-sia",
+     "ex": "La semana que viene estoy de licencia.",
+     "exPt": "Estou de férias na semana que vem."
+    },
+    {
+     "id": "es-bordo.servicio",
+     "en": "el servicio / la guardia",
+     "pt": "serviço / dever",
+     "pron": "el ser-BI-sio / la GUAR-dia",
+     "ex": "¿Quién está de servicio hoy?",
+     "exPt": "Quem está de serviço hoje?"
+    },
+    {
+     "id": "es-bordo.uniforme-del-dia",
+     "en": "el uniforme del día",
+     "pt": "uniforme do dia",
+     "pron": "el u-ni-FOR-me del DI-a",
+     "ex": "¿Cuál es el uniforme del día?",
+     "exPt": "Qual é o uniforme do dia?"
+    },
+    {
+     "id": "es-bordo.uniforme-blanco",
+     "en": "el uniforme blanco / azul de gala",
+     "pt": "uniforme branco / azul de gala",
+     "pron": "el u-ni-FOR-me BLAN-ko / a-SUL de GA-la",
+     "ex": "Usen uniforme blanco para la ceremonia.",
+     "exPt": "Use o branco de gala na cerimônia."
+    },
+    {
+     "id": "es-bordo.mameluco",
+     "en": "el mameluco / el overol",
+     "pt": "macacão (\"mameluco\" na Argentina, \"overol\" no Chile)",
+     "pron": "el ma-me-LU-ko / el o-be-ROL",
+     "ex": "Use mameluco en la sala de máquinas.",
+     "exPt": "Use macacão na praça de máquinas."
+    },
+    {
+     "id": "es-bordo.gorra",
+     "en": "la gorra / el quepí",
+     "pt": "cobertura (boné/quepe)",
+     "pron": "la GO-rra / el ke-PI",
+     "ex": "Sáquese la gorra bajo techo.",
+     "exPt": "Tire a cobertura em ambiente fechado."
+    },
+    {
+     "id": "es-bordo.despliegue",
+     "en": "el despliegue / la comisión",
+     "pt": "comissão / missão no exterior",
+     "pron": "el des-PLIE-gue / la ko-mi-SION",
+     "ex": "Este despliegue dura seis meses.",
+     "exPt": "Esta comissão dura seis meses."
+    },
+    {
+     "id": "es-bordo.apostadero",
+     "en": "el apostadero / el puerto base",
+     "pt": "porto-sede",
+     "pron": "el a-pos-ta-DE-ro / el PUER-to BA-se",
+     "ex": "Nuestro puerto base es Río de Janeiro.",
+     "exPt": "Nosso porto-sede é o Rio de Janeiro."
+    },
+    {
+     "id": "es-bordo.companero-de-a-bordo",
+     "en": "el compañero de a bordo",
+     "pt": "companheiro de bordo",
+     "pron": "el kom-pa-NHE-ro de a BOR-do",
+     "ex": "Es un buen compañero de a bordo.",
+     "exPt": "Ele é um bom companheiro de bordo."
+    },
+    {
+     "id": "es-bordo.rumor",
+     "en": "el rumor / la bola",
+     "pt": "boato / fofoca de bordo",
+     "pron": "el rru-MOR / la BO-la",
+     "ex": "¿Es verdad o es solo una bola?",
+     "exPt": "É verdade ou só boato?"
+    },
+    {
+     "id": "es-bordo.zafarrancho-de-limpieza",
+     "en": "el zafarrancho de limpieza",
+     "pt": "faxina geral",
+     "pron": "el sa-fa-RRAN-tcho de lim-PIE-sa",
+     "ex": "Zafarrancho de limpieza el viernes.",
+     "exPt": "Faxina geral na sexta."
+    },
+    {
+     "id": "es-bordo.hacer-guardia",
+     "en": "hacer guardia",
+     "pt": "fazer quarto / tirar serviço",
+     "pron": "a-SER GUAR-dia",
+     "ex": "Hago guardia en el puente.",
+     "exPt": "Faço quarto no passadiço."
+    },
+    {
+     "id": "es-bordo.mareado",
+     "en": "mareado",
+     "pt": "enjoado (mareado)",
+     "pron": "ma-re-A-do",
+     "ex": "Me maree el primer día.",
+     "exPt": "Fiquei enjoado no primeiro dia."
+    }
+   ]
+  },
+  {
+   "id": "cerimonial",
+   "name": "Ceremonial y protocolo",
+   "emoji": "🎺",
+   "desc": "Honras, saudações, visitas e a etiqueta entre marinhas.",
+   "words": [
+    {
+     "id": "es-cerimonial.saludo",
+     "en": "el saludo",
+     "pt": "continência",
+     "pron": "el sa-LU-do",
+     "ex": "Salude al oficial.",
+     "exPt": "Preste continência ao oficial."
+    },
+    {
+     "id": "es-cerimonial.pabellon-nacional",
+     "en": "el pabellón nacional",
+     "pt": "pavilhão nacional (na popa)",
+     "pron": "el pa-be-SHON na-sio-NAL",
+     "ex": "El pabellón se iza a las 0800.",
+     "exPt": "O pavilhão é içado às 08h00."
+    },
+    {
+     "id": "es-cerimonial.ceremonia-de-izamiento",
+     "en": "la ceremonia de izamiento",
+     "pt": "cerimônia da bandeira",
+     "pron": "la se-re-MO-nia de i-sa-MIEN-to",
+     "ex": "Izamiento del pabellón a las 0800.",
+     "exPt": "Cerimônia da bandeira às 08h00."
+    },
+    {
+     "id": "es-cerimonial.torrotito",
+     "en": "el torrotito",
+     "pt": "jeque (bandeira da proa)",
+     "pron": "el to-rro-TI-to",
+     "ex": "Icen el torrotito en puerto.",
+     "exPt": "Içar o jeque quando no porto."
+    },
+    {
+     "id": "es-cerimonial.gallardete",
+     "en": "el gallardete",
+     "pt": "flâmula",
+     "pron": "el ga-shar-DE-te",
+     "ex": "El gallardete de mando flamea en el tope.",
+     "exPt": "A flâmula de comando tremula no tope."
+    },
+    {
+     "id": "es-cerimonial.pito-marinero",
+     "en": "el pito marinero",
+     "pt": "apito marinheiro (honras de chegada)",
+     "pron": "el PI-to ma-ri-NE-ro",
+     "ex": "Recibieron al almirante con pito marinero.",
+     "exPt": "O almirante recebeu as honras do apito."
+    },
+    {
+     "id": "es-cerimonial.guardalados",
+     "en": "los guardalados",
+     "pt": "boys (marinheiros da prancha)",
+     "pron": "los guar-da-LA-dos",
+     "ex": "Seis guardalados para el almirante.",
+     "exPt": "Seis boys para o almirante."
+    },
+    {
+     "id": "es-cerimonial.ceremonia-de-cambio-de-mando",
+     "en": "la ceremonia de cambio de mando",
+     "pt": "passagem de comando",
+     "pron": "la se-re-MO-nia de KAM-bio de MAN-do",
+     "ex": "El cambio de mando es el viernes.",
+     "exPt": "A passagem de comando é na sexta."
+    },
+    {
+     "id": "es-cerimonial.visita-protocolar",
+     "en": "la visita protocolar",
+     "pt": "visita de cortesia",
+     "pron": "la bi-SI-ta pro-to-ko-LAR",
+     "ex": "El Comandante hará una visita protocolar al intendente.",
+     "exPt": "O comandante fará uma visita de cortesia ao prefeito."
+    },
+    {
+     "id": "es-cerimonial.recepcion",
+     "en": "la recepción",
+     "pt": "recepção (coquetel)",
+     "pron": "la rre-sep-SION",
+     "ex": "Esta noche hay una recepción a bordo.",
+     "exPt": "Há uma recepção a bordo hoje à noite."
+    },
+    {
+     "id": "es-cerimonial.brindis",
+     "en": "el brindis",
+     "pt": "brinde",
+     "pron": "el BRIN-dis",
+     "ex": "¡Un brindis por nuestra amistad!",
+     "exPt": "Um brinde à nossa amizade!"
+    },
+    {
+     "id": "es-cerimonial.placa",
+     "en": "la placa / el escudo del buque",
+     "pt": "placa / brasão do navio",
+     "pron": "la PLA-ka / el es-KU-do del BU-ke",
+     "ex": "Intercambiamos placas de los buques.",
+     "exPt": "Trocamos placas dos navios."
+    },
+    {
+     "id": "es-cerimonial.libro-de-visitas",
+     "en": "el libro de visitas",
+     "pt": "livro de visitantes",
+     "pron": "el LI-bro de bi-SI-tas",
+     "ex": "Por favor, firme el libro de visitas.",
+     "exPt": "Por favor, assine o livro de visitantes."
+    },
+    {
+     "id": "es-cerimonial.guardia-de-honor",
+     "en": "la guardia de honor",
+     "pt": "guarda de honra",
+     "pron": "la GUAR-dia de o-NOR",
+     "ex": "La guardia de honor está lista.",
+     "exPt": "A guarda de honra está pronta."
+    },
+    {
+     "id": "es-cerimonial.himno-nacional",
+     "en": "el himno nacional",
+     "pt": "hino nacional",
+     "pron": "el IM-no na-sio-NAL",
+     "ex": "De pie para el himno nacional.",
+     "exPt": "Fiquem de pé para o hino nacional."
+    },
+    {
+     "id": "es-cerimonial.senor",
+     "en": "señor / señora · mi Comandante",
+     "pt": "senhor / senhora (no Cone Sul, ao superior: \"mi + posto\")",
+     "pron": "se-NHOR / se-NHO-ra · mi ko-man-DAN-te",
+     "ex": "Sí, mi Comandante.",
+     "exPt": "Sim, senhora."
+    },
+    {
+     "id": "es-cerimonial.es-un-honor-conocerlo",
+     "en": "Es un honor conocerlo.",
+     "pt": "É uma honra conhecê-lo(a).",
+     "pron": "ES un o-NOR ko-no-SER-lo.",
+     "ex": "Comandante, es un honor conocerlo.",
+     "exPt": "Comandante, é uma honra conhecê-lo."
+    },
+    {
+     "id": "es-cerimonial.en-nombre-de",
+     "en": "en nombre de",
+     "pt": "em nome de",
+     "pron": "en NOM-bre de",
+     "ex": "En nombre de la Marina de Brasil, bienvenidos.",
+     "exPt": "Em nome da Marinha do Brasil, bem-vindos."
+    },
+    {
+     "id": "es-cerimonial.anfitrion",
+     "en": "el anfitrión / el invitado",
+     "pt": "anfitrião / convidado",
+     "pron": "el an-fi-TRION / el in-bi-TA-do",
+     "ex": "Gracias por ser tan buenos anfitriones.",
+     "exPt": "Obrigado por serem ótimos anfitriões."
+    },
+    {
+     "id": "es-cerimonial.recuerdo",
+     "en": "el recuerdo",
+     "pt": "lembrança",
+     "pron": "el rre-KUER-do",
+     "ex": "Acepte este recuerdo de nuestro buque.",
+     "exPt": "Por favor, aceite esta lembrança do nosso navio."
+    }
+   ]
+  },
+  {
+   "id": "mar",
+   "name": "Mar y meteorología",
+   "emoji": "🌊",
+   "desc": "Estado do mar, vento, visibilidade e previsão.",
+   "words": [
+    {
+     "id": "es-mar.estado-del-mar",
+     "en": "el estado del mar",
+     "pt": "estado do mar",
+     "pron": "el es-TA-do del MAR",
+     "ex": "Estado del mar cuatro, moderado.",
+     "exPt": "Mar quatro, moderado."
+    },
+    {
+     "id": "es-mar.mar-de-fondo",
+     "en": "el mar de fondo",
+     "pt": "ondulação",
+     "pron": "el MAR de FON-do",
+     "ex": "Mar de fondo largo del sudeste.",
+     "exPt": "Ondulação longa de sudeste."
+    },
+    {
+     "id": "es-mar.mar-gruesa",
+     "en": "la mar gruesa",
+     "pt": "mar grosso / agitado",
+     "pron": "la MAR GRUE-sa",
+     "ex": "Se espera mar gruesa esta noche.",
+     "exPt": "Espere mar grosso hoje à noite."
+    },
+    {
+     "id": "es-mar.calmo",
+     "en": "calmo",
+     "pt": "calmo",
+     "pron": "KAL-mo",
+     "ex": "El mar está calmo.",
+     "exPt": "O mar está calmo."
+    },
+    {
+     "id": "es-mar.temporal",
+     "en": "el temporal",
+     "pt": "ventania (vento muito forte)",
+     "pron": "el tem-po-RAL",
+     "ex": "Aviso de temporal para la zona.",
+     "exPt": "Aviso de ventania para a área."
+    },
+    {
+     "id": "es-mar.tormenta",
+     "en": "la tormenta",
+     "pt": "tempestade",
+     "pron": "la tor-MEN-ta",
+     "ex": "Viene una tormenta del sur.",
+     "exPt": "Uma tempestade vem do sul.",
+     "note": "O \"pampero\" é o vento forte e frio do sudoeste no Rio da Prata."
+    },
+    {
+     "id": "es-mar.niebla",
+     "en": "la niebla / la cerrazón",
+     "pt": "nevoeiro",
+     "pron": "la NIE-bla / la se-rra-SON",
+     "ex": "Niebla densa, toquen la señal de niebla.",
+     "exPt": "Nevoeiro denso, emita o sinal de cerração."
+    },
+    {
+     "id": "es-mar.visibilidad",
+     "en": "la visibilidad",
+     "pt": "visibilidade",
+     "pron": "la bi-si-bi-li-DAD",
+     "ex": "La visibilidad es menor a una milla.",
+     "exPt": "A visibilidade é menor que uma milha."
+    },
+    {
+     "id": "es-mar.viento",
+     "en": "el viento",
+     "pt": "vento",
+     "pron": "el BIEN-to",
+     "ex": "Viento del norte, veinte nudos.",
+     "exPt": "Vento norte, vinte nós."
+    },
+    {
+     "id": "es-mar.rafaga",
+     "en": "la ráfaga",
+     "pt": "rajada",
+     "pron": "la RRA-fa-ga",
+     "ex": "Ráfagas de hasta cuarenta nudos.",
+     "exPt": "Rajadas de até quarenta nós."
+    },
+    {
+     "id": "es-mar.marea",
+     "en": "la marea",
+     "pt": "maré",
+     "pron": "la ma-RE-a",
+     "ex": "La pleamar es a las 1430.",
+     "exPt": "A preamar é às 14h30."
+    },
+    {
+     "id": "es-mar.corriente",
+     "en": "la corriente",
+     "pt": "corrente",
+     "pron": "la ko-RRIEN-te",
+     "ex": "Fuerte corriente en el canal.",
+     "exPt": "Corrente forte no canal."
+    },
+    {
+     "id": "es-mar.pronostico",
+     "en": "el pronóstico",
+     "pt": "previsão",
+     "pron": "el pro-NOS-ti-ko",
+     "ex": "Revise el pronóstico meteorológico.",
+     "exPt": "Confira a previsão do tempo."
+    },
+    {
+     "id": "es-mar.rolar",
+     "en": "rolar / cabecear",
+     "pt": "balançar (jogar) / caturrar",
+     "pron": "rro-LAR / ka-be-se-AR",
+     "ex": "El buque está rolando mucho.",
+     "exPt": "O navio está jogando muito."
+    },
+    {
+     "id": "es-mar.cubierto",
+     "en": "cubierto / nublado",
+     "pt": "encoberto / nublado",
+     "pron": "ku-BIER-to / nu-BLA-do",
+     "ex": "Cielo cubierto todo el día.",
+     "exPt": "Céu encoberto o dia todo."
+    },
+    {
+     "id": "es-mar.amanecer",
+     "en": "el amanecer / el anochecer",
+     "pt": "amanhecer / anoitecer",
+     "pron": "el a-ma-ne-SER / el a-no-tche-SER",
+     "ex": "Zarpamos al amanecer.",
+     "exPt": "Saímos ao amanhecer."
+    },
+    {
+     "id": "es-mar.horizonte",
+     "en": "el horizonte",
+     "pt": "horizonte",
+     "pron": "el o-ri-SON-te",
+     "ex": "Un buque en el horizonte.",
+     "exPt": "Um navio no horizonte."
+    },
+    {
+     "id": "es-mar.cabrillas",
+     "en": "las cabrillas / las ovejas",
+     "pt": "carneirinhos (espuma das ondas)",
+     "pron": "las ka-BRI-shas / las o-BE-rras",
+     "ex": "Cabrillas por todas partes: el viento está aumentando.",
+     "exPt": "Carneirinhos por toda parte: o vento está aumentando."
+    }
+   ]
+  },
+  {
+   "id": "fuzileiros",
+   "name": "Infantería de Marina",
+   "emoji": "🪖",
+   "desc": "Operações anfíbias e o vocabulário da Infantería de Marina (Argentina, Chile e Uruguai têm a sua).",
+   "words": [
+    {
+     "id": "es-fuzileiros.infanteria-de-marina",
+     "en": "la Infantería de Marina",
+     "pt": "Corpo de Fuzileiros Navais",
+     "pron": "la in-fan-te-RI-a de ma-RI-na",
+     "ex": "El Cuerpo de Fuzileiros Navales de Brasil se fundó en 1808.",
+     "exPt": "O Corpo de Fuzileiros Navais do Brasil foi fundado em 1808."
+    },
+    {
+     "id": "es-fuzileiros.infante-de-marina",
+     "en": "el infante de marina",
+     "pt": "fuzileiro naval",
+     "pron": "el in-FAN-te de ma-RI-na",
+     "ex": "Ella es infante de marina.",
+     "exPt": "Ela é fuzileira naval."
+    },
+    {
+     "id": "es-fuzileiros.operacion-anfibia",
+     "en": "la operación anfibia",
+     "pt": "operação anfíbia",
+     "pron": "la o-pe-ra-SION an-FI-bia",
+     "ex": "Entrenamos para operaciones anfibias.",
+     "exPt": "Treinamos para operações anfíbias."
+    },
+    {
+     "id": "es-fuzileiros.desembarco-en-la-playa",
+     "en": "el desembarco en la playa",
+     "pt": "desembarque na praia",
+     "pron": "el de-sem-BAR-ko en la PLA-sha",
+     "ex": "El desembarco empieza a la hora H.",
+     "exPt": "O desembarque começa na hora H."
+    },
+    {
+     "id": "es-fuzileiros.lancha-de-desembarco",
+     "en": "la lancha de desembarco",
+     "pt": "embarcação de desembarque",
+     "pron": "la LAN-tcha de de-sem-BAR-ko",
+     "ex": "La lancha de desembarco lleva tanques.",
+     "exPt": "A embarcação de desembarque leva carros de combate."
+    },
+    {
+     "id": "es-fuzileiros.vehiculo-anfibio",
+     "en": "el vehículo anfibio",
+     "pt": "carro-lagarta anfíbio",
+     "pron": "el be-I-ku-lo an-FI-bio",
+     "ex": "Los vehículos anfibios salieron del buque.",
+     "exPt": "Os carros anfíbios deixaram o navio."
+    },
+    {
+     "id": "es-fuzileiros.seccion",
+     "en": "la sección / el pelotón",
+     "pt": "pelotão",
+     "pron": "la sek-SION / el pe-lo-TON",
+     "ex": "Mi sección tiene treinta infantes.",
+     "exPt": "Meu pelotão tem trinta fuzileiros."
+    },
+    {
+     "id": "es-fuzileiros.compania",
+     "en": "la compañía",
+     "pt": "companhia",
+     "pron": "la kom-pa-NHI-a",
+     "ex": "La compañía avanzó tierra adentro.",
+     "exPt": "A companhia avançou para o interior."
+    },
+    {
+     "id": "es-fuzileiros.batallon",
+     "en": "el batallón",
+     "pt": "batalhão",
+     "pron": "el ba-ta-SHON",
+     "ex": "El batallón está listo.",
+     "exPt": "O batalhão está pronto."
+    },
+    {
+     "id": "es-fuzileiros.grupo-de-combate",
+     "en": "el grupo de combate / la escuadra",
+     "pt": "grupo de combate",
+     "pron": "el GRU-po de kom-BA-te / la es-KUA-dra",
+     "ex": "¡Jefe de grupo, informe!",
+     "exPt": "Comandante do grupo, informe!"
+    },
+    {
+     "id": "es-fuzileiros.fusil",
+     "en": "el fusil",
+     "pt": "fuzil",
+     "pron": "el fu-SIL",
+     "ex": "Limpie su fusil.",
+     "exPt": "Limpe seu fuzil."
+    },
+    {
+     "id": "es-fuzileiros.objetivo",
+     "en": "el objetivo",
+     "pt": "objetivo",
+     "pron": "el ob-rre-TI-bo",
+     "ex": "El objetivo es la colina.",
+     "exPt": "O objetivo é a colina."
+    },
+    {
+     "id": "es-fuzileiros.patrulla",
+     "en": "la patrulla",
+     "pt": "patrulha",
+     "pron": "la pa-TRU-sha",
+     "ex": "Patrulla nocturna a las 2200.",
+     "exPt": "Patrulha noturna às 22h00."
+    },
+    {
+     "id": "es-fuzileiros.perimetro",
+     "en": "el perímetro",
+     "pt": "perímetro",
+     "pron": "el pe-RI-me-tro",
+     "ex": "Aseguren el perímetro.",
+     "exPt": "Garantam o perímetro."
+    },
+    {
+     "id": "es-fuzileiros.punto-de-reunion",
+     "en": "el punto de reunión",
+     "pt": "ponto de reunião",
+     "pron": "el PUN-to de rreu-NION",
+     "ex": "Nos encontramos en el punto de reunión.",
+     "exPt": "Encontrem-se no ponto de reunião."
+    },
+    {
+     "id": "es-fuzileiros.hurra",
+     "en": "¡Hurra!",
+     "pt": "Grito de guerra",
+     "pron": "U-rra!",
+     "ex": "Los infantes responden: ¡Hurra!",
+     "exPt": "Os fuzileiros respondem: Oorah!"
+    },
+    {
+     "id": "es-fuzileiros.adsumus",
+     "en": "¡Adsumus!",
+     "pt": "Lema dos Fuzileiros do Brasil: 'Aqui estamos!'",
+     "pron": "ad-SU-mus!",
+     "ex": "Los fuzileros de Brasil dicen: ¡Adsumus, aquí estamos!",
+     "exPt": "Os fuzileiros brasileiros dizem: Adsumus, aqui estamos!"
+    }
+   ]
+  }
+ ],
+ "exchanges": [
+  {
+   "id": "es-bienvenida-chile",
+   "flag": "🇨🇱",
+   "country": "Chile",
+   "navy": "Armada de Chile",
+   "partner": "Teniente Primero Catalina Rojas",
+   "role": "Oficial de guardia de la fragata Almirante Lynch",
+   "accent": "es-CL",
+   "level": 1,
+   "title": "Bienvenido a bordo",
+   "setting": "Porto de Valparaíso. Você foi convidado a visitar uma fragata chilena e chega à planchada (prancha de embarque).",
+   "steps": [
+    {
+     "who": "npc",
+     "en": "¡Buenos días! Bienvenido a la fragata Almirante Lynch. ¿En qué lo puedo ayudar?",
+     "pt": "Bom dia! Bem-vindo à fragata Almirante Lynch. Em que posso ajudá-lo?"
+    },
+    {
+     "who": "you",
+     "hint": "Cumprimente, diga quem você é e peça permissão para subir a bordo.",
+     "options": [
+      {
+       "en": "Buenos días, Teniente. Soy el Teniente Costa, de la Marina de Brasil. ¿Permiso para subir a bordo?",
+       "pt": "Bom dia, Tenente. Sou o Tenente Costa, da Marinha do Brasil. Permissão para subir a bordo?",
+       "score": 2,
+       "fb": "Perfeito: cumprimento, identificação e a fórmula de embarque."
+      },
+      {
+       "en": "¡Hola! ¿Puedo entrar al barco?",
+       "pt": "Oi! Posso entrar no barco?",
+       "score": 1,
+       "fb": "Ela entende, mas soa informal. Navio de guerra é \"buque\", e a fórmula é \"¿Permiso para subir a bordo?\".",
+       "react": {
+        "en": "Je, es un buque, pero claro. Usted debe ser nuestro invitado de la Marina de Brasil.",
+        "pt": "Rs, é um navio, mas claro. O senhor deve ser o nosso convidado da Marinha do Brasil."
+       }
+      },
+      {
+       "en": "Quiero embarcar ahora.",
+       "pt": "Quero embarcar agora.",
+       "score": 0,
+       "fb": "Soa como ordem. Peça permissão: \"¿Permiso para subir a bordo?\".",
+       "react": {
+        "en": "¿Perdón? ¿Me dice su nombre y a quién viene a ver?",
+        "pt": "Perdão? Pode me dizer seu nome e quem veio ver?"
+       }
+      }
+     ]
+    },
+    {
+     "who": "npc",
+     "en": "Permiso concedido. ¡Bienvenido a bordo, Teniente! El Comandante lo está esperando. ¿Es su primera vez en un buque chileno?",
+     "pt": "Permissão concedida. Bem-vindo a bordo, Tenente! O Comandante está esperando. É a sua primeira vez num navio chileno?"
+    },
+    {
+     "who": "you",
+     "hint": "Diga que é a primeira vez e que está muito contente.",
+     "options": [
+      {
+       "en": "Sí, es mi primera vez. Estoy muy contento de estar acá.",
+       "pt": "Sim, é a minha primeira vez. Estou muito contente de estar aqui.",
+       "score": 2,
+       "fb": "Natural e educado. No Chile se diz tanto \"acá\" quanto \"aquí\"."
+      },
+      {
+       "en": "Sí, primera vez. Estoy muy embarazado.",
+       "pt": "Sim, primeira vez. Estou muito \"embarazado\".",
+       "score": 0,
+       "fb": "Cuidado! \"Embarazado\" significa grávido. Para vergonha diga \"me da vergüenza\"; para alegria, \"estoy contento\".",
+       "react": {
+        "en": "Ja, ja… creo que quiso decir \"contento\". ¡No se preocupe, pasa siempre!",
+        "pt": "Ha, ha… acho que quis dizer \"contente\". Não se preocupe, acontece sempre!"
+       }
+      },
+      {
+       "en": "Sí, es la primera vez.",
+       "pt": "Sim, é a primeira vez.",
+       "score": 1,
+       "fb": "Correto, mas seco. Acrescente como você se sente."
+      }
+     ]
+    },
+    {
+     "who": "npc",
+     "en": "¡Qué bueno! Antes de ir a la cámara, ¿quiere conocer el puente? Le muestro el buque.",
+     "pt": "Que bom! Antes de ir para a praça-d'armas, quer conhecer o passadiço? Eu lhe mostro o navio."
+    },
+    {
+     "who": "you",
+     "hint": "Aceite o convite com entusiasmo.",
+     "options": [
+      {
+       "en": "¡Me encantaría, muchas gracias!",
+       "pt": "Eu adoraria, muito obrigado!",
+       "score": 2,
+       "fb": "Perfeito e caloroso."
+      },
+      {
+       "en": "Sí, bueno.",
+       "pt": "Sim, tá.",
+       "score": 1,
+       "fb": "Funciona, mas parece desinteresse. \"Me encantaría\" mostra gratidão."
+      },
+      {
+       "en": "No es necesario.",
+       "pt": "Não é necessário.",
+       "score": 0,
+       "fb": "Recusar um convite do anfitrião soa mal. Aceite com \"me encantaría\".",
+       "react": {
+        "en": "Ah… bueno, como quiera. Vamos directo a la cámara entonces.",
+        "pt": "Ah… bom, como quiser. Vamos direto à praça-d'armas então."
+       }
+      }
+     ]
+    },
+    {
+     "who": "npc",
+     "en": "Este es el puente. ¿Y usted qué cargo tiene en su buque?",
+     "pt": "Este é o passadiço. E qual é a sua função no seu navio?"
+    },
+    {
+     "who": "you",
+     "hint": "Diga que é o oficial de navegação de uma fragata.",
+     "options": [
+      {
+       "en": "Soy el oficial de navegación de una fragata, en Río de Janeiro.",
+       "pt": "Sou o oficial de navegação de uma fragata, no Rio de Janeiro.",
+       "score": 2,
+       "fb": "Claro e completo."
+      },
+      {
+       "en": "Yo trabajo con mapas.",
+       "pt": "Eu trabalho com mapas.",
+       "score": 1,
+       "fb": "No mar se diz \"cartas náuticas\", e o cargo é \"oficial de navegación\"."
+      },
+      {
+       "en": "Soy navegador de la Marinha.",
+       "pt": "Sou navegador da Marinha.",
+       "score": 1,
+       "fb": "\"Marinha\" é português: em espanhol é \"Marina\" (ou \"Armada\").",
+       "react": {
+        "en": "Ah, navegante. ¡Entonces le va a gustar nuestra carta electrónica!",
+        "pt": "Ah, navegador. Então vai gostar da nossa carta eletrônica!"
+       }
+      }
+     ]
+    },
+    {
+     "who": "npc",
+     "en": "¡Excelente! Acá está el Comandante. Mi Comandante, le presento al Teniente Costa, de la Marina de Brasil.",
+     "pt": "Excelente! Aqui está o Comandante. Meu Comandante, apresento-lhe o Tenente Costa, da Marinha do Brasil."
+    },
+    {
+     "who": "you",
+     "hint": "Cumprimente o Comandante com respeito.",
+     "options": [
+      {
+       "en": "Mi Comandante, es un honor conocerlo. Muchas gracias por la invitación.",
+       "pt": "Meu Comandante, é uma honra conhecê-lo. Muito obrigado pelo convite.",
+       "score": 2,
+       "fb": "Ótimo. Nas marinhas hispânicas se usa \"mi Comandante\" para um superior."
+      },
+      {
+       "en": "Hola, ¿qué tal?",
+       "pt": "Oi, tudo bem?",
+       "score": 0,
+       "fb": "Informal demais para um comandante. Use \"Mi Comandante, es un honor conocerlo\".",
+       "react": {
+        "en": "Buenos días, Teniente.",
+        "pt": "Bom dia, Tenente."
+       }
+      },
+      {
+       "en": "Mucho gusto, Comandante.",
+       "pt": "Muito prazer, Comandante.",
+       "score": 1,
+       "fb": "Educado. Com \"es un honor\" e um agradecimento fica ainda melhor."
+      }
+     ]
+    },
+    {
+     "who": "npc",
+     "en": "El honor es nuestro. Bienvenido, Teniente. ¡Pase a la cámara a tomar un café!",
+     "pt": "A honra é nossa. Bem-vindo, Tenente. Venha à praça-d'armas tomar um café!"
+    }
+   ],
+   "keys": [
+    {
+     "en": "¿Permiso para subir a bordo?",
+     "pt": "Permissão para subir a bordo?"
+    },
+    {
+     "en": "Permiso concedido.",
+     "pt": "Permissão concedida."
+    },
+    {
+     "en": "Me encantaría.",
+     "pt": "Eu adoraria."
+    },
+    {
+     "en": "Mi Comandante, es un honor conocerlo.",
+     "pt": "Meu Comandante, é uma honra conhecê-lo."
+    },
+    {
+     "en": "embarazado = grávido (falso amigo!)",
+     "pt": "para vergonha: \"me da vergüenza\""
+    }
+   ]
+  },
+  {
+   "id": "es-radio-argentina",
+   "flag": "🇦🇷",
+   "country": "Argentina",
+   "navy": "Armada Argentina",
+   "partner": "Cabo Principal Martín Giménez",
+   "role": "Operador de radio del destructor ARA Sarandí",
+   "accent": "es-AR",
+   "level": 2,
+   "title": "Contacto por VHF",
+   "setting": "Você está de serviço no passadiço durante o exercício Fraterno, ao largo de Mar del Plata. Um destróier argentino chama no canal 16.",
+   "steps": [
+    {
+     "who": "npc",
+     "en": "Buque de guerra brasileño, buque de guerra brasileño, aquí destructor ARA Sarandí, canal uno-seis, cambio.",
+     "pt": "Navio de guerra brasileiro, navio de guerra brasileiro, aqui é o contratorpedeiro ARA Sarandí, canal 16, câmbio."
+    },
+    {
+     "who": "you",
+     "hint": "Responda identificando-se e mostrando que está na escuta.",
+     "options": [
+      {
+       "en": "ARA Sarandí, aquí fragata brasileña Liberal, lo copio fuerte y claro, cambio.",
+       "pt": "ARA Sarandí, aqui é a fragata brasileira Liberal, recebo alto e claro, câmbio.",
+       "score": 2,
+       "fb": "Perfeito: chamou, identificou-se, avaliou o sinal e passou a palavra."
+      },
+      {
+       "en": "Hola, Sarandí, acá Liberal.",
+       "pt": "Oi, Sarandí, aqui Liberal.",
+       "score": 1,
+       "fb": "Entende-se, mas no rádio falta \"cambio\" para passar a palavra.",
+       "react": {
+        "en": "Liberal, Sarandí. Lo copio. Cambio.",
+        "pt": "Liberal, Sarandí. Recebo. Câmbio."
+       }
+      },
+      {
+       "en": "¿Qué quiere?",
+       "pt": "O que quer?",
+       "score": 0,
+       "fb": "Sem identificação e grosseiro. Responda com o nome do navio e \"cambio\".",
+       "react": {
+        "en": "Estación que llama, identifíquese, cambio.",
+        "pt": "Estação que chama, identifique-se, câmbio."
+       }
+      }
+     ]
+    },
+    {
+     "who": "npc",
+     "en": "Liberal, pase al canal siete-dos para tráfico de trabajo, cambio.",
+     "pt": "Liberal, mude para o canal 72 para tráfego de trabalho, câmbio."
+    },
+    {
+     "who": "you",
+     "hint": "Confirme a mudança de canal.",
+     "options": [
+      {
+       "en": "Recibido, paso al canal siete-dos, fuera.",
+       "pt": "Recebido, passo para o canal 72, fim.",
+       "score": 2,
+       "fb": "Correto e curto, como deve ser no rádio."
+      },
+      {
+       "en": "¿Cuál canal? Repita, cambio.",
+       "pt": "Qual canal? Repita, câmbio.",
+       "score": 1,
+       "fb": "É legítimo pedir repetição, mas o canal tinha sido dito claramente.",
+       "react": {
+        "en": "Repito: canal siete-dos, siete-dos, cambio.",
+        "pt": "Repito: canal 72, 72, câmbio."
+       }
+      },
+      {
+       "en": "Okey, chau.",
+       "pt": "Ok, tchau.",
+       "score": 0,
+       "fb": "Nada de \"chau\" no rádio. Use \"Recibido, paso al canal…, fuera.\""
+      }
+     ]
+    },
+    {
+     "who": "npc",
+     "en": "Liberal, Sarandí en canal siete-dos. Vamos a ocupar posición a cinco millas de su proa. Solicito sus intenciones, cambio.",
+     "pt": "Liberal, Sarandí no canal 72. Vamos ocupar posição a cinco milhas da sua proa. Solicito suas intenções, câmbio."
+    },
+    {
+     "who": "you",
+     "hint": "Informe rumo e velocidade: rumo 180, 12 nós.",
+     "options": [
+      {
+       "en": "Sarandí, Liberal: mantengo rumo uno-ocho-cero, velocidad uno-dos nudos, cambio.",
+       "pt": "Sarandí, Liberal: mantenho rumo 180, velocidade 12 nós, câmbio.",
+       "score": 2,
+       "fb": "Excelente: números algarismo por algarismo, como manda o procedimento."
+      },
+      {
+       "en": "Vamos para el sur, a doce.",
+       "pt": "Vamos para o sul, a doze.",
+       "score": 1,
+       "fb": "Vago. No rádio diga o rumo exato, algarismo por algarismo: \"uno-ocho-cero\"."
+      },
+      {
+       "en": "Rumbo ciento ochenta, velocidad doce nudos, cambio.",
+       "pt": "Rumo cento e oitenta, velocidade doze nós, câmbio.",
+       "score": 1,
+       "fb": "Correto, mas no rádio se fala algarismo por algarismo: \"uno-ocho-cero\", \"uno-dos\"."
+      }
+     ]
+    },
+    {
+     "who": "npc",
+     "en": "Recibido. Atención: tengo un pesquero sin AIS a dos millas de su banda de estribor. ¿Cómo me copia?",
+     "pt": "Recebido. Atenção: tenho um pesqueiro sem AIS a duas milhas do seu boreste. Como me recebe?"
+    },
+    {
+     "who": "you",
+     "hint": "Agradeça, diga que vai guinar para bombordo e que entendeu.",
+     "options": [
+      {
+       "en": "Recibido, gracias. Caigo a babor para aumentar el CPA, cambio.",
+       "pt": "Recebido, obrigado. Guino para bombordo para aumentar o CPA, câmbio.",
+       "score": 2,
+       "fb": "Muito bom: reconheceu o aviso e informou a manobra."
+      },
+      {
+       "en": "Gracias, ¿dónde está?",
+       "pt": "Obrigado, onde está?",
+       "score": 1,
+       "fb": "Ele já disse: duas milhas a boreste. Informe sua manobra.",
+       "react": {
+        "en": "Dos millas por su estribor, marcación dos-siete-cero, cambio.",
+        "pt": "Duas milhas a boreste, marcação 270, câmbio."
+       }
+      },
+      {
+       "en": "No veo nada.",
+       "pt": "Não vejo nada.",
+       "score": 0,
+       "fb": "Arriscado e pouco profissional. Reconheça e manobre com segurança."
+      }
+     ]
+    },
+    {
+     "who": "npc",
+     "en": "Muy bien, Liberal. Gracias por su cooperación. Nos vemos en el ejercicio. Sarandí, fuera.",
+     "pt": "Muito bem, Liberal. Obrigado pela cooperação. Nos vemos no exercício. Sarandí, fim."
+    }
+   ],
+   "keys": [
+    {
+     "en": "Lo copio fuerte y claro.",
+     "pt": "Recebo alto e claro."
+    },
+    {
+     "en": "Pase al canal…",
+     "pt": "Mude para o canal…"
+    },
+    {
+     "en": "Solicito sus intenciones.",
+     "pt": "Solicito suas intenções."
+    },
+    {
+     "en": "rumbo uno-ocho-cero",
+     "pt": "rumo 180 (algarismo por algarismo)"
+    },
+    {
+     "en": "Caigo a babor.",
+     "pt": "Guino para bombordo."
+    },
+    {
+     "en": "Cambio / Fuera",
+     "pt": "Câmbio / Fim"
+    }
+   ]
+  },
+  {
+   "id": "es-cena-uruguay",
+   "flag": "🇺🇾",
+   "country": "Uruguai",
+   "navy": "Armada Nacional del Uruguay",
+   "partner": "Capitán de Corbeta Federico Pereira",
+   "role": "Segundo Comandante del ROU General Artigas",
+   "accent": "es-UY",
+   "level": 2,
+   "title": "Cena en la cámara",
+   "setting": "Montevidéu. A marinha uruguaia oferece um jantar na praça-d'armas do ROU General Artigas para a delegação brasileira.",
+   "steps": [
+    {
+     "who": "npc",
+     "en": "¡Bienvenidos, che! Siéntese acá, a mi derecha. ¿Ya probó el chivito o es su primera vez en Montevideo?",
+     "pt": "Bem-vindos! Sente-se aqui, à minha direita. Já provou o chivito ou é sua primeira vez em Montevidéu?"
+    },
+    {
+     "who": "you",
+     "hint": "Diga que é a primeira vez e que quer provar.",
+     "options": [
+      {
+       "en": "Es mi primera vez en Montevideo. ¡Me muero por probar el chivito!",
+       "pt": "É minha primeira vez em Montevidéu. Estou louco para provar o chivito!",
+       "score": 2,
+       "fb": "Ótimo, simpático e natural."
+      },
+      {
+       "en": "No, nunca.",
+       "pt": "Não, nunca.",
+       "score": 1,
+       "fb": "Correto, mas curto. Demonstre interesse pela comida local.",
+       "react": {
+        "en": "¡Entonces hoy es el día! El chivito es sagrado acá.",
+        "pt": "Então hoje é o dia! O chivito é sagrado aqui."
+       }
+      },
+      {
+       "en": "No me gusta la comida de acá.",
+       "pt": "Não gosto da comida daqui.",
+       "score": 0,
+       "fb": "Ofende o anfitrião. Mostre curiosidade, mesmo sem conhecer.",
+       "react": {
+        "en": "Ah… bueno. Capaz que hoy cambia de opinión.",
+        "pt": "Ah… bom. Quem sabe hoje muda de opinião."
+       }
+      }
+     ]
+    },
+    {
+     "who": "npc",
+     "en": "¿Y cuánto hace que está en la Marina?",
+     "pt": "E há quanto tempo está na Marinha?"
+    },
+    {
+     "who": "you",
+     "hint": "Diga que está na Marinha há doze anos.",
+     "options": [
+      {
+       "en": "Hace doce años que estoy en la Marina.",
+       "pt": "Estou na Marinha há doze anos.",
+       "score": 2,
+       "fb": "Perfeito: \"hace + tempo + que\"."
+      },
+      {
+       "en": "Estoy en la Marina desde doce años.",
+       "pt": "Estou na Marinha desde doze anos.",
+       "score": 1,
+       "fb": "\"Desde\" é para datas. Para duração use \"hace doce años\" ou \"desde hace doce años\"."
+      },
+      {
+       "en": "Tengo doce años.",
+       "pt": "Tenho doze anos.",
+       "score": 0,
+       "fb": "Isso quer dizer que você tem 12 anos de idade!",
+       "react": {
+        "en": "¿Doce años? ¡Qué joven para Teniente! (risas)",
+        "pt": "Doze anos? Que jovem para tenente! (risos)"
+       }
+      }
+     ]
+    },
+    {
+     "who": "npc",
+     "en": "¿Toma mate? Acá en Uruguay andamos con el termo bajo el brazo todo el día.",
+     "pt": "Toma mate? Aqui no Uruguai andamos com a garrafa térmica debaixo do braço o dia todo."
+    },
+    {
+     "who": "you",
+     "hint": "Aceite e comente que no sul do Brasil também se toma chimarrão.",
+     "options": [
+      {
+       "en": "¡Sí, claro! En el sur de Brasil también tomamos mate, le decimos chimarrão.",
+       "pt": "Sim, claro! No sul do Brasil também tomamos mate, chamamos de chimarrão.",
+       "score": 2,
+       "fb": "Excelente: aceitou e criou uma conexão cultural."
+      },
+      {
+       "en": "Sí, gracias.",
+       "pt": "Sim, obrigado.",
+       "score": 1,
+       "fb": "Educado. Atenção: só diga \"gracias\" quando não quiser mais mate, pois no Uruguai isso significa \"chega\"."
+      },
+      {
+       "en": "No, eso es de viejos.",
+       "pt": "Não, isso é coisa de velho.",
+       "score": 0,
+       "fb": "Desrespeitoso: o mate é um símbolo nacional uruguaio.",
+       "react": {
+        "en": "¡Uy! Que no te escuche el Comandante…",
+        "pt": "Ui! Que o Comandante não te escute…"
+       }
+      }
+     ]
+    },
+    {
+     "who": "npc",
+     "en": "¡Bárbaro! Ahora, el Comandante quiere hacer un brindis.",
+     "pt": "Ótimo! Agora o Comandante quer fazer um brinde."
+    },
+    {
+     "who": "you",
+     "hint": "Faça um brinde à amizade entre as marinhas.",
+     "options": [
+      {
+       "en": "¡Por la amistad entre la Armada uruguaya y la Marina de Brasil! ¡Salud!",
+       "pt": "À amizade entre a Armada uruguaia e a Marinha do Brasil! Saúde!",
+       "score": 2,
+       "fb": "Perfeito para a ocasião."
+      },
+      {
+       "en": "¡Salud!",
+       "pt": "Saúde!",
+       "score": 1,
+       "fb": "Funciona, mas num jantar oficial vale dedicar o brinde."
+      },
+      {
+       "en": "¡Arriba, abajo, al centro y adentro!",
+       "pt": "Pra cima, pra baixo, pro centro e pra dentro!",
+       "score": 0,
+       "fb": "Brinde de festa, informal demais para a praça-d'armas.",
+       "react": {
+        "en": "Ja, ja… ese lo dejamos para después de la cena.",
+        "pt": "Ha, ha… esse a gente deixa para depois do jantar."
+       }
+      }
+     ]
+    },
+    {
+     "who": "npc",
+     "en": "¡Salud! Fue un placer, Teniente. Ojalá nos visiten más seguido. ¡Ta, nos vemos mañana en el ejercicio!",
+     "pt": "Saúde! Foi um prazer, Tenente. Tomara que nos visitem mais vezes. Bom, nos vemos amanhã no exercício!"
+    }
+   ],
+   "keys": [
+    {
+     "en": "Hace doce años que estoy en la Marina.",
+     "pt": "Estou na Marinha há doze anos."
+    },
+    {
+     "en": "¿Toma mate?",
+     "pt": "Toma mate?"
+    },
+    {
+     "en": "\"Gracias\" na roda de mate = não quero mais",
+     "pt": "\"Obrigado\" na roda de mate = chega"
+    },
+    {
+     "en": "¡Por la amistad! ¡Salud!",
+     "pt": "À amizade! Saúde!"
+    },
+    {
+     "en": "Ta / Dale",
+     "pt": "Tá / Beleza (Uruguai / Argentina)"
+    }
+   ]
+  },
+  {
+   "id": "es-briefing-atlasur",
+   "flag": "🇦🇷",
+   "country": "Argentina",
+   "navy": "Armada Argentina",
+   "partner": "Capitán de Fragata Lucía Ferraro",
+   "role": "Oficial de operaciones del ejercicio ATLASUR",
+   "accent": "es-AR",
+   "level": 2,
+   "title": "Briefing del ATLASUR",
+   "setting": "Base Naval Puerto Belgrano. Briefing do exercício ATLASUR com Argentina, Brasil, Uruguai e África do Sul.",
+   "steps": [
+    {
+     "who": "npc",
+     "en": "Buenos días a todos. Empezamos. Mañana zarpamos a las cero seis cero cero. ¿Alguna pregunta sobre el horario?",
+     "pt": "Bom dia a todos. Vamos começar. Amanhã suspendemos às 06h00. Alguma pergunta sobre o horário?"
+    },
+    {
+     "who": "you",
+     "hint": "Pergunte a que horas é o próximo briefing.",
+     "options": [
+      {
+       "en": "Sí, Capitán. ¿A qué hora es el próximo briefing?",
+       "pt": "Sim, Capitã. A que horas é o próximo briefing?",
+       "score": 2,
+       "fb": "Claro e respeitoso."
+      },
+      {
+       "en": "¿Cuándo hablamos otra vez?",
+       "pt": "Quando falamos de novo?",
+       "score": 1,
+       "fb": "Entende-se, mas vago. Fale em \"briefing\" ou \"reunión\".",
+       "react": {
+        "en": "Mañana a las cero cinco treinta, en esta sala.",
+        "pt": "Amanhã às 05h30, nesta sala."
+       }
+      },
+      {
+       "en": "¿Zarpar a las seis? ¡Muy temprano!",
+       "pt": "Suspender às seis? Muito cedo!",
+       "score": 0,
+       "fb": "Reclamar no briefing não pega bem.",
+       "react": {
+        "en": "Es la Marina, Teniente. (risas)",
+        "pt": "É a Marinha, Tenente. (risos)"
+       }
+      }
+     ]
+    },
+    {
+     "who": "npc",
+     "en": "A las cero cinco treinta. Su fragata va a ser el buque guía de la formación. ¿Está claro?",
+     "pt": "Às 05h30. Sua fragata vai ser o navio-guia da formatura. Está claro?"
+    },
+    {
+     "who": "you",
+     "hint": "Confirme que entendeu.",
+     "options": [
+      {
+       "en": "Entendido, Capitán. Seremos el buque guía.",
+       "pt": "Entendido, Capitã. Seremos o navio-guia.",
+       "score": 2,
+       "fb": "Perfeito: confirma e repete o essencial."
+      },
+      {
+       "en": "Sí, sí.",
+       "pt": "Sim, sim.",
+       "score": 1,
+       "fb": "Confirmar repetindo o ponto principal evita erros."
+      },
+      {
+       "en": "¿Qué es buque guía?",
+       "pt": "O que é navio-guia?",
+       "score": 1,
+       "fb": "Tudo bem perguntar, mas vale estudar o vocabulário antes.",
+       "react": {
+        "en": "Es el buque que los demás usan de referencia para mantener su puesto.",
+        "pt": "É o navio que os outros usam como referência para manter o posto."
+       }
+      }
+     ]
+    },
+    {
+     "who": "npc",
+     "en": "Bien. En la fase dos hay tiro de superficie. ¿Su buque tiene alguna limitación?",
+     "pt": "Bem. Na fase dois há tiro de superfície. Seu navio tem alguma limitação?"
+    },
+    {
+     "who": "you",
+     "hint": "Diga que o radar de direção de tiro está em manutenção até quarta.",
+     "options": [
+      {
+       "en": "Sí. Nuestro radar de dirección de tiro está en mantenimiento hasta el miércoles.",
+       "pt": "Sim. Nosso radar de direção de tiro está em manutenção até quarta.",
+       "score": 2,
+       "fb": "Excelente informação para o planejamento."
+      },
+      {
+       "en": "Tenemos un problema con el radar.",
+       "pt": "Temos um problema com o radar.",
+       "score": 1,
+       "fb": "Seja específico: qual radar e até quando.",
+       "react": {
+        "en": "¿Qué radar y hasta cuándo?",
+        "pt": "Qual radar e até quando?"
+       }
+      },
+      {
+       "en": "No, todo bien.",
+       "pt": "Não, tudo bem.",
+       "score": 0,
+       "fb": "Esconder uma limitação pode comprometer o exercício e a segurança."
+      }
+     ]
+    },
+    {
+     "who": "npc",
+     "en": "Gracias por avisar. Lo reprogramamos para el jueves. ¿Algo más?",
+     "pt": "Obrigado por avisar. Reprogramamos para quinta. Algo mais?"
+    },
+    {
+     "who": "you",
+     "hint": "Agradeça e diga que não há mais perguntas.",
+     "options": [
+      {
+       "en": "Nada más, Capitán. Muchas gracias.",
+       "pt": "Nada mais, Capitã. Muito obrigado.",
+       "score": 2,
+       "fb": "Curto e correto."
+      },
+      {
+       "en": "No, chau.",
+       "pt": "Não, tchau.",
+       "score": 0,
+       "fb": "\"Chau\" é informal demais num briefing."
+      },
+      {
+       "en": "No tengo preguntas.",
+       "pt": "Não tenho perguntas.",
+       "score": 1,
+       "fb": "Correto. Um agradecimento fecha melhor."
+      }
+     ]
+    },
+    {
+     "who": "npc",
+     "en": "Perfecto. Nos vemos en el debriefing. ¡Buena navegación a todos!",
+     "pt": "Perfeito. Nos vemos no debriefing. Boa navegação a todos!"
+    }
+   ],
+   "keys": [
+    {
+     "en": "¿A qué hora es el próximo briefing?",
+     "pt": "A que horas é o próximo briefing?"
+    },
+    {
+     "en": "zarpar",
+     "pt": "suspender / sair do porto"
+    },
+    {
+     "en": "el buque guía",
+     "pt": "o navio-guia"
+    },
+    {
+     "en": "Está en mantenimiento hasta el miércoles.",
+     "pt": "Está em manutenção até quarta."
+    },
+    {
+     "en": "Nada más. Muchas gracias.",
+     "pt": "Nada mais. Muito obrigado."
+    }
+   ]
+  },
+  {
+   "id": "es-reabastecimiento-chile",
+   "flag": "🇨🇱",
+   "country": "Chile",
+   "navy": "Armada de Chile",
+   "partner": "Suboficial Mayor Patricio Muñoz",
+   "role": "Jefe de faena del petrolero AO Almirante Montt",
+   "accent": "es-CL",
+   "level": 3,
+   "title": "Reabastecimiento en el mar",
+   "setting": "Exercício UNITAS no Pacífico. Sua fragata vai receber combustível do navio-tanque chileno, navegando lado a lado.",
+   "steps": [
+    {
+     "who": "npc",
+     "en": "Fragata brasileña, aquí Almirante Montt. Estamos listos por la banda de babor. Velocidad de faena: uno-dos nudos. ¿Listos para recibir la guía?",
+     "pt": "Fragata brasileira, aqui Almirante Montt. Estamos prontos pelo bombordo. Velocidade de faina: 12 nós. Prontos para receber a retinida?"
+    },
+    {
+     "who": "you",
+     "hint": "Confirme que estão prontos para receber a retinida.",
+     "options": [
+      {
+       "en": "Afirmativo, listos para recibir la guía por estribor. Personal fuera de la línea de tiro.",
+       "pt": "Afirmativo, prontos para receber a retinida por boreste. Pessoal fora da linha de tiro.",
+       "score": 2,
+       "fb": "Muito bom: confirmou o bordo e a segurança do pessoal."
+      },
+      {
+       "en": "Sí, listos.",
+       "pt": "Sim, prontos.",
+       "score": 1,
+       "fb": "Funciona. Informar o bordo e a segurança deixa tudo mais claro."
+      },
+      {
+       "en": "Espere, todavía no sabemos.",
+       "pt": "Espere, ainda não sabemos.",
+       "score": 0,
+       "fb": "Na faina, cada segundo ao lado do navio-tanque é perigoso. Prepare-se antes.",
+       "react": {
+        "en": "Fragata, no podemos esperar mucho acá al costado. ¡Apúrense, oiga!",
+        "pt": "Fragata, não podemos esperar muito aqui ao lado. Andem logo!"
+       }
+      }
+     ]
+    },
+    {
+     "who": "npc",
+     "en": "¡Guía afuera! Ahora pasamos la manguera de combustible. Avisen cuando esté conectada.",
+     "pt": "Retinida lançada! Agora passamos o mangote de combustível. Avisem quando estiver conectado."
+    },
+    {
+     "who": "you",
+     "hint": "Avise que o mangote está conectado e que podem começar o bombeio.",
+     "options": [
+      {
+       "en": "Manguera conectada. Pueden iniciar el bombeo.",
+       "pt": "Mangote conectado. Podem iniciar o bombeio.",
+       "score": 2,
+       "fb": "Claro e na sequência certa."
+      },
+      {
+       "en": "Ya está. Manden el diésel.",
+       "pt": "Pronto. Mandem o diesel.",
+       "score": 1,
+       "fb": "Entende-se, mas use a fraseologia: \"manguera conectada, pueden iniciar el bombeo\"."
+      },
+      {
+       "en": "Creo que está bien conectada.",
+       "pt": "Acho que está bem conectado.",
+       "score": 0,
+       "fb": "\"Creo\" gera dúvida. Confirme antes de autorizar o bombeio.",
+       "react": {
+        "en": "¿Cree o está seguro? Confirme, por favor.",
+        "pt": "Acha ou tem certeza? Confirme, por favor."
+       }
+      }
+     ]
+    },
+    {
+     "who": "npc",
+     "en": "Iniciando bombeo. ¡Atención! Tenemos una pérdida en el acople de nuestro lado. Paramos el bombeo.",
+     "pt": "Iniciando bombeio. Atenção! Temos um vazamento no acoplamento do nosso lado. Paramos o bombeio."
+    },
+    {
+     "who": "you",
+     "hint": "Confirme e informe que vai chamar a equipe de controle de avarias para o convés.",
+     "options": [
+      {
+       "en": "Recibido, bombeo detenido. Envío a la cubierta el equipo de control de averías por si acaso.",
+       "pt": "Recebido, bombeio parado. Envio ao convés a equipe de controle de avarias por precaução.",
+       "score": 2,
+       "fb": "Excelente: reconheceu e tomou uma medida de segurança."
+      },
+      {
+       "en": "¿Qué pasó?",
+       "pt": "O que aconteceu?",
+       "score": 1,
+       "fb": "Ele já explicou. Reconheça e informe o que vai fazer."
+      },
+      {
+       "en": "No importa, sigan bombeando.",
+       "pt": "Não importa, continuem bombeando.",
+       "score": 0,
+       "fb": "Grave falha de segurança: vazamento de combustível é risco de incêndio e poluição.",
+       "react": {
+        "en": "¡Negativo! No bombeamos con una pérdida.",
+        "pt": "Negativo! Não bombeamos com vazamento."
+       }
+      }
+     ]
+    },
+    {
+     "who": "npc",
+     "en": "Pérdida controlada. Reiniciamos bombeo. Faltan diez minutos. ¿Todo bien de su lado?",
+     "pt": "Vazamento controlado. Reiniciamos o bombeio. Faltam dez minutos. Tudo bem do seu lado?"
+    },
+    {
+     "who": "you",
+     "hint": "Diga que está tudo certo e agradeça.",
+     "options": [
+      {
+       "en": "Todo en orden de nuestro lado. Gracias, Almirante Montt, ¡excelente faena!",
+       "pt": "Tudo em ordem do nosso lado. Obrigado, Almirante Montt, excelente faina!",
+       "score": 2,
+       "fb": "Profissional e cordial."
+      },
+      {
+       "en": "Todo bien.",
+       "pt": "Tudo bem.",
+       "score": 1,
+       "fb": "Correto. Um elogio à faina fecha bem."
+      },
+      {
+       "en": "Más o menos.",
+       "pt": "Mais ou menos.",
+       "score": 0,
+       "fb": "Ambíguo numa faina: diga claramente se há problema ou não."
+      }
+     ]
+    },
+    {
+     "who": "npc",
+     "en": "¡Bombeo terminado! Desconecten la manguera. ¡Bravo Zulu, fragata! Buena navegación.",
+     "pt": "Bombeio terminado! Desconectem o mangote. Bravo Zulu, fragata! Boa navegação."
+    }
+   ],
+   "keys": [
+    {
+     "en": "Listos para recibir la guía.",
+     "pt": "Prontos para receber a retinida."
+    },
+    {
+     "en": "Manguera conectada.",
+     "pt": "Mangote conectado."
+    },
+    {
+     "en": "Pueden iniciar el bombeo.",
+     "pt": "Podem iniciar o bombeio."
+    },
+    {
+     "en": "una pérdida",
+     "pt": "um vazamento (Argentina/Chile/Uruguai)"
+    },
+    {
+     "en": "¡Bravo Zulu!",
+     "pt": "Muito bem!"
+    }
+   ]
+  },
+  {
+   "id": "es-sar-rio-de-la-plata",
+   "flag": "🇺🇾",
+   "country": "Uruguai",
+   "navy": "Armada Nacional del Uruguay",
+   "partner": "Teniente de Navío Gonzalo Silva",
+   "role": "Coordinador del MRCC Montevideo",
+   "accent": "es-UY",
+   "level": 2,
+   "title": "Búsqueda en el Río de la Plata",
+   "setting": "Um veleiro com três tripulantes está desaparecido no Rio da Prata. O centro de salvamento uruguaio coordena a busca e chama o seu navio.",
+   "steps": [
+    {
+     "who": "npc",
+     "en": "Buque brasileño, aquí MRCC Montevideo. Tenemos un velero desaparecido con tres personas a bordo. ¿Pueden apoyar la búsqueda?",
+     "pt": "Navio brasileiro, aqui é o MRCC Montevidéu. Temos um veleiro desaparecido com três pessoas a bordo. Podem apoiar a busca?"
+    },
+    {
+     "who": "you",
+     "hint": "Diga que sim e informe sua posição e hora estimada de chegada.",
+     "options": [
+      {
+       "en": "Afirmativo. Estamos a veinte millas al este. Podemos estar en la zona en una hora y media.",
+       "pt": "Afirmativo. Estamos a vinte milhas a leste. Podemos estar na área em uma hora e meia.",
+       "score": 2,
+       "fb": "Perfeito: aceitou e deu posição e ETA."
+      },
+      {
+       "en": "Sí, podemos.",
+       "pt": "Sim, podemos.",
+       "score": 1,
+       "fb": "Útil, mas o coordenador precisa da posição e do tempo de chegada.",
+       "react": {
+        "en": "Gracias. ¿Su posición y hora estimada de arribo?",
+        "pt": "Obrigado. Sua posição e hora estimada de chegada?"
+       }
+      },
+      {
+       "en": "No es nuestra zona.",
+       "pt": "Não é a nossa área.",
+       "score": 0,
+       "fb": "No mar, ajudar uma busca é dever. Ofereça apoio."
+      }
+     ]
+    },
+    {
+     "who": "npc",
+     "en": "Excelente. Último contacto: hace seis horas, al sur de Punta del Este. Velero blanco, de diez metros, vela roja.",
+     "pt": "Excelente. Último contato: há seis horas, ao sul de Punta del Este. Veleiro branco, de dez metros, vela vermelha."
+    },
+    {
+     "who": "you",
+     "hint": "Repita os dados para confirmar.",
+     "options": [
+      {
+       "en": "Copiado: velero blanco de diez metros, vela roja, último contacto al sur de Punta del Este hace seis horas.",
+       "pt": "Copiado: veleiro branco de dez metros, vela vermelha, último contato ao sul de Punta del Este há seis horas.",
+       "score": 2,
+       "fb": "Excelente: repetir os dados evita erros na busca."
+      },
+      {
+       "en": "Velero blanco, ok.",
+       "pt": "Veleiro branco, ok.",
+       "score": 1,
+       "fb": "Repita todos os dados importantes."
+      },
+      {
+       "en": "¿De qué color es la vela? Repita.",
+       "pt": "De que cor é a vela? Repita.",
+       "score": 1,
+       "fb": "Tudo bem pedir, mas era \"roja\" (vermelha).",
+       "react": {
+        "en": "Vela roja, roja.",
+        "pt": "Vela vermelha, vermelha."
+       }
+      }
+     ]
+    },
+    {
+     "who": "npc",
+     "en": "Le asigno el sector Bravo. Patrón de búsqueda: cuadrado expansivo. Infórmeme cada media hora.",
+     "pt": "Designo-lhe o setor Bravo. Padrão de busca: quadrado expansivo. Informe-me a cada meia hora."
+    },
+    {
+     "who": "you",
+     "hint": "Confirme o setor, o padrão e os relatórios.",
+     "options": [
+      {
+       "en": "Recibido: sector Bravo, cuadrado expansivo, informes cada media hora.",
+       "pt": "Recebido: setor Bravo, quadrado expansivo, relatórios a cada meia hora.",
+       "score": 2,
+       "fb": "Perfeito."
+      },
+      {
+       "en": "Recibido, sector B.",
+       "pt": "Recebido, setor B.",
+       "score": 1,
+       "fb": "Use o alfabeto fonético (\"Bravo\") e confirme tudo."
+      },
+      {
+       "en": "¿Cuadrado qué?",
+       "pt": "Quadrado o quê?",
+       "score": 0,
+       "fb": "Vale estudar os padrões de busca (SAR) antes do exercício.",
+       "react": {
+        "en": "Cuadrado expansivo, Teniente. Desde el punto de dato, en espiral cuadrada.",
+        "pt": "Quadrado expansivo, Tenente. A partir do ponto datum, em espiral quadrada."
+       }
+      }
+     ]
+    },
+    {
+     "who": "npc",
+     "en": "MRCC Montevideo. ¿Alguna novedad?",
+     "pt": "MRCC Montevidéu. Alguma novidade?"
+    },
+    {
+     "who": "you",
+     "hint": "Informe que avistou uma balsa salva-vidas laranja com três pessoas.",
+     "options": [
+      {
+       "en": "¡Afirmativo! Balsa salvavidas naranja con tres personas, en marcación cero-cuatro-cinco, una milla. Arriamos el bote.",
+       "pt": "Afirmativo! Balsa salva-vidas laranja com três pessoas, na marcação 045, uma milha. Arriamos o bote.",
+       "score": 2,
+       "fb": "Relatório perfeito: o quê, onde e a ação tomada."
+      },
+      {
+       "en": "¡Encontramos a la gente!",
+       "pt": "Encontramos o pessoal!",
+       "score": 1,
+       "fb": "Boa notícia, mas falta posição e o que vai fazer.",
+       "react": {
+        "en": "¡Excelente! ¿Posición y estado de los náufragos?",
+        "pt": "Excelente! Posição e estado dos náufragos?"
+       }
+      },
+      {
+       "en": "Hay algo naranja allá.",
+       "pt": "Tem algo laranja lá.",
+       "score": 0,
+       "fb": "Vago demais. Dê marcação, distância e descrição."
+      }
+     ]
+    },
+    {
+     "who": "npc",
+     "en": "¡Bravo Zulu! Los tres náufragos están a salvo. Gracias, buque brasileño. MRCC Montevideo, fuera.",
+     "pt": "Bravo Zulu! Os três náufragos estão a salvo. Obrigado, navio brasileiro. MRCC Montevidéu, fim."
+    }
+   ],
+   "keys": [
+    {
+     "en": "la búsqueda y rescate",
+     "pt": "a busca e salvamento"
+    },
+    {
+     "en": "el cuadrado expansivo",
+     "pt": "o quadrado expansivo"
+    },
+    {
+     "en": "la hora estimada de arribo",
+     "pt": "a hora estimada de chegada (ETA)"
+    },
+    {
+     "en": "los náufragos",
+     "pt": "os náufragos"
+    },
+    {
+     "en": "Arriamos el bote.",
+     "pt": "Arriamos o bote."
+    }
+   ]
+  },
+  {
+   "id": "es-rancho-peru",
+   "flag": "🇵🇪",
+   "country": "Peru",
+   "navy": "Marina de Guerra del Perú",
+   "partner": "Cabo Diego Quispe",
+   "role": "Cocinero del BAP Guise",
+   "accent": "es-PE",
+   "level": 1,
+   "title": "En el comedor",
+   "setting": "Callao. Você almoça no rancho de um navio peruano com a guarnição.",
+   "steps": [
+    {
+     "who": "npc",
+     "en": "¡Buenas! Hoy tenemos ceviche y lomo saltado. ¿Qué le sirvo?",
+     "pt": "Olá! Hoje temos ceviche e lomo saltado. O que eu lhe sirvo?"
+    },
+    {
+     "who": "you",
+     "hint": "Peça o lomo saltado educadamente.",
+     "options": [
+      {
+       "en": "Un lomo saltado, por favor. ¡Huele riquísimo!",
+       "pt": "Um lomo saltado, por favor. Está com um cheiro delicioso!",
+       "score": 2,
+       "fb": "Educado e simpático."
+      },
+      {
+       "en": "Lomo.",
+       "pt": "Lomo.",
+       "score": 1,
+       "fb": "Funciona, mas \"por favor\" faz diferença."
+      },
+      {
+       "en": "Dame eso.",
+       "pt": "Me dá isso.",
+       "score": 0,
+       "fb": "Rude. Use \"¿Me sirve…, por favor?\".",
+       "react": {
+        "en": "¿Cuál de los dos?",
+        "pt": "Qual dos dois?"
+       }
+      }
+     ]
+    },
+    {
+     "who": "npc",
+     "en": "¡Aquí tiene! ¿Quiere ají? Pica un poquito.",
+     "pt": "Aqui está! Quer ají (pimenta)? Arde um pouquinho."
+    },
+    {
+     "who": "you",
+     "hint": "Aceite só um pouco.",
+     "options": [
+      {
+       "en": "Sí, pero solo un poquito, por favor.",
+       "pt": "Sim, mas só um pouquinho, por favor.",
+       "score": 2,
+       "fb": "Perfeito."
+      },
+      {
+       "en": "No, gracias.",
+       "pt": "Não, obrigado.",
+       "score": 1,
+       "fb": "Educado. Provar a comida local agrada o anfitrião."
+      },
+      {
+       "en": "Sí, mucho, mucho.",
+       "pt": "Sim, muito, muito.",
+       "score": 1,
+       "fb": "Corajoso! O ají peruano costuma ser bem forte.",
+       "react": {
+        "en": "¡Ay, cuidado, ah! ¡Este ají es bravo!",
+        "pt": "Ai, cuidado! Este ají é bravo!"
+       }
+      }
+     ]
+    },
+    {
+     "who": "npc",
+     "en": "¿Y qué tal? ¿Le gusta la comida peruana?",
+     "pt": "E aí? Gosta da comida peruana?"
+    },
+    {
+     "who": "you",
+     "hint": "Elogie a comida.",
+     "options": [
+      {
+       "en": "¡Está buenísimo! Felicitaciones al cocinero.",
+       "pt": "Está ótimo! Parabéns ao cozinheiro.",
+       "score": 2,
+       "fb": "O cozinheiro vai ficar feliz."
+      },
+      {
+       "en": "Está bien.",
+       "pt": "Está bom.",
+       "score": 1,
+       "fb": "Correto, mas pouco entusiasmado."
+      },
+      {
+       "en": "Está exquisito, pero el de Brasil es mejor.",
+       "pt": "Está delicioso, mas o do Brasil é melhor.",
+       "score": 0,
+       "fb": "Comparar e diminuir a comida do anfitrião não pega bem."
+      }
+     ]
+    },
+    {
+     "who": "npc",
+     "en": "¡Gracias! Mañana hay causa limeña. ¿Viene?",
+     "pt": "Obrigado! Amanhã tem causa limeña. Vem?"
+    },
+    {
+     "who": "you",
+     "hint": "Diga que vem com certeza.",
+     "options": [
+      {
+       "en": "¡Claro que sí! Mañana vengo seguro.",
+       "pt": "Claro que sim! Amanhã venho com certeza.",
+       "score": 2,
+       "fb": "Ótimo."
+      },
+      {
+       "en": "Tal vez.",
+       "pt": "Talvez.",
+       "score": 1,
+       "fb": "Pouco caloroso."
+      },
+      {
+       "en": "No sé qué es eso.",
+       "pt": "Não sei o que é isso.",
+       "score": 1,
+       "fb": "Honesto! Pergunte: \"¿Qué es la causa?\".",
+       "react": {
+        "en": "Es puré de papa amarilla con pollo o atún. ¡Le va a encantar!",
+        "pt": "É purê de batata amarela com frango ou atum. Vai adorar!"
+       }
+      }
+     ]
+    },
+    {
+     "who": "npc",
+     "en": "¡Lo esperamos! Buen provecho, Teniente.",
+     "pt": "Esperamos você! Bom apetite, Tenente."
+    }
+   ],
+   "keys": [
+    {
+     "en": "¿Qué le sirvo?",
+     "pt": "O que eu lhe sirvo?"
+    },
+    {
+     "en": "Solo un poquito.",
+     "pt": "Só um pouquinho."
+    },
+    {
+     "en": "¡Está buenísimo!",
+     "pt": "Está ótimo!"
+    },
+    {
+     "en": "Buen provecho.",
+     "pt": "Bom apetite."
+    },
+    {
+     "en": "pica",
+     "pt": "arde (pimenta)"
+    }
+   ]
+  },
+  {
+   "id": "es-curso-espana",
+   "flag": "🇪🇸",
+   "country": "Espanha",
+   "navy": "Armada Española",
+   "partner": "Alférez de Navío Elena Navarro",
+   "role": "Instructora de la Escuela Naval Militar de Marín",
+   "accent": "es-ES",
+   "level": 1,
+   "title": "Primer día de curso",
+   "setting": "Marín, Galícia. Primeiro dia de um curso de intercâmbio na Escola Naval espanhola. Repare no \"vosotros\" e no \"z\" com som de \"th\".",
+   "steps": [
+    {
+     "who": "npc",
+     "en": "Buenos días. Usted debe ser el oficial brasileño. ¿Cómo se llama?",
+     "pt": "Bom dia. O senhor deve ser o oficial brasileiro. Como se chama?"
+    },
+    {
+     "who": "you",
+     "hint": "Apresente-se.",
+     "options": [
+      {
+       "en": "Buenos días. Me llamo Rafael Costa, soy Teniente de la Marina de Brasil.",
+       "pt": "Bom dia. Meu nome é Rafael Costa, sou Tenente da Marinha do Brasil.",
+       "score": 2,
+       "fb": "Perfeito."
+      },
+      {
+       "en": "Rafael.",
+       "pt": "Rafael.",
+       "score": 1,
+       "fb": "Correto, mas acrescente posto e marinha."
+      },
+      {
+       "en": "Me llamo es Rafael.",
+       "pt": "Meu chamo é Rafael.",
+       "score": 0,
+       "fb": "Mistura de estruturas: diga \"Me llamo Rafael\" ou \"Mi nombre es Rafael\".",
+       "react": {
+        "en": "Encantada, Rafael.",
+        "pt": "Muito prazer, Rafael."
+       }
+      }
+     ]
+    },
+    {
+     "who": "npc",
+     "en": "Encantada. Aquí en España, ¿entiende bien nuestro acento?",
+     "pt": "Prazer. Aqui na Espanha, entende bem o nosso sotaque?"
+    },
+    {
+     "who": "you",
+     "hint": "Diga que entende quase tudo, mas que às vezes precisa que ela fale mais devagar.",
+     "options": [
+      {
+       "en": "Entiendo casi todo, pero a veces necesito que hable más despacio.",
+       "pt": "Entendo quase tudo, mas às vezes preciso que fale mais devagar.",
+       "score": 2,
+       "fb": "Excelente frase para qualquer curso."
+      },
+      {
+       "en": "Sí, todo.",
+       "pt": "Sim, tudo.",
+       "score": 1,
+       "fb": "Se não for verdade, você vai se perder. Peça calma quando precisar."
+      },
+      {
+       "en": "No entiendo nada.",
+       "pt": "Não entendo nada.",
+       "score": 0,
+       "fb": "Exagero. Diga o que entende e peça ajuda.",
+       "react": {
+        "en": "¡Pues hablaré más despacio, no se preocupe!",
+        "pt": "Pois falarei mais devagar, não se preocupe!"
+       }
+      }
+     ]
+    },
+    {
+     "who": "npc",
+     "en": "Muy bien. Vosotros, los alumnos extranjeros, tenéis clase de navegación a las nueve. ¿Tiene alguna duda?",
+     "pt": "Muito bem. Vocês, os alunos estrangeiros, têm aula de navegação às nove. Tem alguma dúvida?"
+    },
+    {
+     "who": "you",
+     "hint": "Pergunte onde é a sala de aula.",
+     "options": [
+      {
+       "en": "Sí, ¿dónde está el aula de navegación?",
+       "pt": "Sim, onde fica a sala de navegação?",
+       "score": 2,
+       "fb": "Correto. \"Aula\" é sala de aula."
+      },
+      {
+       "en": "¿Dónde es la clase?",
+       "pt": "Onde é a aula?",
+       "score": 1,
+       "fb": "Para localização use \"estar\": \"¿Dónde está el aula?\"."
+      },
+      {
+       "en": "¿Puedo llegar a las diez?",
+       "pt": "Posso chegar às dez?",
+       "score": 0,
+       "fb": "Pedir para atrasar no primeiro dia não pega bem."
+      }
+     ]
+    },
+    {
+     "who": "npc",
+     "en": "En el edificio de enfrente, segunda planta. ¡Que vaya bien el curso!",
+     "pt": "No prédio em frente, segundo andar. Que o curso corra bem!"
+    }
+   ],
+   "keys": [
+    {
+     "en": "Me llamo…",
+     "pt": "Meu nome é…"
+    },
+    {
+     "en": "Hable más despacio, por favor.",
+     "pt": "Fale mais devagar, por favor."
+    },
+    {
+     "en": "vosotros tenéis",
+     "pt": "vocês têm (só na Espanha)"
+    },
+    {
+     "en": "¿Dónde está el aula?",
+     "pt": "Onde fica a sala?"
+    },
+    {
+     "en": "la planta",
+     "pt": "o andar (Espanha; no Cone Sul: \"el piso\")"
+    }
+   ]
+  },
+  {
+   "id": "es-esmeralda-chile",
+   "flag": "🇨🇱",
+   "country": "Chile",
+   "navy": "Armada de Chile",
+   "partner": "Guardiamarina Ignacio Fuentes",
+   "role": "Guía a bordo del buque escuela Esmeralda",
+   "accent": "es-CL",
+   "level": 1,
+   "title": "Visita a la Esmeralda",
+   "setting": "O navio-escola chileno Esmeralda, um veleiro de quatro mastros, atraca no Rio. Um guarda-marinha mostra o navio.",
+   "steps": [
+    {
+     "who": "npc",
+     "en": "¡Hola, bienvenido a la Esmeralda! ¿Sabía que es uno de los veleros más altos del mundo?",
+     "pt": "Olá, bem-vindo à Esmeralda! Sabia que é um dos veleiros mais altos do mundo?"
+    },
+    {
+     "who": "you",
+     "hint": "Diga que não sabia e pergunte a altura dos mastros.",
+     "options": [
+      {
+       "en": "¡No sabía! ¿Qué altura tienen los palos?",
+       "pt": "Não sabia! Qual a altura dos mastros?",
+       "score": 2,
+       "fb": "Ótimo: em navio, mastro é \"palo\"."
+      },
+      {
+       "en": "¿Es grande?",
+       "pt": "É grande?",
+       "score": 1,
+       "fb": "Pergunta vaga, mas ele vai responder.",
+       "react": {
+        "en": "¡Grandísimo! El palo mayor mide casi cincuenta metros.",
+        "pt": "Enorme! O mastro principal mede quase cinquenta metros."
+       }
+      },
+      {
+       "en": "Sí, ya sé todo.",
+       "pt": "Sim, já sei tudo.",
+       "score": 0,
+       "fb": "Corta a conversa. Mostre interesse."
+      }
+     ]
+    },
+    {
+     "who": "npc",
+     "en": "Casi cincuenta metros. Los guardiamarinas suben a las vergas para trabajar las velas. ¿Usted subiría?",
+     "pt": "Quase cinquenta metros. Os guardas-marinha sobem às vergas para trabalhar as velas. O senhor subiria?"
+    },
+    {
+     "who": "you",
+     "hint": "Responda com bom humor que tem um pouco de medo de altura.",
+     "options": [
+      {
+       "en": "¡Me da un poco de miedo la altura, pero lo intentaría!",
+       "pt": "Tenho um pouco de medo de altura, mas tentaria!",
+       "score": 2,
+       "fb": "Simpático e honesto."
+      },
+      {
+       "en": "No.",
+       "pt": "Não.",
+       "score": 1,
+       "fb": "Seco demais."
+      },
+      {
+       "en": "Tengo miedo de altura.",
+       "pt": "Tenho medo de altura.",
+       "score": 1,
+       "fb": "Entende-se, mas o natural é \"me da miedo la altura\" ou \"le tengo miedo a la altura\".",
+       "react": {
+        "en": "¡Tranquilo, a todos nos pasa al principio, po!",
+        "pt": "Calma, acontece com todos no começo!"
+       }
+      }
+     ]
+    },
+    {
+     "who": "npc",
+     "en": "¿Y cuánto tiempo se queda en Valparaíso cuando nos visite?",
+     "pt": "E quanto tempo vai ficar em Valparaíso quando nos visitar?"
+    },
+    {
+     "who": "you",
+     "hint": "Diga que ficará uma semana e pergunte o que recomenda.",
+     "options": [
+      {
+       "en": "Una semana. ¿Qué me recomienda conocer?",
+       "pt": "Uma semana. O que me recomenda conhecer?",
+       "score": 2,
+       "fb": "Ótimo para puxar conversa."
+      },
+      {
+       "en": "Siete días.",
+       "pt": "Sete dias.",
+       "score": 1,
+       "fb": "Responde, mas não continua a conversa."
+      },
+      {
+       "en": "No sé, no me interesa mucho Chile.",
+       "pt": "Não sei, não me interessa muito o Chile.",
+       "score": 0,
+       "fb": "Ofensivo para o anfitrião."
+      }
+     ]
+    },
+    {
+     "who": "npc",
+     "en": "¡Los cerros de Valparaíso y una buena empanada de pino! Lo pasará bacán. ¡Gracias por la visita!",
+     "pt": "Os morros de Valparaíso e uma boa empanada de carne! Vai se divertir muito. Obrigado pela visita!"
+    }
+   ],
+   "keys": [
+    {
+     "en": "el palo",
+     "pt": "o mastro"
+    },
+    {
+     "en": "la verga",
+     "pt": "a verga"
+    },
+    {
+     "en": "Me da miedo la altura.",
+     "pt": "Tenho medo de altura."
+    },
+    {
+     "en": "¿Qué me recomienda?",
+     "pt": "O que me recomenda?"
+    },
+    {
+     "en": "bacán / po",
+     "pt": "legal / reforço de fala (Chile)"
+    }
+   ]
+  },
+  {
+   "id": "es-abordaje-colombia",
+   "flag": "🇨🇴",
+   "country": "Colômbia",
+   "navy": "Armada de Colombia",
+   "partner": "Teniente de Corbeta Andrés Morales",
+   "role": "Jefe del trozo de visita del ARC 7 de Agosto",
+   "accent": "es-CO",
+   "level": 3,
+   "title": "Visita y registro",
+   "setting": "Operação combinada contra o narcotráfico no Caribe. Sua equipe e a colombiana vão abordar uma embarcação suspeita.",
+   "steps": [
+    {
+     "who": "npc",
+     "en": "Teniente, el blanco es una lancha rápida sin bandera, a tres millas. Mi equipo aborda primero, el suyo da seguridad. ¿De acuerdo?",
+     "pt": "Tenente, o alvo é uma lancha rápida sem bandeira, a três milhas. Minha equipe aborda primeiro, a sua dá segurança. De acordo?"
+    },
+    {
+     "who": "you",
+     "hint": "Concorde e confirme a função da sua equipe.",
+     "options": [
+      {
+       "en": "De acuerdo. Mi equipo da seguridad desde el bote y apoya el registro cuando usted lo ordene.",
+       "pt": "De acordo. Minha equipe dá segurança do bote e apoia a revista quando o senhor ordenar.",
+       "score": 2,
+       "fb": "Excelente: confirmou a missão e a coordenação."
+      },
+      {
+       "en": "Ok.",
+       "pt": "Ok.",
+       "score": 1,
+       "fb": "Confirme a sua função para evitar mal-entendidos."
+      },
+      {
+       "en": "Mejor abordamos nosotros primero.",
+       "pt": "Melhor nós abordarmos primeiro.",
+       "score": 0,
+       "fb": "O plano já foi definido pelo líder. Discuta antes do briefing, não na hora.",
+       "react": {
+        "en": "Negativo, Teniente. El plan ya está aprobado.",
+        "pt": "Negativo, Tenente. O plano já está aprovado."
+       }
+      }
+     ]
+    },
+    {
+     "who": "npc",
+     "en": "La lancha no se detiene. Dé la orden de parar por altavoz, en español y en inglés.",
+     "pt": "A lancha não para. Dê a ordem de parar pelo alto-falante, em espanhol e em inglês."
+    },
+    {
+     "who": "you",
+     "hint": "Ordene que a lancha pare.",
+     "options": [
+      {
+       "en": "¡Lancha sin bandera, aquí la Armada! ¡Detenga sus motores inmediatamente!",
+       "pt": "Lancha sem bandeira, aqui é a Marinha! Pare seus motores imediatamente!",
+       "score": 2,
+       "fb": "Firme e claro."
+      },
+      {
+       "en": "Por favor, ¿pueden parar?",
+       "pt": "Por favor, podem parar?",
+       "score": 1,
+       "fb": "Educado demais para a situação. Seja firme e imperativo."
+      },
+      {
+       "en": "¡Paren o disparamos!",
+       "pt": "Parem ou atiramos!",
+       "score": 0,
+       "fb": "Ameaça fora das regras de empeñamiento. Siga a escalada prevista."
+      }
+     ]
+    },
+    {
+     "who": "npc",
+     "en": "Se detuvieron. Ya estamos a bordo. Encontramos dos personas y paquetes en la bodega. ¿Qué informa su bote?",
+     "pt": "Pararam. Já estamos a bordo. Encontramos duas pessoas e pacotes no porão. O que informa o seu bote?"
+    },
+    {
+     "who": "you",
+     "hint": "Informe que não há outras embarcações e que o perímetro está seguro.",
+     "options": [
+      {
+       "en": "Sin otros contactos en la zona. Perímetro seguro.",
+       "pt": "Sem outros contatos na área. Perímetro seguro.",
+       "score": 2,
+       "fb": "Curto e preciso."
+      },
+      {
+       "en": "Todo tranquilo.",
+       "pt": "Tudo tranquilo.",
+       "score": 1,
+       "fb": "Entende-se. Use \"perímetro seguro\"."
+      },
+      {
+       "en": "Creo que vi algo, pero no sé.",
+       "pt": "Acho que vi algo, mas não sei.",
+       "score": 0,
+       "fb": "Se viu algo, informe marcação e distância. Dúvida também se reporta com precisão.",
+       "react": {
+        "en": "¿Marcación y distancia? ¡Confirme!",
+        "pt": "Marcação e distância? Confirme!"
+       }
+      }
+     ]
+    },
+    {
+     "who": "npc",
+     "en": "Bien. Llevamos la lancha a puerto. Excelente trabajo combinado, Teniente.",
+     "pt": "Bem. Levamos a lancha ao porto. Excelente trabalho combinado, Tenente."
+    },
+    {
+     "who": "you",
+     "hint": "Agradeça e elogie a equipe colombiana.",
+     "options": [
+      {
+       "en": "Gracias, Teniente. Su equipo trabajó con mucho profesionalismo.",
+       "pt": "Obrigado, Tenente. Sua equipe trabalhou com muito profissionalismo.",
+       "score": 2,
+       "fb": "Perfeito."
+      },
+      {
+       "en": "Gracias.",
+       "pt": "Obrigado.",
+       "score": 1,
+       "fb": "Um elogio fortalece a cooperação."
+      },
+      {
+       "en": "Fue fácil.",
+       "pt": "Foi fácil.",
+       "score": 0,
+       "fb": "Minimiza o trabalho de todos."
+      }
+     ]
+    },
+    {
+     "who": "npc",
+     "en": "¡Bravo Zulu para todos! Regresamos al buque.",
+     "pt": "Bravo Zulu para todos! Voltamos ao navio."
+    }
+   ],
+   "keys": [
+    {
+     "en": "el trozo de visita",
+     "pt": "o grupo de visita e inspeção"
+    },
+    {
+     "en": "¡Detenga sus motores!",
+     "pt": "Pare seus motores!"
+    },
+    {
+     "en": "Perímetro seguro.",
+     "pt": "Perímetro seguro."
+    },
+    {
+     "en": "la bodega",
+     "pt": "o porão"
+    },
+    {
+     "en": "las reglas de empeñamiento",
+     "pt": "as regras de engajamento"
+    }
+   ]
+  },
+  {
+   "id": "es-averias-mexico",
+   "flag": "🇲🇽",
+   "country": "México",
+   "navy": "Armada de México",
+   "partner": "Primer Maestre Rosa Hernández",
+   "role": "Jefa de control de averías del ARM Benito Juárez",
+   "accent": "es-MX",
+   "level": 2,
+   "title": "Ejercicio de averías",
+   "setting": "Exercício de controle de avarias a bordo de uma fragata mexicana. Você faz parte da equipe.",
+   "steps": [
+    {
+     "who": "npc",
+     "en": "¡Atención! Ejercicio, ejercicio. Incendio en la cocina. ¿Cuál es su primera acción?",
+     "pt": "Atenção! Exercício, exercício. Incêndio na cozinha. Qual é a sua primeira ação?"
+    },
+    {
+     "who": "you",
+     "hint": "Diga que vai dar o alarme e informar o passadiço.",
+     "options": [
+      {
+       "en": "Doy la alarma e informo al puente: ¡incendio en la cocina!",
+       "pt": "Dou o alarme e informo o passadiço: incêndio na cozinha!",
+       "score": 2,
+       "fb": "Correto: primeiro alarmar e informar."
+      },
+      {
+       "en": "Busco un extintor.",
+       "pt": "Procuro um extintor.",
+       "score": 1,
+       "fb": "Importante, mas antes dê o alarme."
+      },
+      {
+       "en": "Salgo corriendo.",
+       "pt": "Saio correndo.",
+       "score": 0,
+       "fb": "Nunca abandone sem dar o alarme.",
+       "react": {
+        "en": "¡No! Primero se da la alarma.",
+        "pt": "Não! Primeiro se dá o alarme."
+       }
+      }
+     ]
+    },
+    {
+     "who": "npc",
+     "en": "Bien. El humo es denso. ¿Qué equipo necesita?",
+     "pt": "Bem. A fumaça é densa. De que equipamento precisa?"
+    },
+    {
+     "who": "you",
+     "hint": "Peça o equipamento de respiração autônoma.",
+     "options": [
+      {
+       "en": "Necesito un equipo de respiración autónoma, por favor.",
+       "pt": "Preciso de um equipamento de respiração autônoma, por favor.",
+       "score": 2,
+       "fb": "Exato."
+      },
+      {
+       "en": "Una máscara.",
+       "pt": "Uma máscara.",
+       "score": 1,
+       "fb": "Seja preciso: \"equipo de respiración autónoma\"."
+      },
+      {
+       "en": "Nada, entro así.",
+       "pt": "Nada, entro assim.",
+       "score": 0,
+       "fb": "Perigoso! Fumaça densa mata."
+      }
+     ]
+    },
+    {
+     "who": "npc",
+     "en": "Fuego controlado. Ahora hay agua en el piso del compartimiento. ¿Qué hacemos?",
+     "pt": "Fogo controlado. Agora há água no piso do compartimento. O que fazemos?"
+    },
+    {
+     "who": "you",
+     "hint": "Sugira ligar a bomba de esgoto.",
+     "options": [
+      {
+       "en": "Hay que arrancar la bomba de achique.",
+       "pt": "É preciso ligar a bomba de esgoto.",
+       "score": 2,
+       "fb": "\"Achicar\" é tirar água: termo correto."
+      },
+      {
+       "en": "Secamos con trapos.",
+       "pt": "Secamos com panos.",
+       "score": 1,
+       "fb": "Não dá conta de muita água."
+      },
+      {
+       "en": "Lo dejamos así.",
+       "pt": "Deixamos assim.",
+       "score": 0,
+       "fb": "Água acumulada afeta a estabilidade."
+      }
+     ]
+    },
+    {
+     "who": "npc",
+     "en": "¡Excelente! Fin del ejercicio. ¡Bien hecho, equipo!",
+     "pt": "Excelente! Fim do exercício. Muito bem, equipe!"
+    }
+   ],
+   "keys": [
+    {
+     "en": "¡Incendio en la cocina!",
+     "pt": "Incêndio na cozinha!"
+    },
+    {
+     "en": "el equipo de respiración autónoma",
+     "pt": "o equipamento de respiração autônoma"
+    },
+    {
+     "en": "la bomba de achique",
+     "pt": "a bomba de esgoto (tirar água)"
+    },
+    {
+     "en": "Ejercicio, ejercicio.",
+     "pt": "Exercício, exercício."
+    },
+    {
+     "en": "Fin del ejercicio.",
+     "pt": "Fim do exercício."
+    }
+   ]
+  },
+  {
+   "id": "es-anfibio-argentina",
+   "flag": "🇦🇷",
+   "country": "Argentina",
+   "navy": "Armada Argentina",
+   "partner": "Sargento Primero Hernán Acosta",
+   "role": "Infante de marina del Batallón de Infantería de Marina Nº 2",
+   "accent": "es-AR",
+   "level": 2,
+   "title": "Desembarco en Puerto Belgrano",
+   "setting": "Exercício anfíbio com a Infantería de Marina argentina. Você coordena a chegada dos fuzileiros brasileiros na praia.",
+   "steps": [
+    {
+     "who": "npc",
+     "en": "¿Qué tal, Teniente? Las lanchas llegan a la playa a la hora H. ¿Cuántos infantes trae?",
+     "pt": "E aí, Tenente? As lanchas chegam à praia na hora H. Quantos fuzileiros traz?"
+    },
+    {
+     "who": "you",
+     "hint": "Diga que traz um pelotão de trinta fuzileiros.",
+     "options": [
+      {
+       "en": "Traigo una sección de treinta infantes de marina.",
+       "pt": "Trago um pelotão de trinta fuzileiros.",
+       "score": 2,
+       "fb": "Na Argentina, o pelotão costuma se chamar \"sección\"."
+      },
+      {
+       "en": "Treinta.",
+       "pt": "Trinta.",
+       "score": 1,
+       "fb": "Correto, mas sem contexto."
+      },
+      {
+       "en": "Muchos.",
+       "pt": "Muitos.",
+       "score": 0,
+       "fb": "Vago demais para planejar.",
+       "react": {
+        "en": "¿Muchos cuántos? Necesito el número exacto, che.",
+        "pt": "Muitos quantos? Preciso do número exato."
+       }
+      }
+     ]
+    },
+    {
+     "who": "npc",
+     "en": "Bárbaro. El punto de reunión es detrás de las dunas. ¿Lo ve en la carta?",
+     "pt": "Ótimo. O ponto de reunião é atrás das dunas. Vê na carta?"
+    },
+    {
+     "who": "you",
+     "hint": "Confirme que viu o ponto de reunião.",
+     "options": [
+      {
+       "en": "Sí, lo veo. Nos reunimos detrás de las dunas después del desembarco.",
+       "pt": "Sim, estou vendo. Nos reunimos atrás das dunas depois do desembarque.",
+       "score": 2,
+       "fb": "Confirmou repetindo o ponto."
+      },
+      {
+       "en": "Sí.",
+       "pt": "Sim.",
+       "score": 1,
+       "fb": "Confirmar com detalhes evita erros."
+      },
+      {
+       "en": "No tengo carta.",
+       "pt": "Não tenho carta.",
+       "score": 0,
+       "fb": "Chegar sem carta no exercício… peça uma cópia antes!",
+       "react": {
+        "en": "Tome, acá tiene una copia.",
+        "pt": "Tome, aqui tem uma cópia."
+       }
+      }
+     ]
+    },
+    {
+     "who": "npc",
+     "en": "Después aseguramos el perímetro y avanzamos al objetivo: la colina. ¿Alguna pregunta?",
+     "pt": "Depois garantimos o perímetro e avançamos para o objetivo: a colina. Alguma pergunta?"
+    },
+    {
+     "who": "you",
+     "hint": "Pergunte qual é a frequência de rádio da companhia.",
+     "options": [
+      {
+       "en": "Sí, ¿cuál es la frecuencia de radio de la compañía?",
+       "pt": "Sim, qual é a frequência de rádio da companhia?",
+       "score": 2,
+       "fb": "Pergunta essencial."
+      },
+      {
+       "en": "¿Vamos a caminar mucho?",
+       "pt": "Vamos andar muito?",
+       "score": 1,
+       "fb": "Válida, mas há perguntas mais importantes."
+      },
+      {
+       "en": "No, todo claro.",
+       "pt": "Não, tudo claro.",
+       "score": 1,
+       "fb": "Tudo bem, mas confirme as comunicações."
+      }
+     ]
+    },
+    {
+     "who": "npc",
+     "en": "Canal tres. ¡Adsumus, como dicen ustedes! Nos vemos en la playa.",
+     "pt": "Canal três. Adsumus, como vocês dizem! Nos vemos na praia."
+    }
+   ],
+   "keys": [
+    {
+     "en": "la sección",
+     "pt": "o pelotão (Argentina)"
+    },
+    {
+     "en": "el punto de reunión",
+     "pt": "o ponto de reunião"
+    },
+    {
+     "en": "asegurar el perímetro",
+     "pt": "garantir o perímetro"
+    },
+    {
+     "en": "la hora H",
+     "pt": "a hora H"
+    },
+    {
+     "en": "¡Bárbaro!",
+     "pt": "Ótimo! (Argentina/Uruguai)"
+    }
+   ]
+  }
+ ]
+}

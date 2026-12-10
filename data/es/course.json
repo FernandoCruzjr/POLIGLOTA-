@@ -1,0 +1,664 @@
+{
+ "version": 1,
+ "lang": "es",
+ "levels": [
+  {
+   "id": "es-n1",
+   "number": 1,
+   "title": "Iniciante",
+   "units": [
+    {
+     "id": "es-u1",
+     "title": "¡Hola!",
+     "subtitle": "Primeiros passos",
+     "lessons": [
+      {
+       "id": "es-u1l1",
+       "title": "Cumprimentos",
+       "titleEn": "Saludos",
+       "items": [
+        {
+         "en": "¡Hola!",
+         "pt": "Olá! / Oi!",
+         "pron": "O-la!",
+         "note": "Serve para qualquer hora e qualquer pessoa."
+        },
+        {
+         "en": "¡Buen día!",
+         "pt": "Bom dia!",
+         "pron": "BUEN DI-a!",
+         "note": "Na Argentina e no Uruguai se diz \"buen día\"; no Chile, \"buenos días\"."
+        },
+        {
+         "en": "¡Buenas tardes!",
+         "pt": "Boa tarde!",
+         "pron": "BUE-nas TAR-des!"
+        },
+        {
+         "en": "¡Buenas noches!",
+         "pt": "Boa noite!",
+         "pron": "BUE-nas NO-tches!",
+         "note": "Serve para chegar E para se despedir à noite."
+        },
+        {
+         "en": "¡Buenas!",
+         "pt": "Oi! (curto, informal)",
+         "pron": "BUE-nas!",
+         "note": "Muito usado ao entrar numa loja ou num bar: \"¡Buenas!\"."
+        },
+        {
+         "en": "¿Cómo estás?",
+         "pt": "Como você está?",
+         "pron": "KO-mo es-TAS?",
+         "note": "Com \"tú\" (Chile). Na Argentina/Uruguai, com \"vos\" também se usa \"¿Cómo andás?\"."
+        },
+        {
+         "en": "¿Qué tal?",
+         "pt": "Tudo bem? / E aí?",
+         "pron": "KE TAL?"
+        },
+        {
+         "en": "Bien, gracias. ¿Y vos?",
+         "pt": "Bem, obrigado(a). E você?",
+         "pron": "BIEN, GRA-sias. i BOS?",
+         "note": "\"Vos\" é o \"você\" informal da Argentina e do Uruguai. No Chile: \"¿Y tú?\"."
+        },
+        {
+         "en": "¡Chau!",
+         "pt": "Tchau!",
+         "pron": "TCHAU!",
+         "note": "Na Argentina e no Uruguai escreve-se \"chau\"; no Chile, \"chao\"."
+        },
+        {
+         "en": "¡Hasta luego!",
+         "pt": "Até logo!",
+         "pron": "AS-ta LUE-go!"
+        },
+        {
+         "en": "¡Nos vemos!",
+         "pt": "A gente se vê!",
+         "pron": "nos BE-mos!"
+        }
+       ]
+      },
+      {
+       "id": "es-u1l2",
+       "title": "Apresentações",
+       "titleEn": "Presentaciones",
+       "items": [
+        {
+         "en": "¿Cómo te llamás?",
+         "pt": "Como você se chama?",
+         "pron": "KO-mo te sha-MAS?",
+         "note": "Com \"vos\" (Argentina/Uruguai). Com \"tú\" (Chile): \"¿Cómo te llamas?\"."
+        },
+        {
+         "en": "Me llamo Ana.",
+         "pt": "Meu nome é Ana.",
+         "pron": "me SHA-mo A-na."
+        },
+        {
+         "en": "Mucho gusto.",
+         "pt": "Muito prazer.",
+         "pron": "MU-tcho GUS-to.",
+         "note": "Também: \"Encantado\" (homem) / \"Encantada\" (mulher)."
+        },
+        {
+         "en": "¿De dónde sos?",
+         "pt": "De onde você é?",
+         "pron": "de DON-de SOS?",
+         "note": "Com \"vos\": \"sos\". Com \"tú\": \"¿De dónde eres?\". Com \"usted\": \"¿De dónde es?\"."
+        },
+        {
+         "en": "Soy de Brasil.",
+         "pt": "Eu sou do Brasil.",
+         "pron": "SOI de bra-SIL.",
+         "note": "Sem artigo: \"de Brasil\", não \"del Brasil\"."
+        },
+        {
+         "en": "Soy brasileño. / Soy brasileña.",
+         "pt": "Sou brasileiro. / Sou brasileira.",
+         "pron": "SOI bra-si-LE-nho. / SOI bra-si-LE-nha."
+        },
+        {
+         "en": "¿Cuántos años tenés?",
+         "pt": "Quantos anos você tem?",
+         "pron": "KUAN-tos A-nhos te-NES?",
+         "note": "Com \"tú\": \"¿Cuántos años tienes?\"."
+        },
+        {
+         "en": "Tengo veinte años.",
+         "pt": "Eu tenho vinte anos.",
+         "pron": "TEN-go BEIN-te A-nhos.",
+         "note": "Igual ao português: a idade usa o verbo \"tener\"."
+        },
+        {
+         "en": "Este es mi amigo. / Esta es mi amiga.",
+         "pt": "Este é meu amigo. / Esta é minha amiga.",
+         "pron": "ES-te ES mi a-MI-go. / ES-ta ES mi a-MI-ga."
+        }
+       ]
+      },
+      {
+       "id": "es-u1l3",
+       "title": "Números",
+       "titleEn": "Números",
+       "items": [
+        {
+         "en": "uno",
+         "pt": "um",
+         "pron": "U-no"
+        },
+        {
+         "en": "dos",
+         "pt": "dois",
+         "pron": "DOS"
+        },
+        {
+         "en": "tres",
+         "pt": "três",
+         "pron": "TRES"
+        },
+        {
+         "en": "cuatro",
+         "pt": "quatro",
+         "pron": "KUA-tro"
+        },
+        {
+         "en": "cinco",
+         "pt": "cinco",
+         "pron": "SIN-ko"
+        },
+        {
+         "en": "seis",
+         "pt": "seis",
+         "pron": "SEIS"
+        },
+        {
+         "en": "siete",
+         "pt": "sete",
+         "pron": "SIE-te"
+        },
+        {
+         "en": "ocho",
+         "pt": "oito",
+         "pron": "O-tcho"
+        },
+        {
+         "en": "nueve",
+         "pt": "nove",
+         "pron": "NUE-be"
+        },
+        {
+         "en": "diez",
+         "pt": "dez",
+         "pron": "DIES"
+        },
+        {
+         "en": "¿Cuántos? / ¿Cuántas?",
+         "pt": "Quantos? / Quantas?",
+         "pron": "KUAN-tos? / KUAN-tas?"
+        }
+       ]
+      },
+      {
+       "id": "es-u1l4",
+       "title": "Família",
+       "titleEn": "Familia",
+       "items": [
+        {
+         "en": "la madre / la mamá",
+         "pt": "a mãe",
+         "pron": "la MA-dre / la ma-MA"
+        },
+        {
+         "en": "el padre / el papá",
+         "pt": "o pai",
+         "pron": "el PA-dre / el pa-PA"
+        },
+        {
+         "en": "el hermano",
+         "pt": "o irmão",
+         "pron": "el er-MA-no"
+        },
+        {
+         "en": "la hermana",
+         "pt": "a irmã",
+         "pron": "la er-MA-na"
+        },
+        {
+         "en": "el hijo",
+         "pt": "o filho",
+         "pron": "el I-rro"
+        },
+        {
+         "en": "la hija",
+         "pt": "a filha",
+         "pron": "la I-rra"
+        },
+        {
+         "en": "el bebé",
+         "pt": "o bebê",
+         "pron": "el be-BE",
+         "note": "No Chile também se ouve \"la guagua\" para bebê!"
+        },
+        {
+         "en": "la abuela",
+         "pt": "a avó",
+         "pron": "la a-BUE-la"
+        },
+        {
+         "en": "el abuelo",
+         "pt": "o avô",
+         "pron": "el a-BUE-lo"
+        },
+        {
+         "en": "Esta es mi familia.",
+         "pt": "Esta é minha família.",
+         "pron": "ES-ta ES mi fa-MI-lia."
+        },
+        {
+         "en": "Te quiero.",
+         "pt": "Eu te amo. / Gosto muito de você.",
+         "pron": "te KIE-ro.",
+         "note": "\"Te quiero\" é o carinhoso do dia a dia (família, amigos, casal). \"Te amo\" é mais intenso."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "es-u2",
+     "title": "Español del día a día",
+     "subtitle": "Espanhol do dia a dia",
+     "lessons": [
+      {
+       "id": "es-u2l1",
+       "title": "Em casa",
+       "titleEn": "En casa",
+       "items": [
+        {
+         "en": "la casa",
+         "pt": "a casa",
+         "pron": "la KA-sa"
+        },
+        {
+         "en": "el departamento",
+         "pt": "o apartamento",
+         "pron": "el de-par-ta-MEN-to",
+         "note": "Argentina, Uruguai e Chile dizem \"departamento\" (ou \"depto\"). \"Piso\" é da Espanha."
+        },
+        {
+         "en": "la cocina",
+         "pt": "a cozinha",
+         "pron": "la ko-SI-na"
+        },
+        {
+         "en": "el dormitorio / la pieza",
+         "pt": "o quarto",
+         "pron": "el dor-mi-TO-rio / la PIE-sa",
+         "note": "\"Pieza\" é muito usado na Argentina, Uruguai e Chile."
+        },
+        {
+         "en": "el baño",
+         "pt": "o banheiro",
+         "pron": "el BA-nho"
+        },
+        {
+         "en": "el living",
+         "pt": "a sala de estar",
+         "pron": "el li-BING",
+         "note": "No Cone Sul se diz \"living\" (ou \"living comedor\")."
+        },
+        {
+         "en": "la puerta",
+         "pt": "a porta",
+         "pron": "la PUER-ta"
+        },
+        {
+         "en": "la ventana",
+         "pt": "a janela",
+         "pron": "la ben-TA-na"
+        },
+        {
+         "en": "la mesa",
+         "pt": "a mesa",
+         "pron": "la ME-sa"
+        },
+        {
+         "en": "Estoy en casa.",
+         "pt": "Estou em casa.",
+         "pron": "es-TOI en KA-sa."
+        }
+       ]
+      },
+      {
+       "id": "es-u2l2",
+       "title": "Comida",
+       "titleEn": "Comida",
+       "items": [
+        {
+         "en": "el agua",
+         "pt": "a água",
+         "pron": "el A-gua",
+         "note": "Agua é feminina, mas usa \"el\" por começar com \"a\" tônico: \"el agua fría\"."
+        },
+        {
+         "en": "el pan",
+         "pt": "o pão",
+         "pron": "el PAN"
+        },
+        {
+         "en": "el arroz",
+         "pt": "o arroz",
+         "pron": "el a-RROS"
+        },
+        {
+         "en": "los porotos",
+         "pt": "o feijão",
+         "pron": "los po-RO-tos",
+         "note": "No Cone Sul feijão é \"porotos\". \"Frijoles\" é do México."
+        },
+        {
+         "en": "el pollo",
+         "pt": "o frango",
+         "pron": "el PO-sho",
+         "note": "Cuidado: \"pollo\" é frango, não \"polvo\" (que é \"pulpo\")."
+        },
+        {
+         "en": "el huevo",
+         "pt": "o ovo",
+         "pron": "el UE-bo"
+        },
+        {
+         "en": "la fruta",
+         "pt": "a fruta",
+         "pron": "la FRU-ta"
+        },
+        {
+         "en": "el café",
+         "pt": "o café",
+         "pron": "el ka-FE"
+        },
+        {
+         "en": "la leche",
+         "pt": "o leite",
+         "pron": "la LE-tche"
+        },
+        {
+         "en": "Tengo hambre.",
+         "pt": "Estou com fome.",
+         "pron": "TEN-go AM-bre.",
+         "note": "Em espanhol você \"tem\" fome e sede, igual ao português \"ter fome\"."
+        },
+        {
+         "en": "Tengo sed.",
+         "pt": "Estou com sede.",
+         "pron": "TEN-go SED."
+        }
+       ]
+      },
+      {
+       "id": "es-u2l3",
+       "title": "Compras",
+       "titleEn": "De compras",
+       "items": [
+        {
+         "en": "el negocio / la tienda",
+         "pt": "a loja",
+         "pron": "el ne-GO-sio / la TIEN-da",
+         "note": "Na Argentina e no Uruguai se diz muito \"negocio\" para loja."
+        },
+        {
+         "en": "¿Cuánto sale?",
+         "pt": "Quanto custa?",
+         "pron": "KUAN-to SA-le?",
+         "note": "O jeito mais comum na Argentina/Uruguai. Também: \"¿Cuánto cuesta?\"."
+        },
+        {
+         "en": "Está barato.",
+         "pt": "Está barato.",
+         "pron": "es-TA ba-RA-to."
+        },
+        {
+         "en": "Está caro.",
+         "pt": "Está caro.",
+         "pron": "es-TA KA-ro."
+        },
+        {
+         "en": "Quiero este.",
+         "pt": "Eu quero este.",
+         "pron": "KIE-ro ES-te."
+        },
+        {
+         "en": "¿Puedo pagar con tarjeta?",
+         "pt": "Posso pagar com cartão?",
+         "pron": "PUE-do pa-GAR kon tar-RRE-ta?"
+        },
+        {
+         "en": "en efectivo",
+         "pt": "em dinheiro (espécie)",
+         "pron": "en e-fek-TI-bo",
+         "note": "Dinheiro no dia a dia: \"plata\" (Argentina/Uruguai) e \"lucas\" (Chile, mil pesos)."
+        },
+        {
+         "en": "la bolsa",
+         "pt": "a sacola",
+         "pron": "la BOL-sa"
+        },
+        {
+         "en": "el talle",
+         "pt": "o tamanho (de roupa)",
+         "pron": "el TA-she",
+         "note": "Argentina/Uruguai: \"talle\". Chile: \"talla\"."
+        },
+        {
+         "en": "¡Gracias!",
+         "pt": "Obrigado(a)!",
+         "pron": "GRA-sias!"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "es-u3",
+     "title": "Saliendo por ahí",
+     "subtitle": "Saindo por aí",
+     "lessons": [
+      {
+       "id": "es-u3l1",
+       "title": "Direções",
+       "titleEn": "Direcciones",
+       "items": [
+        {
+         "en": "Disculpe.",
+         "pt": "Com licença. / Desculpe.",
+         "pron": "dis-KUL-pe.",
+         "note": "\"Disculpe\" (usted) para chamar a atenção de um desconhecido."
+        },
+        {
+         "en": "¿Dónde está el baño?",
+         "pt": "Onde fica o banheiro?",
+         "pron": "DON-de es-TA el BA-nho?"
+        },
+        {
+         "en": "a la izquierda",
+         "pt": "à esquerda",
+         "pron": "a la is-KIER-da"
+        },
+        {
+         "en": "a la derecha",
+         "pt": "à direita",
+         "pron": "a la de-RE-tcha"
+        },
+        {
+         "en": "derecho / todo recto",
+         "pt": "em frente / reto",
+         "pron": "de-RE-tcho / TO-do RREK-to",
+         "note": "No Cone Sul: \"seguí derecho\" (siga reto)."
+        },
+        {
+         "en": "cerca",
+         "pt": "perto",
+         "pron": "SER-ka"
+        },
+        {
+         "en": "lejos",
+         "pt": "longe",
+         "pron": "LE-rros"
+        },
+        {
+         "en": "la calle",
+         "pt": "a rua",
+         "pron": "la KA-she"
+        },
+        {
+         "en": "la cuadra",
+         "pt": "o quarteirão",
+         "pron": "la KUA-dra",
+         "note": "Muito usado para dar direções: \"a dos cuadras\" (a dois quarteirões)."
+        },
+        {
+         "en": "Estoy perdido. / Estoy perdida.",
+         "pt": "Estou perdido. / Estou perdida.",
+         "pron": "es-TOI per-DI-do. / es-TOI per-DI-da."
+        }
+       ]
+      },
+      {
+       "id": "es-u3l2",
+       "title": "No restaurante",
+       "titleEn": "En el restaurante",
+       "items": [
+        {
+         "en": "Una mesa para dos, por favor.",
+         "pt": "Uma mesa para dois, por favor.",
+         "pron": "U-na ME-sa PA-ra DOS, por fa-BOR."
+        },
+        {
+         "en": "la carta / el menú",
+         "pt": "o cardápio",
+         "pron": "la KAR-ta / el me-NU",
+         "note": "\"El menú\" pode ser também o prato do dia com preço fixo."
+        },
+        {
+         "en": "La carta, por favor.",
+         "pt": "O cardápio, por favor.",
+         "pron": "la KAR-ta, por fa-BOR."
+        },
+        {
+         "en": "el mozo / la moza",
+         "pt": "o garçom / a garçonete",
+         "pron": "el MO-so / la MO-sa",
+         "note": "Argentina e Uruguai: \"mozo\". Chile: \"garzón\"."
+        },
+        {
+         "en": "Quisiera un café.",
+         "pt": "Eu gostaria de um café.",
+         "pron": "ki-SIE-ra un ka-FE."
+        },
+        {
+         "en": "¿Me trae un poco de agua?",
+         "pt": "Pode me trazer um pouco de água?",
+         "pron": "me TRA-e un PO-ko de A-gua?",
+         "note": "Peça \"agua de la canilla\" (torneira) ou \"agua con/sin gas\"."
+        },
+        {
+         "en": "¡Está riquísimo!",
+         "pt": "Está delicioso!",
+         "pron": "es-TA rri-KI-si-mo!",
+         "note": "\"Rico\" = gostoso (comida). Não tem nada a ver com dinheiro aqui."
+        },
+        {
+         "en": "La cuenta, por favor.",
+         "pt": "A conta, por favor.",
+         "pron": "la KUEN-ta, por fa-BOR."
+        }
+       ]
+      },
+      {
+       "id": "es-u3l3",
+       "title": "No aeroporto",
+       "titleEn": "En el aeropuerto",
+       "items": [
+        {
+         "en": "el aeropuerto",
+         "pt": "o aeroporto",
+         "pron": "el a-e-ro-PUER-to"
+        },
+        {
+         "en": "el vuelo",
+         "pt": "o voo",
+         "pron": "el BUE-lo"
+        },
+        {
+         "en": "el pasaporte",
+         "pt": "o passaporte",
+         "pron": "el pa-sa-POR-te",
+         "note": "Para brasileiros, no Mercosul basta o RG em bom estado."
+        },
+        {
+         "en": "el pasaje",
+         "pt": "a passagem",
+         "pron": "el pa-SA-rre",
+         "note": "Passagem de avião/ônibus: \"pasaje\". \"Boleto\" (Argentina) é o bilhete de trem/metrô."
+        },
+        {
+         "en": "la puerta de embarque",
+         "pt": "o portão de embarque",
+         "pron": "la PUER-ta de em-BAR-ke"
+        },
+        {
+         "en": "el equipaje",
+         "pt": "a bagagem",
+         "pron": "el e-ki-PA-rre"
+        },
+        {
+         "en": "Estoy en el aeropuerto.",
+         "pt": "Eu estou no aeroporto.",
+         "pron": "es-TOI en el a-e-ro-PUER-to."
+        },
+        {
+         "en": "¿Dónde está la puerta cinco?",
+         "pt": "Onde fica o portão cinco?",
+         "pron": "DON-de es-TA la PUER-ta SIN-ko?"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "es-n2",
+   "number": 2,
+   "title": "Básico",
+   "units": []
+  },
+  {
+   "id": "es-n3",
+   "number": 3,
+   "title": "Elementar",
+   "units": []
+  },
+  {
+   "id": "es-n4",
+   "number": 4,
+   "title": "Intermediário",
+   "units": []
+  },
+  {
+   "id": "es-n5",
+   "number": 5,
+   "title": "Intermediário avançado",
+   "units": []
+  },
+  {
+   "id": "es-n6",
+   "number": 6,
+   "title": "Avançado",
+   "units": []
+  }
+ ]
+}

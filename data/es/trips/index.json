@@ -1,0 +1,46 @@
+{
+ "trips": [
+  {
+   "id": "es-argentina",
+   "title": "Aventura em Buenos Aires",
+   "emoji": "🇦🇷",
+   "chapters": 6,
+   "intro": "Migração em Ezeiza, plata e lucas, parrilla, subte e colectivo, feira de San Telmo e a roda de mate. Tudo em espanhol rioplatense, com \"vos\" e \"che\".",
+   "theme": "tango",
+   "boss": {
+    "name": "O Patovica do Boliche",
+    "emoji": "🕴️",
+    "intro": "O Patovica (segurança) do boliche só deixa entrar quem fala espanhol de verdade! Mostre tudo o que você aprendeu em Buenos Aires."
+   },
+   "route": "🛫 São Paulo → Buenos Aires"
+  },
+  {
+   "id": "es-uruguay",
+   "title": "Aventura no Uruguai",
+   "emoji": "🇺🇾",
+   "chapters": 6,
+   "intro": "Barco até Colonia, bicicleta nas ruas de pedra, chivito em Montevidéu, praia em Punta del Este, farmácia e candombe. Com \"ta\", \"bo\" e \"capaz\".",
+   "theme": "rambla",
+   "boss": {
+    "name": "O Gaúcho Matrero",
+    "emoji": "🤠",
+    "intro": "O Gaúcho Matrero desafia você no meio do campo uruguaio! Só passa quem fala espanhol de verdade."
+   },
+   "route": "⛴️ Buenos Aires → Colonia → Montevidéu"
+  },
+  {
+   "id": "es-chile",
+   "title": "Aventura no Chile",
+   "emoji": "🇨🇱",
+   "chapters": 6,
+   "intro": "SAG na chegada, metrô e chilenismos, completo e once, neve nos Andes, Valparaíso e vinícola. Com \"¿cachai?\", \"po\", \"bacán\" e \"al tiro\".",
+   "theme": "andes",
+   "boss": {
+    "name": "O Condor dos Andes",
+    "emoji": "🦅",
+    "intro": "O Condor dos Andes guarda a cordilheira e só deixa passar quem fala espanhol de verdade. ¿Cachai?"
+   },
+   "route": "🛫 São Paulo → Santiago"
+  }
+ ]
+}
