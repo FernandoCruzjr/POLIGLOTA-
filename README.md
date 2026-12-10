@@ -1,6 +1,6 @@
 # Hi Family
 
-Aprenda inglês. Conecte-se com o mundo. Plataforma gratuita para a família: lições curtas, áudio, 2.061 palavras com quiz ilustrado, revisão espaçada, ranking e salas de quiz ao vivo.
+Aprenda inglês ou espanhol. Conecte-se com o mundo. Plataforma gratuita para a família: lições curtas, áudio, 2.061 palavras com quiz ilustrado, revisão espaçada, ranking e salas de quiz ao vivo.
 
 Site estático (HTML + CSS + JavaScript puro, sem etapa de build), hospedado na Vercel, com login e progresso no mesmo Supabase do Alfa-Alfa, em tabelas separadas (`en_*`).
 
@@ -104,3 +104,16 @@ Marcadores trocados conforme o jogador: `{p}` khrap/ka, `{spouse}` wife/husband,
 Cada destino tem `theme` (ocean, sunset), `route` (texto do início do mapa) e `boss` (nome, emoji, fala). Para um destino novo, copie um desses arquivos, troque o `id`, acrescente o id em `ORDER` no `story_dsl.py` e rode o script.
 
 **Moedas:** ficam na tabela `en_wallet`. Rode de novo o `supabase/schema.sql` para criá-la; até lá as moedas ficam salvas só no aparelho, e o resto sincroniza normalmente.
+
+## Espanhol (v0.12)
+
+O app inteiro também existe em espanhol, com foco no Uruguai, na Argentina e no Chile. O aluno troca o idioma no início ou no Perfil (🇺🇸 Inglês / 🇦🇷 Espanhol); a escolha fica em `localStorage` (`hf_lang`) e o progresso de cada idioma é separado (ids do espanhol começam com `es-`).
+
+- `js/lang.js`: idioma atual, `dataUrl()` (troca `data/` por `data/es/`), seletor e textos.
+- `data/es/`: mesma estrutura de `data/` (curso, vocabulário, frases, padrões, kids, marinha, viagens e dicionário de toque). Os campos continuam se chamando `en`, mas guardam o texto em espanhol.
+- Pronúncia rioplatense automática: `tools/es_pron.py` (ll/y = "ch" chiado, j = "rr", sílaba forte em MAIÚSCULAS).
+- Geradores em `tools/es/`: `make_course.py`, `make_vocab.py` (+ `vocab/*.txt`), `make_phrases.py`, `make_patterns.py`, `make_kids.py`, `make_navy.py`, `story_argentina.py`, `story_uruguay.py`, `story_chile.py` e `dict_build.py` (+ `dict_manual.txt`).
+- Viagens em espanhol: Buenos Aires, Uruguai (Colonia, Montevidéu, Punta del Este) e Chile (Santiago, Andes, Valparaíso).
+- Marinha em espanhol: 300 termos das Armadas de Chile, Argentina e Uruguai + 12 intercâmbios (Chile, Argentina, Uruguai, Peru, Espanha, Colômbia e México).
+
+Depois de mudar qualquer arquivo, rode `python3 tools/make_sw.py`.

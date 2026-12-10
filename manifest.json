@@ -1,7 +1,7 @@
 {
   "name": "Hi Family",
   "short_name": "Hi Family",
-  "description": "Aprenda inglês. Conecte-se com o mundo. Grátis, para toda a família.",
+  "description": "Aprenda inglês ou espanhol. Conecte-se com o mundo. Grátis, para toda a família.",
   "id": "/",
   "start_url": "/#/inicio",
   "scope": "/",
