@@ -543,3 +543,10 @@ input:focus, select:focus { outline: none; border-color: var(--green-600); box-s
 /* Modo offline */
 .offline-bar { position: fixed; top: 0; left: 0; right: 0; z-index: 70; padding: 6px 14px; padding-top: calc(6px + env(safe-area-inset-top)); background: #0B2545; color: #fff; font-size: .82rem; font-weight: 600; text-align: center; }
 body.is-offline .view, body.is-offline .auth { padding-top: 40px; }
+
+/* Seletor de idioma (inglês / espanhol) */
+.lang-switch { display: flex; gap: 8px; padding: 4px; background: var(--track); border-radius: 999px; width: fit-content; max-width: 100%; }
+.lang-switch button { border: 0; background: transparent; padding: 8px 16px; border-radius: 999px; font: inherit; font-weight: 600; color: var(--muted); cursor: pointer; }
+.lang-switch button.on { background: #fff; color: var(--text, #1b2a22); box-shadow: 0 1px 4px rgba(0,0,0,.12); }
+.home-lang { margin: -4px 0 4px; }
+.vocab-note { font-size: .82rem; color: var(--muted); margin-top: 4px; }
